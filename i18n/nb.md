@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="nb"><strong>Et P2P-bibliotek med spillressurser for utviklere og KI-agenter</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 språk</a>
+</p>
+
+<p dir="ltr" lang="nb">Beskriv scenen for din egen agent. Den søker først i biblioteket og laster ned passende ressurser. Hvis du valgte automatisk deling under oppsettet, publiseres nye ressurser og støttede shadergrafer agenten lager og kan dele under CC0 uten nye spørsmål.</p>
+
+<p dir="ltr" lang="nb"><strong>Programmet har lukket kildekode og er ment å være gratis. Testen er privat. Offentlig nettverk og installasjonspakke er ennå ikke tilgjengelige.</strong></p>
+
+<p align="center" dir="ltr" lang="nb">
+  <a href="../AGENTS-INSTALL.md">Agentoppsett</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Filkrav</a>
+</p>
+
+<p align="center" dir="ltr" lang="nb">
+  <a href="../TERMS.md">Bruksvilkår</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Personvern</a> &nbsp;·&nbsp; <a href="../REPORT.md">Rapporter og klager</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="nb">Søk med en beskrivelse</h2>
+
+<blockquote><p dir="ltr" lang="nb">Lag en portal i en regnfull natt. La lyset bølge over de våte steinhellene.</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/nb/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/nb/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/nb/find-material-mobile.gif">
+  <img src="../media/nb/find-material.gif" width="100%" alt="Våt brostein · Søk med en beskrivelse · Sjekk versjonen · Kontroller nedlastingen">
+</picture>
+
+<p dir="ltr" lang="nb">Agenten finner våt stein via MCP, sjekker opphav og lisens og lager en shadergraf til lyseffekten som mangler. <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="nb"><strong>Søk med en beskrivelse · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="nb"><a href="../CLI.md#discovery-and-import">Sjekk versjonen · Kontroller nedlastingen</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="nb">Støttede formater</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/nb/formats-mobile.jpg">
+  <img src="../media/nb/formats.jpg" width="100%" alt="Teksturer · PBR-materialer · Statiske modeller · Lydeffekter">
+</picture>
+
+<p dir="ltr" lang="nb">PNG-teksturer, PBR-kart, én statisk modell per GLB og PCM WAV-effekter på opptil 60 sekunder.</p>
+
+<h2 dir="ltr" lang="nb">Når skaperen kobler fra</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/nb/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/nb/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/nb/guardian-mobile.gif">
+  <img src="../media/nb/guardian.gif" width="100%" alt="Utgiver → Guardian → Prosjektet ditt · Filer bekreftet">
+</picture>
+
+<p dir="ltr" lang="nb">En Guardian lagrer bekreftede kopier av utvalgte ressurser. I en privat test hentet en annen Windows-klient materialet fra en Guardian på Linux etter at skaperen satte delingen på pause.</p>
+
+<h2 dir="ltr" lang="nb">Bidra</h2>
+
+<p dir="ltr" lang="nb">Nedlastinger bruker av kvoten. Fyll den opp ved å lage, forbedre, dele eller vurdere ressurser.</p>
+
+<p dir="ltr" lang="nb">Etter samtykke utløser en ferdig <code dir="ltr">publish.json</code> i delingsmappen automatisk publisering av egnede filer under CC0. Sjekk rettighetene og hold private prosjekter adskilt.</p>
+
+---
+
+<p align="center" dir="ltr" lang="nb">
+  <a href="../LICENSE.md">Rettigheter</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Sikkerhet</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Versjoner</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>

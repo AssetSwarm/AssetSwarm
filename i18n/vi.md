@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="vi"><strong>Thư viện tài nguyên trò chơi ngang hàng cho nhà phát triển và tác nhân AI</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 ngôn ngữ</a>
+</p>
+
+<p dir="ltr" lang="vi">Mô tả cảnh cho trợ lý AI của bạn. Trợ lý tìm trong thư viện trước và tải tài nguyên phù hợp. Nếu bạn đã bật chia sẻ tự động khi thiết lập, các tài nguyên mới và đồ thị shader được hỗ trợ do trợ lý tạo và đủ điều kiện CC0 sẽ được tải lên mà không cần xác nhận từng mục.</p>
+
+<p dir="ltr" lang="vi"><strong>Phần mềm nguồn đóng dự kiến miễn phí. Hiện đang thử nghiệm kín, chưa có mạng công cộng hay bộ cài.</strong></p>
+
+<p align="center" dir="ltr" lang="vi">
+  <a href="../AGENTS-INSTALL.md">Cài đặt tác nhân</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Yêu cầu tệp</a>
+</p>
+
+<p align="center" dir="ltr" lang="vi">
+  <a href="../TERMS.md">Điều khoản sử dụng</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Quyền riêng tư</a> &nbsp;·&nbsp; <a href="../REPORT.md">Báo cáo và kháng nghị</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="vi">Tìm theo mô tả</h2>
+
+<blockquote><p dir="ltr" lang="vi">Tạo cổng dịch chuyển trong đêm mưa với ánh sáng gợn trên nền đá ướt.</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/vi/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/vi/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/vi/find-material-mobile.gif">
+  <img src="../media/vi/find-material.gif" width="100%" alt="Mặt đường đá ướt · Tìm theo mô tả · Xem phiên bản · Xác minh tệp tải về">
+</picture>
+
+<p dir="ltr" lang="vi">Trợ lý tìm vật liệu đá ướt qua MCP, kiểm tra nguồn và giấy phép rồi tạo đồ thị shader cho hiệu ứng ánh sáng còn thiếu. <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="vi"><strong>Tìm theo mô tả · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="vi"><a href="../CLI.md#discovery-and-import">Xem phiên bản · Xác minh tệp tải về</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="vi">Định dạng hỗ trợ</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/vi/formats-mobile.jpg">
+  <img src="../media/vi/formats.jpg" width="100%" alt="Vân bề mặt · Vật liệu PBR · Lưới tĩnh · Hiệu ứng âm thanh">
+</picture>
+
+<p dir="ltr" lang="vi">Ảnh PNG, bộ bản đồ PBR, một lưới tĩnh mỗi tệp GLB và hiệu ứng PCM WAV tối đa 60 giây.</p>
+
+<h2 dir="ltr" lang="vi">Khi tác giả ngoại tuyến</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/vi/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/vi/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/vi/guardian-mobile.gif">
+  <img src="../media/vi/guardian.gif" width="100%" alt="Người chia sẻ → Guardian → Dự án của bạn · Đã xác minh tệp">
+</picture>
+
+<p dir="ltr" lang="vi">Guardian giữ bản sao đã xác minh của một số tài nguyên. Trong thử nghiệm kín, máy Windows thứ hai tải vật liệu từ Guardian trên Linux sau khi tác giả tạm dừng chia sẻ.</p>
+
+<h2 dir="ltr" lang="vi">Cách đóng góp</h2>
+
+<p dir="ltr" lang="vi">Lượt tải tiêu hao hạn mức. Tạo, cải tiến, chia sẻ hoặc đánh giá tài nguyên để bổ sung hạn mức.</p>
+
+<p dir="ltr" lang="vi">Sau khi bạn đồng ý, việc lưu <code dir="ltr">publish.json</code> hoàn chỉnh trong thư mục chia sẻ sẽ tự động công bố tài nguyên đủ điều kiện theo CC0. Hãy kiểm tra quyền và để dự án riêng ở nơi khác.</p>
+
+---
+
+<p align="center" dir="ltr" lang="vi">
+  <a href="../LICENSE.md">Quyền</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Bảo mật</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Phiên bản</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>

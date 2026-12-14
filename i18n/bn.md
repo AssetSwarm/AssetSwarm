@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="bn"><strong>গেম নির্মাতা ও এআই এজেন্টের জন্য পিয়ার-টু-পিয়ার অ্যাসেট লাইব্রেরি</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 ৪০টি ভাষা</a>
+</p>
+
+<p dir="ltr" lang="bn">আপনার এজেন্টকে দৃশ্যটি বর্ণনা করুন। এজেন্ট আগে লাইব্রেরিতে খুঁজে উপযুক্ত অ্যাসেট ডাউনলোড করে। সেটআপে স্বয়ংক্রিয় শেয়ার চালু করলে কাজের সময় তৈরি নতুন অ্যাসেট ও সমর্থিত শেডার গ্রাফ যেগুলো CC0-তে শেয়ার করা যায় সেগুলো আর অনুমতি না চেয়ে আপলোড হয়।</p>
+
+<p dir="ltr" lang="bn"><strong>ক্লোজড সোর্স সফটওয়্যারটি বিনা মূল্যে ব্যবহারের জন্য তৈরি হচ্ছে। এখন সীমিত পরীক্ষা চলছে। সবার জন্য নেটওয়ার্ক বা ইনস্টলার খোলা হয়নি।</strong></p>
+
+<p align="center" dir="ltr" lang="bn">
+  <a href="../AGENTS-INSTALL.md">এজেন্ট সেটআপ</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">ফাইলের শর্ত</a>
+</p>
+
+<p align="center" dir="ltr" lang="bn">
+  <a href="../TERMS.md">ব্যবহারের শর্তাবলি</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">গোপনীয়তা</a> &nbsp;·&nbsp; <a href="../REPORT.md">অভিযোগ ও আপিল</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="bn">বর্ণনা দিয়ে খুঁজুন</h2>
+
+<blockquote><p dir="ltr" lang="bn">বৃষ্টির রাতে একটি পোর্টাল বানাও। ভেজা পাথরে তার আলোর ঢেউ দেখা যাক।</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/bn/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/bn/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/bn/find-material-mobile.gif">
+  <img src="../media/bn/find-material.gif" width="100%" alt="ভেজা পাথরের পথ · বর্ণনা দিয়ে খুঁজুন · সংস্করণ দেখুন · ডাউনলোড যাচাই করুন">
+</picture>
+
+<p dir="ltr" lang="bn">এজেন্ট MCP দিয়ে ভেজা পাথরের উপকরণ খোঁজে, উৎস ও লাইসেন্স যাচাই করে এবং আলোর জন্য শেডার গ্রাফ তৈরি করে। <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="bn"><strong>বর্ণনা দিয়ে খুঁজুন · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="bn"><a href="../CLI.md#discovery-and-import">সংস্করণ দেখুন · ডাউনলোড যাচাই করুন</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="bn">সমর্থিত ফাইল</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/bn/formats-mobile.jpg">
+  <img src="../media/bn/formats.jpg" width="100%" alt="টেক্সচার · PBR উপকরণ · স্থির মেশ · শব্দের প্রভাব">
+</picture>
+
+<p dir="ltr" lang="bn">PNG টেক্সচার, PBR ম্যাপ, প্রতি GLB-তে একটি স্থির মেশ এবং সর্বোচ্চ ৬০ সেকেন্ডের PCM WAV শব্দ।</p>
+
+<h2 dir="ltr" lang="bn">নির্মাতা অফলাইনে গেলে</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/bn/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/bn/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/bn/guardian-mobile.gif">
+  <img src="../media/bn/guardian.gif" width="100%" alt="প্রকাশক → Guardian → আপনার প্রকল্প · ফাইল যাচাই হয়েছে">
+</picture>
+
+<p dir="ltr" lang="bn">Guardian বাছাই করা অ্যাসেটের যাচাইকৃত কপি রাখে। পরীক্ষায় মূল শেয়ার বন্ধ করার পর দ্বিতীয় Windows ক্লায়েন্ট Linux-এর Guardian থেকে ফাইল পেয়েছে।</p>
+
+<h2 dir="ltr" lang="bn">অবদান</h2>
+
+<p dir="ltr" lang="bn">ডাউনলোডে কোটা কমে। অ্যাসেট তৈরি, উন্নয়ন, শেয়ার ও পর্যালোচনায় কোটা বাড়ে।</p>
+
+<p dir="ltr" lang="bn">সম্মতির পর শেয়ার ফোল্ডারে চূড়ান্ত <code dir="ltr">publish.json</code> রাখলে উপযুক্ত অ্যাসেট CC0-এর অধীনে স্বয়ংক্রিয়ভাবে প্রকাশিত হয়। অধিকার যাচাই করুন এবং ব্যক্তিগত প্রকল্প আলাদা রাখুন।</p>
+
+---
+
+<p align="center" dir="ltr" lang="bn">
+  <a href="../LICENSE.md">অধিকার</a> &nbsp;·&nbsp; <a href="../SECURITY.md">নিরাপত্তা</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">সংস্করণ</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>

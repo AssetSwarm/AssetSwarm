@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="zh-TW"><strong>為遊戲開發者與 AI 代理打造的點對點素材庫</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 種語言</a>
+</p>
+
+<p dir="ltr" lang="zh-TW">把場景描述給自己的 AI 代理。它會先搜尋資源庫，下載合適的素材。在設定時啟用自動分享後，製作過程中新建立、符合 CC0 條件的素材與支援的著色器節點圖會自動上傳，無須逐一確認。</p>
+
+<p dir="ltr" lang="zh-TW"><strong>軟體採閉源開發，規劃免費使用。目前為封閉測試階段，尚未開放公共網路或提供安裝程式。</strong></p>
+
+<p align="center" dir="ltr" lang="zh-TW">
+  <a href="../AGENTS-INSTALL.md">代理設定</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">檔案規格</a>
+</p>
+
+<p align="center" dir="ltr" lang="zh-TW">
+  <a href="../TERMS.md">使用條款</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">隱私權說明</a> &nbsp;·&nbsp; <a href="../REPORT.md">檢舉與申訴</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="zh-TW">依描述搜尋</h2>
+
+<blockquote><p dir="ltr" lang="zh-TW">做一座雨夜中的傳送門，讓光在濕潤的石板上泛起漣漪。</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/zh-TW/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/zh-TW/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/zh-TW/find-material-mobile.gif">
+  <img src="../media/zh-TW/find-material.gif" width="100%" alt="濕潤的石板路 · 依描述搜尋 · 查看版本資訊 · 驗證下載檔案">
+</picture>
+
+<p dir="ltr" lang="zh-TW">代理透過 MCP 找到濕石材質，檢查來源和授權聲明，再把缺少的光效製作成可重用的著色器節點圖。 <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="zh-TW"><strong>依描述搜尋 · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="zh-TW"><a href="../CLI.md#discovery-and-import">查看版本資訊 · 驗證下載檔案</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="zh-TW">可以分享什麼？</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/zh-TW/formats-mobile.jpg">
+  <img src="../media/zh-TW/formats.jpg" width="100%" alt="紋理 · PBR 材質 · 靜態網格 · 音效">
+</picture>
+
+<p dir="ltr" lang="zh-TW">支援 PNG 紋理、成套的 PBR 貼圖、只有一個靜態網格的 GLB，以及最長 60 秒的 PCM WAV 音效。圖中為示意素材。</p>
+
+<h2 dir="ltr" lang="zh-TW">發布者離線後呢？</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/zh-TW/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/zh-TW/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/zh-TW/guardian-mobile.gif">
+  <img src="../media/zh-TW/guardian.gif" width="100%" alt="發布者 → Guardian → 你的專案 · 檔案已驗證">
+</picture>
+
+<p dir="ltr" lang="zh-TW">Guardian 是獲准保留特定素材副本的節點。封閉測試中，原發布者暫停分享後，另一個 Windows 用戶端從 Linux 上的 Guardian 取得測試材質。每張貼圖的 SHA-256 都與紀錄相符。</p>
+
+<h2 dir="ltr" lang="zh-TW">貢獻與分享</h2>
+
+<p dir="ltr" lang="zh-TW">下載新版本會消耗額度。原創、改作、提供檔案或協助審查都能補充額度。額度沒有金錢價值。</p>
+
+<p dir="ltr" lang="zh-TW">註冊時請另設分享資料夾。同意自動分享後，將定稿的 <code dir="ltr">publish.json</code> 存入該資料夾會觸發符合條件的素材以 CC0 發布。請先確認權利，並將私人專案留在資料夾外。</p>
+
+---
+
+<p align="center" dir="ltr" lang="zh-TW">
+  <a href="../LICENSE.md">授權</a> &nbsp;·&nbsp; <a href="../SECURITY.md">安全性</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">版本資訊</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>

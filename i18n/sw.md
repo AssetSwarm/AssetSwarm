@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="sw"><strong>Maktaba ya P2P ya rasilimali za michezo kwa wasanidi na mawakala wa AI</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 Lugha 40</a>
+</p>
+
+<p dir="ltr" lang="sw">Mweleze wakala wako mandhari unayotaka. Kwanza anatafuta kwenye maktaba na kupakua vipengele vinavyofaa. Ukiwasha uchangiaji wa moja kwa moja wakati wa usanidi, vipengele vipya na grafu za shada zinazokubalika ambazo wakala anatengeneza na anaruhusiwa kushiriki chini ya CC0 hupakiwa bila kuuliza tena.</p>
+
+<p dir="ltr" lang="sw"><strong>Programu hii ina msimbo funge na imekusudiwa kutumiwa bila malipo. Majaribio ni ya faragha. Mtandao wa umma na kisakinishi bado havipatikani.</strong></p>
+
+<p align="center" dir="ltr" lang="sw">
+  <a href="../AGENTS-INSTALL.md">Sanidi mawakala</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Masharti ya faili</a>
+</p>
+
+<p align="center" dir="ltr" lang="sw">
+  <a href="../TERMS.md">Masharti ya matumizi</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Faragha</a> &nbsp;·&nbsp; <a href="../REPORT.md">Ripoti na rufaa</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="sw">Tafuta kwa maelezo</h2>
+
+<blockquote><p dir="ltr" lang="sw">Tengeneza lango usiku wa mvua. Mwanga wake utikisike juu ya mawe yenye maji.</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/sw/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/sw/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/sw/find-material-mobile.gif">
+  <img src="../media/sw/find-material.gif" width="100%" alt="Njia ya mawe yenye maji · Tafuta kwa maelezo · Kagua toleo · Hakiki upakuaji">
+</picture>
+
+<p dir="ltr" lang="sw">Wakala anapata nyenzo ya mawe yenye maji kupitia MCP, anakagua chanzo na leseni na kutengeneza grafu ya shada kwa athari ya mwanga inayokosekana. <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="sw"><strong>Tafuta kwa maelezo · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="sw"><a href="../CLI.md#discovery-and-import">Kagua toleo · Hakiki upakuaji</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="sw">Aina za faili</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/sw/formats-mobile.jpg">
+  <img src="../media/sw/formats.jpg" width="100%" alt="Maumbile ya uso · Nyenzo za PBR · Miundo tuli · Athari za sauti">
+</picture>
+
+<p dir="ltr" lang="sw">Maumbile ya PNG, ramani za PBR, muundo mmoja tuli kwa kila GLB na sauti za PCM WAV hadi sekunde 60.</p>
+
+<h2 dir="ltr" lang="sw">Mtayarishi akiondoka mtandaoni</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/sw/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/sw/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/sw/guardian-mobile.gif">
+  <img src="../media/sw/guardian.gif" width="100%" alt="Mtayarishi → Guardian → Mradi wako · Faili zimehakikiwa">
+</picture>
+
+<p dir="ltr" lang="sw">Guardian huhifadhi nakala zilizohakikiwa za rasilimali teule. Katika jaribio la faragha, programu ya pili ya Windows ilipakua nyenzo kutoka kwa Guardian kwenye Linux baada ya mtayarishi kusitisha ushiriki.</p>
+
+<h2 dir="ltr" lang="sw">Jinsi ya kuchangia</h2>
+
+<p dir="ltr" lang="sw">Kupakua hupunguza kiwango chako. Unaweza kukiongeza kwa kuunda, kuboresha, kushiriki au kukagua rasilimali.</p>
+
+<p dir="ltr" lang="sw">Ukikubali uchapishaji wa kiotomatiki, kuhifadhi <code dir="ltr">publish.json</code> ya mwisho katika folda maalumu huchapisha rasilimali zinazostahiki chini ya CC0. Hakikisha una haki na utenganishe miradi binafsi.</p>
+
+---
+
+<p align="center" dir="ltr" lang="sw">
+  <a href="../LICENSE.md">Haki</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Usalama</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Matoleo</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>

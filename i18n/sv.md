@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="sv"><strong>Ett P2P-bibliotek för spelutvecklare och AI-agenter</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 språk</a>
+</p>
+
+<p dir="ltr" lang="sv">Beskriv scenen för din egen agent. Den söker först i biblioteket och hämtar passande resurser. Om du slog på automatisk delning vid installationen publiceras nya resurser och shadergrafer i format som stöds utan fler frågor när de får delas under CC0.</p>
+
+<p dir="ltr" lang="sv"><strong>Programmet har sluten källkod och är tänkt att vara gratis. Privata tester pågår. Publikt nätverk och installationspaket saknas än så länge.</strong></p>
+
+<p align="center" dir="ltr" lang="sv">
+  <a href="../AGENTS-INSTALL.md">Agentinställningar</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Filkrav</a>
+</p>
+
+<p align="center" dir="ltr" lang="sv">
+  <a href="../TERMS.md">Användarvillkor</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Integritet</a> &nbsp;·&nbsp; <a href="../REPORT.md">Anmälningar och överklaganden</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="sv">Sök med en beskrivning</h2>
+
+<blockquote><p dir="ltr" lang="sv">Skapa en portal i nattregnet. Låt ljuset bölja över de våta stenplattorna.</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/sv/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/sv/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/sv/find-material-mobile.gif">
+  <img src="../media/sv/find-material.gif" width="100%" alt="Våt gatsten · Sök med en beskrivning · Granska versionen · Verifiera hämtningen">
+</picture>
+
+<p dir="ltr" lang="sv">Agenten hittar våt sten via MCP, granskar ursprung och licens och skapar en shadergraf för ljuseffekten som saknas. <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="sv"><strong>Sök med en beskrivning · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="sv"><a href="../CLI.md#discovery-and-import">Granska versionen · Verifiera hämtningen</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="sv">Format som stöds</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/sv/formats-mobile.jpg">
+  <img src="../media/sv/formats.jpg" width="100%" alt="Texturer · PBR-material · Statiska modeller · Ljudeffekter">
+</picture>
+
+<p dir="ltr" lang="sv">PNG-texturer, PBR-kartor, en statisk modell per GLB och PCM WAV-ljud upp till 60 sekunder.</p>
+
+<h2 dir="ltr" lang="sv">När skaparen är offline</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/sv/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/sv/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/sv/guardian-mobile.gif">
+  <img src="../media/sv/guardian.gif" width="100%" alt="Utgivare → Guardian → Ditt projekt · Filerna verifierade">
+</picture>
+
+<p dir="ltr" lang="sv">En Guardian sparar verifierade kopior av utvalda resurser. I ett privat test hämtade en andra Windows-klient materialet från en Guardian på Linux efter att skaparen pausat delningen.</p>
+
+<h2 dir="ltr" lang="sv">Bidra</h2>
+
+<p dir="ltr" lang="sv">Hämtningar dras från din kvot. Fyll på den genom att skapa, förbättra, dela eller granska material.</p>
+
+<p dir="ltr" lang="sv">När du har godkänt automatisk publicering utlöser en färdig <code dir="ltr">publish.json</code> i delningsmappen publicering av godkänt material under CC0. Kontrollera rättigheter och håll privata projekt åtskilda.</p>
+
+---
+
+<p align="center" dir="ltr" lang="sv">
+  <a href="../LICENSE.md">Rättigheter</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Säkerhet</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Versioner</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>

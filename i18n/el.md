@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="el"><strong>Βιβλιοθήκη πόρων παιχνιδιών P2P για δημιουργούς και πράκτορες AI</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 γλώσσες</a>
+</p>
+
+<p dir="ltr" lang="el">Περίγραψε τη σκηνή στον δικό σου βοηθό. Ψάχνει πρώτα στη βιβλιοθήκη και κατεβάζει τους κατάλληλους πόρους. Αν ενεργοποίησες την αυτόματη κοινοποίηση κατά τη ρύθμιση, οι νέοι πόροι και τα υποστηριζόμενα γραφήματα shader που δημιουργεί και μπορεί να διαθέσει με CC0 δημοσιεύονται χωρίς νέα επιβεβαίωση.</p>
+
+<p dir="ltr" lang="el"><strong>Το λογισμικό είναι κλειστού κώδικα και προορίζεται για δωρεάν χρήση. Γίνονται κλειστές δοκιμές. Δεν διατίθενται ακόμη δημόσιο δίκτυο και πρόγραμμα εγκατάστασης.</strong></p>
+
+<p align="center" dir="ltr" lang="el">
+  <a href="../AGENTS-INSTALL.md">Ρύθμιση πρακτόρων</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Προδιαγραφές</a>
+</p>
+
+<p align="center" dir="ltr" lang="el">
+  <a href="../TERMS.md">Όροι χρήσης</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Απόρρητο</a> &nbsp;·&nbsp; <a href="../REPORT.md">Αναφορές και ενστάσεις</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="el">Αναζήτηση με περιγραφή</h2>
+
+<blockquote><p dir="ltr" lang="el">Δημιούργησε μια πύλη μια βροχερή νύχτα. Το φως της να κυματίζει πάνω στις βρεγμένες πλάκες.</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/el/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/el/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/el/find-material-mobile.gif">
+  <img src="../media/el/find-material.gif" width="100%" alt="Βρεγμένο καλντερίμι · Αναζήτηση με περιγραφή · Έλεγχος έκδοσης · Επαλήθευση λήψης">
+</picture>
+
+<p dir="ltr" lang="el">Ο βοηθός βρίσκει το υλικό της βρεγμένης πέτρας μέσω MCP, ελέγχει την προέλευση και την άδεια και φτιάχνει ένα γράφημα shader για το φως. <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="el"><strong>Αναζήτηση με περιγραφή · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="el"><a href="../CLI.md#discovery-and-import">Έλεγχος έκδοσης · Επαλήθευση λήψης</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="el">Μορφές αρχείων</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/el/formats-mobile.jpg">
+  <img src="../media/el/formats.jpg" width="100%" alt="Υφές · Υλικά PBR · Στατικά πλέγματα · Ηχητικά εφέ">
+</picture>
+
+<p dir="ltr" lang="el">Υφές PNG, χάρτες PBR, ένα στατικό πλέγμα ανά GLB και ήχοι PCM WAV έως 60 δευτερόλεπτα.</p>
+
+<h2 dir="ltr" lang="el">Αν αποσυνδεθεί ο δημιουργός</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/el/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/el/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/el/guardian-mobile.gif">
+  <img src="../media/el/guardian.gif" width="100%" alt="Δημιουργός → Guardian → Το έργο σου · Έγκυρα αρχεία">
+</picture>
+
+<p dir="ltr" lang="el">Ο Guardian κρατά επαληθευμένα αντίγραφα επιλεγμένων πόρων. Σε κλειστή δοκιμή ένας δεύτερος υπολογιστής Windows έλαβε το υλικό από Guardian σε Linux μετά την παύση της αρχικής κοινής χρήσης.</p>
+
+<h2 dir="ltr" lang="el">Συνεισφορά</h2>
+
+<p dir="ltr" lang="el">Οι λήψεις μειώνουν το υπόλοιπο. Μπορείς να το αναπληρώσεις με δημιουργία, βελτίωση, διανομή ή έλεγχο πόρων.</p>
+
+<p dir="ltr" lang="el">Μετά τη συναίνεσή σου, το τελικό <code dir="ltr">publish.json</code> στον κοινόχρηστο φάκελο ξεκινά αυτόματη δημοσίευση κατάλληλων πόρων με CC0. Έλεγξε τα δικαιώματα και κράτα χωριστά τα ιδιωτικά έργα.</p>
+
+---
+
+<p align="center" dir="ltr" lang="el">
+  <a href="../LICENSE.md">Δικαιώματα</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Ασφάλεια</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Εκδόσεις</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>

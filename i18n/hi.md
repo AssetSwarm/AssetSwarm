@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="hi"><strong>गेम डेवलपर और एआई एजेंट के लिए पीयर-टू-पीयर एसेट लाइब्रेरी</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 भाषाएँ</a>
+</p>
+
+<p dir="ltr" lang="hi">अपने एजेंट को दृश्य बताएँ। वह पहले लाइब्रेरी में खोजकर सही एसेट डाउनलोड करता है। सेटअप के समय ऑटो शेयरिंग चालू करने पर काम के दौरान बनाए गए नए एसेट और समर्थित शेडर ग्राफ़, जिन्हें CC0 के तहत साझा कर सकते हैं, दोबारा पूछे बिना अपलोड हो जाते हैं।</p>
+
+<p dir="ltr" lang="hi"><strong>बंद स्रोत वाले इस सॉफ़्टवेयर का उपयोग मुफ़्त रखने की योजना है। अभी निजी परीक्षण चल रहा है। सार्वजनिक नेटवर्क और इंस्टॉलर उपलब्ध नहीं हैं।</strong></p>
+
+<p align="center" dir="ltr" lang="hi">
+  <a href="../AGENTS-INSTALL.md">एजेंट सेटअप</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">फ़ाइल नियम</a>
+</p>
+
+<p align="center" dir="ltr" lang="hi">
+  <a href="../TERMS.md">उपयोग की शर्तें</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">गोपनीयता</a> &nbsp;·&nbsp; <a href="../REPORT.md">शिकायत और अपील</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="hi">विवरण से खोजें</h2>
+
+<blockquote><p dir="ltr" lang="hi">बरसात की रात में एक पोर्टल बनाओ। उसकी रोशनी गीले पत्थरों पर लहराए।</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/hi/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/hi/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/hi/find-material-mobile.gif">
+  <img src="../media/hi/find-material.gif" width="100%" alt="गीला पत्थर का रास्ता · विवरण से खोजें · संस्करण देखें · डाउनलोड जाँचें">
+</picture>
+
+<p dir="ltr" lang="hi">एजेंट MCP से गीले पत्थर का मटेरियल ढूँढता है, स्रोत और लाइसेंस जाँचता है और रोशनी के लिए शेडर ग्राफ़ बनाता है। <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="hi"><strong>विवरण से खोजें · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="hi"><a href="../CLI.md#discovery-and-import">संस्करण देखें · डाउनलोड जाँचें</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="hi">समर्थित फ़ाइलें</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/hi/formats-mobile.jpg">
+  <img src="../media/hi/formats.jpg" width="100%" alt="टेक्सचर · PBR सामग्री · स्थिर मेश · ध्वनि प्रभाव">
+</picture>
+
+<p dir="ltr" lang="hi">PNG टेक्सचर, PBR मैप, प्रति GLB एक स्थिर मेश और 60 सेकंड तक के PCM WAV प्रभाव।</p>
+
+<h2 dir="ltr" lang="hi">जब रचनाकार ऑफ़लाइन हो</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/hi/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/hi/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/hi/guardian-mobile.gif">
+  <img src="../media/hi/guardian.gif" width="100%" alt="प्रकाशक → Guardian → आपका प्रोजेक्ट · फ़ाइलें सत्यापित">
+</picture>
+
+<p dir="ltr" lang="hi">Guardian चुनिंदा फ़ाइलों की जाँची हुई कॉपी रखता है। निजी परीक्षण में मूल साझाकरण रोकने पर भी दूसरे Windows क्लाइंट ने Linux के Guardian से सामग्री डाउनलोड की।</p>
+
+<h2 dir="ltr" lang="hi">योगदान</h2>
+
+<p dir="ltr" lang="hi">डाउनलोड से कोटा घटता है। सामग्री बनाकर, सुधारकर, साझा करके या जाँचकर इसे बढ़ाएँ।</p>
+
+<p dir="ltr" lang="hi">सहमति के बाद साझा फ़ोल्डर में अंतिम <code dir="ltr">publish.json</code> सहेजने से पात्र सामग्री CC0 के तहत अपने आप प्रकाशित होती है। अधिकार जाँचें और निजी प्रोजेक्ट अलग रखें।</p>
+
+---
+
+<p align="center" dir="ltr" lang="hi">
+  <a href="../LICENSE.md">अधिकार</a> &nbsp;·&nbsp; <a href="../SECURITY.md">सुरक्षा</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">संस्करण</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>

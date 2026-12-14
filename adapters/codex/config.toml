@@ -1,0 +1,4 @@
+[mcp_servers.assetswarm]
+command = "assetswarm"
+args = ["mcp"]
+tool_timeout_sec = 900

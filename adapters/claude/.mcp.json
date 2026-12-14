@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "assetswarm": { "command": "assetswarm", "args": ["mcp"] }
+  }
+}

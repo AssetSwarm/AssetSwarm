@@ -1,0 +1,79 @@
+<h1 align="center">
+  <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
+</h1>
+
+<p align="center" dir="ltr" lang="sk"><strong>P2P knižnica herných podkladov pre vývojárov a AI agentov</strong></p>
+
+<p align="center" dir="ltr">
+  <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 jazykov</a>
+</p>
+
+<p dir="ltr" lang="sk">Opíš scénu svojmu agentovi. Najskôr prehľadá knižnicu a stiahne vhodné podklady. Ak si pri nastavení zapol automatické zdieľanie, nové podklady a podporované grafy shaderov, ktoré agent vytvorí a smie zdieľať pod CC0, sa zverejnia bez ďalšieho potvrdenia.</p>
+
+<p dir="ltr" lang="sk"><strong>Softvér s uzavretým kódom je určený na bezplatné používanie. Prebieha uzavretý test. Verejná sieť a inštalačný balík zatiaľ nie sú dostupné.</strong></p>
+
+<p align="center" dir="ltr" lang="sk">
+  <a href="../AGENTS-INSTALL.md">Nastavenie agentov</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Požiadavky</a>
+</p>
+
+<p align="center" dir="ltr" lang="sk">
+  <a href="../TERMS.md">Podmienky používania</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Súkromie</a> &nbsp;·&nbsp; <a href="../REPORT.md">Hlásenia a odvolania</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+</p>
+
+<h2 dir="ltr" lang="sk">Hľadať podľa opisu</h2>
+
+<blockquote><p dir="ltr" lang="sk">Vytvor portál počas daždivej noci. Jeho svetlo nech sa vlní na mokrej dlažbe.</p></blockquote>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/sk/find-material-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/sk/find-material.jpg">
+  <source media="(max-width: 575px)" srcset="../media/sk/find-material-mobile.gif">
+  <img src="../media/sk/find-material.gif" width="100%" alt="Mokrá dlažba · Hľadať podľa opisu · Preskúmať verziu · Overiť stiahnutie">
+</picture>
+
+<p dir="ltr" lang="sk">Agent cez MCP nájde materiál mokrého kameňa, skontroluje zdroj a licenciu a vytvorí graf shadera pre chýbajúci svetelný efekt. <a dir="ltr" href="../skills/assetswarm/references/contributions.md#portable-shaders">GLSL / HLSL</a></p>
+
+<p align="center" dir="ltr"><a href="../AGENTS-INSTALL.md">Codex · Claude Code · Antigravity</a></p>
+
+<details>
+<summary dir="ltr" lang="sk"><strong>Hľadať podľa opisu · CLI</strong></summary>
+
+```powershell
+assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+```
+
+<p dir="ltr" lang="sk"><a href="../CLI.md#discovery-and-import">Preskúmať verziu · Overiť stiahnutie</a></p>
+
+</details>
+
+<h2 dir="ltr" lang="sk">Podporované formáty</h2>
+
+<picture>
+  <source media="(max-width: 575px)" srcset="../media/sk/formats-mobile.jpg">
+  <img src="../media/sk/formats.jpg" width="100%" alt="Textúry · PBR materiály · Statické modely · Zvukové efekty">
+</picture>
+
+<p dir="ltr" lang="sk">Textúry PNG, súbory máp PBR, jedna statická sieť na súbor GLB a zvuky PCM WAV do 60 sekúnd.</p>
+
+<h2 dir="ltr" lang="sk">Keď sa autor odpojí</h2>
+
+<picture>
+  <source media="(max-width: 575px) and (prefers-reduced-motion: reduce)" srcset="../media/sk/guardian-mobile.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="../media/sk/guardian.jpg">
+  <source media="(max-width: 575px)" srcset="../media/sk/guardian-mobile.gif">
+  <img src="../media/sk/guardian.gif" width="100%" alt="Autor → Guardian → Váš projekt · Súbory overené">
+</picture>
+
+<p dir="ltr" lang="sk">Guardian uchováva overené kópie vybraných podkladov. V uzavretom teste druhý klient Windows získal materiál od uzla Guardian na Linuxe po pozastavení pôvodného zdieľania.</p>
+
+<h2 dir="ltr" lang="sk">Ako prispieť</h2>
+
+<p dir="ltr" lang="sk">Sťahovanie čerpá limit. Doplníte ho tvorbou, vylepšovaním, zdieľaním alebo hodnotením podkladov.</p>
+
+<p dir="ltr" lang="sk">Po vašom súhlase uloženie konečného <code dir="ltr">publish.json</code> v priečinku na zdieľanie spustí automatické zverejnenie vhodných súborov pod CC0. Overte práva a súkromné projekty uchovávajte oddelene.</p>
+
+---
+
+<p align="center" dir="ltr" lang="sk">
+  <a href="../LICENSE.md">Práva</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Bezpečnosť</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Verzie</a> &nbsp;·&nbsp; <a href="../README.md">English</a>
+</p>
