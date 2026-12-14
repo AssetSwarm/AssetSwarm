@@ -17,7 +17,7 @@ assetswarm doctor
 assetswarm seed
 ```
 
-The Store client requires two choices. Use `--accept-terms` only after you accept the [terms](TERMS.md). Use `--accept-auto-share-cc0` only to authorize automatic CC0 sharing from the folder shown in the preview. Review the [privacy notice](PRIVACY.md) and [reporting guide](REPORT.md) first. The documents are still drafts. Wait for the final documents before joining. Agents cannot give either approval for you.
+The Store client requires two choices. Use `--accept-terms` only after you accept the [terms](TERMS.md). Use `--accept-auto-share-cc0` only to authorize automatic CC0 sharing from the folder shown in the preview. Review the [privacy notice](PRIVACY.md) and [reporting guide](REPORT.md) first. Make both choices yourself in the official client. Agents cannot give either approval for you.
 
 The final command runs until stopped. Use another shell for operations. Keep your profile and its device keys private. If registration is busy, retry with the same profile in a minute. If several devices on your network joined recently and you see `REGISTRATION_SOURCE_LIMIT`, retry in an hour. If `doctor` shows an enrolled device, start the node directly. For an address change, use `stop`, `endpoint SIGNED_FILE` and `seed` with the same profile. The document must have a higher revision and a valid signature from the existing operator.
 
