@@ -4,20 +4,20 @@ Run `assetswarm --help` for the installed command set. Replace uppercase argumen
 
 ## Enrollment
 
-**Public registration is planned and has not opened yet.** Once the signed public client is available, anyone can join the shared library for free. No invitation, payment or approval from a moderator is required. The client includes the network address and the server's public key.
+**The network accepts devices without invitations.** The Windows client is pending Store submission. After release, enrollment is free. The client includes the network address and the server's public key.
 
-On Windows, choose **Join network**. Choose an existing project for imports, review the separate sharing folder and confirm automatic CC0 sharing if you agree. The node will start in the background. Keep private work and third-party packs out of the sharing folder.
+On Windows, choose **Join network**. Review the participation terms and privacy notice. If you accept the terms, choose an existing project for imports, review the separate sharing folder and confirm automatic CC0 sharing if you agree. The node starts in the background. Keep private work and third-party packs out of the sharing folder.
 
 For the terminal workflow, preview the destination and sharing folder first. Replace `PROJECT` with your existing project directory outside the profile. The preview makes no changes and sends no request.
 
 ```text
 assetswarm join --preview
-assetswarm join --project PROJECT --accept-auto-share-cc0
+assetswarm join --project PROJECT --accept-terms --accept-auto-share-cc0
 assetswarm doctor
 assetswarm seed
 ```
 
-The flag records consent to automatic sharing only. Read the draft [terms](TERMS.md), [privacy notice](PRIVACY.md) and [reporting guide](REPORT.md). Participants must review and accept the final terms themselves. Agents cannot consent on their behalf.
+The Store client requires two choices. Use `--accept-terms` only after you accept the [terms](TERMS.md). Use `--accept-auto-share-cc0` only to authorize automatic CC0 sharing from the folder shown in the preview. Review the [privacy notice](PRIVACY.md) and [reporting guide](REPORT.md) first. The documents are still drafts. Wait for the final documents before joining. Agents cannot give either approval for you.
 
 The final command runs until stopped. Use another shell for operations. Keep your profile and its device keys private. If registration is busy, retry with the same profile in a minute. If several devices on your network joined recently and you see `REGISTRATION_SOURCE_LIMIT`, retry in an hour. If `doctor` shows an enrolled device, start the node directly. For an address change, use `stop`, `endpoint SIGNED_FILE` and `seed` with the same profile. The document must have a higher revision and a valid signature from the existing operator.
 

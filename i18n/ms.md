@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="ms">Terangkan babak kepada ejen anda. Ejen mencari dalam pustaka dahulu dan memuat turun aset yang sesuai. Jika perkongsian automatik diaktifkan semasa persediaan, aset baharu dan graf shader yang disokong yang dihasilkan dan layak dikongsi di bawah CC0 akan dimuat naik tanpa pengesahan lagi.</p>
 
-<p dir="ltr" lang="ms"><strong>Perisian sumber tertutup ini direka untuk kegunaan percuma. Ujian masih tertutup. Rangkaian awam dan pemasang belum tersedia. Selepas pelancaran, sesiapa sahaja boleh menyertai pustaka bersama secara percuma tanpa jemputan.</strong></p>
+<p dir="ltr" lang="ms"><strong>Kami telah menguji akses percuma ke pustaka bersama melalui internet tanpa jemputan. Aplikasi Windows belum diterbitkan di Microsoft Store.</strong></p>
 
 <p align="center" dir="ltr" lang="ms">
   <a href="../AGENTS-INSTALL.md">Tetapan ejen</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Syarat fail</a>

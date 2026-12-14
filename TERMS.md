@@ -2,7 +2,7 @@
 
 [Türkçe](TERMS.tr.md) · [Privacy notice](PRIVACY.md) · [Private reports and appeals](REPORT.md)
 
-**Private preview.** The service terms are still in draft. This overview has no effective date. Public enrollment is closed.
+**Network testing.** The service terms are still in draft. This overview has no effective date. The Windows client has not been released.
 
 A developer describes a scene to their own agent. A connected agent can search for reusable assets, check a version and download it into a chosen project. The project remains local. Only material intentionally prepared in the separate sharing folder is eligible for automatic publication.
 

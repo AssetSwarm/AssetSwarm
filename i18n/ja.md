@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="ja">自分のエージェントにシーンを伝えます。エージェントはまずライブラリを検索し、適した素材をダウンロードします。初期設定で自動共有を有効にすると、作業中に新しく作った素材や対応形式のシェーダーグラフのうち、CC0 で共有できるものは個別の確認なしで公開されます。</p>
 
-<p dir="ltr" lang="ja"><strong>クローズドソースで、無料での提供を予定しています。現在は非公開テスト中で、一般向けネットワークとインストーラーは未公開です。正式公開後は、招待なしで誰でも無料で共有ライブラリに参加できます。</strong></p>
+<p dir="ltr" lang="ja"><strong>インターネット経由で、招待なしで共有ライブラリに無料で参加できることを確認しました。Windows アプリは Microsoft Store での公開前です。</strong></p>
 
 <p align="center" dir="ltr" lang="ja">
   <a href="../AGENTS-INSTALL.md">エージェント設定</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">ファイル要件</a>

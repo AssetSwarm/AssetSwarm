@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="fi">Kuvaile kohtaus omalle agentillesi. Se etsii ensin kirjastosta sopivat resurssit ja lataa ne. Jos otit automaattisen jakamisen käyttöön asennuksessa, agentin luomat uudet resurssit ja tuetut varjostingraafit julkaistaan ilman erillistä vahvistusta, kun ne voi jakaa CC0-ehdoin.</p>
 
-<p dir="ltr" lang="fi"><strong>Suljetun lähdekoodin ohjelma on tarkoitettu maksuttomaksi. Suljettu testaus on käynnissä. Julkista verkkoa ja asennuspakettia ei vielä ole. Julkaisun jälkeen kuka tahansa voi liittyä yhteiseen kirjastoon maksutta ja ilman kutsua.</strong></p>
+<p dir="ltr" lang="fi"><strong>Testasimme maksutonta liittymistä yhteiseen kirjastoon verkon kautta ilman kutsua. Windows-sovellusta ei ole vielä julkaistu Microsoft Storessa.</strong></p>
 
 <p align="center" dir="ltr" lang="fi">
   <a href="../AGENTS-INSTALL.md">Agenttien asetukset</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Tiedostovaatimukset</a>

@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="it">Descrivi la scena al tuo agente. Prima cerca nella libreria e scarica le risorse adatte. Se hai attivato la condivisione automatica durante la configurazione, le nuove risorse e i grafi shader compatibili che crea e può condividere con CC0 vengono pubblicati senza ulteriori conferme.</p>
 
-<p dir="ltr" lang="it"><strong>Software proprietario pensato per l’uso gratuito. I test sono privati. La rete pubblica e il programma di installazione non sono ancora disponibili. Al lancio, chiunque potrà accedere alla libreria condivisa gratuitamente e senza invito.</strong></p>
+<p dir="ltr" lang="it"><strong>Abbiamo provato l’accesso gratuito alla libreria condivisa via Internet senza invito. L’app per Windows non è ancora disponibile nel Microsoft Store.</strong></p>
 
 <p align="center" dir="ltr" lang="it">
   <a href="../AGENTS-INSTALL.md">Configura gli agenti</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Requisiti</a>

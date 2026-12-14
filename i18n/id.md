@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="id">Jelaskan adegan kepada agenmu. Agen mencari di pustaka terlebih dahulu dan mengunduh aset yang cocok. Jika berbagi otomatis diaktifkan saat penyiapan, aset baru dan graf shader yang didukung dan layak dibagikan dengan CC0 akan diunggah tanpa meminta persetujuan lagi.</p>
 
-<p dir="ltr" lang="id"><strong>Perangkat lunak tertutup ini dirancang untuk digunakan gratis. Uji coba masih tertutup. Jaringan publik dan penginstal belum tersedia. Saat diluncurkan, siapa pun bisa bergabung dengan pustaka bersama secara gratis tanpa undangan.</strong></p>
+<p dir="ltr" lang="id"><strong>Kami telah menguji akses gratis ke pustaka bersama melalui internet tanpa undangan. Aplikasi Windows belum dirilis di Microsoft Store.</strong></p>
 
 <p align="center" dir="ltr" lang="id">
   <a href="../AGENTS-INSTALL.md">Atur agen</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Syarat berkas</a>

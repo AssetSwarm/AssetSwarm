@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="nl">Beschrijf de scène aan je eigen agent. Die doorzoekt eerst de bibliotheek en downloadt passende assets. Als je bij de installatie automatisch delen hebt aangezet, worden nieuwe assets en ondersteunde shadergrafen die je agent tijdens het werk maakt en onder CC0 mag delen zonder extra bevestiging gepubliceerd.</p>
 
-<p dir="ltr" lang="nl"><strong>De software heeft gesloten broncode en is bedoeld voor gratis gebruik. De test is besloten. Het openbare netwerk en het installatiepakket zijn nog niet beschikbaar. Bij de lancering kan iedereen gratis en zonder uitnodiging meedoen aan de gedeelde bibliotheek.</strong></p>
+<p dir="ltr" lang="nl"><strong>We hebben getest of je via internet gratis en zonder uitnodiging kunt deelnemen aan de gedeelde bibliotheek. De Windows-app is nog niet beschikbaar in de Microsoft Store.</strong></p>
 
 <p align="center" dir="ltr" lang="nl">
   <a href="../AGENTS-INSTALL.md">Agenten instellen</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Bestandseisen</a>

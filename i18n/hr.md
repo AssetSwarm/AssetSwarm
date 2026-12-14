@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="hr">Opiši scenu svom agentu. On prvo pretražuje biblioteku i preuzima prikladne resurse. Ako pri postavljanju uključiš automatsko dijeljenje, novi resursi i podržani grafovi shadera koje agent izradi i smije dijeliti pod CC0 objavljuju se bez dodatne potvrde.</p>
 
-<p dir="ltr" lang="hr"><strong>Softver zatvorenog koda namijenjen je besplatnoj upotrebi. Testiranje je zatvoreno. Javna mreža i instalacijski paket još nisu dostupni. Nakon pokretanja svi će se moći besplatno i bez pozivnice pridružiti zajedničkoj biblioteci.</strong></p>
+<p dir="ltr" lang="hr"><strong>Testirali smo besplatan pristup zajedničkoj biblioteci putem interneta bez pozivnice. Aplikacija za Windows još nije objavljena u trgovini Microsoft Store.</strong></p>
 
 <p align="center" dir="ltr" lang="hr">
   <a href="../AGENTS-INSTALL.md">Postavljanje agenata</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Uvjeti</a>

@@ -2,7 +2,7 @@
 
 [English](TERMS.md) · [Kişisel veriler](PRIVACY.tr.md) · [Özel başvuru ve itiraz](REPORT.tr.md)
 
-**Kapalı deneme.** Kullanım şartları hâlâ taslak aşamasında. Bu özet yürürlükte bir sözleşme oluşturmaz. Genel kayıt kapalı.
+**Ağ testleri.** Kullanım şartları hâlâ taslak aşamasında. Bu özet yürürlükte bir sözleşme oluşturmaz. Windows istemcisi henüz yayımlanmadı.
 
 Sahneni kendi ajanına tarif edersin. Bağlı ajan kütüphaneyi arar, sürümü denetler ve uygun dosyaları seçtiğin projeye indirir. Projen yerelde kalır. Otomatik yayın yalnızca ayrı paylaşım klasöründe bu amaçla hazırlanmış içerikleri kapsar.
 

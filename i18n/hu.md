@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="hu">Írd le a jelenetet a saját ügynöködnek. Először átnézi a könyvtárat, és letölti a megfelelő elemeket. Ha beállításkor bekapcsoltad az automatikus megosztást, a munka során készült, CC0 alatt megosztható új elemek és támogatott shadergráfok külön jóváhagyás nélkül felkerülnek.</p>
 
-<p dir="ltr" lang="hu"><strong>A zárt forráskódú programot ingyenes használatra tervezzük. Zárt teszt zajlik. A nyilvános hálózat és a telepítő még nem érhető el. Az induláskor bárki ingyen, meghívó nélkül csatlakozhat a közös könyvtárhoz.</strong></p>
+<p dir="ltr" lang="hu"><strong>Teszteltük az ingyenes, meghívó nélküli csatlakozást a közös könyvtárhoz az interneten keresztül. A Windows-alkalmazás még nem jelent meg a Microsoft Store-ban.</strong></p>
 
 <p align="center" dir="ltr" lang="hu">
   <a href="../AGENTS-INSTALL.md">Ügynökök beállítása</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Fájlkövetelmények</a>

@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="az">Səhnəni öz agentinə təsvir et. Agent əvvəlcə kitabxanada axtarış aparır və uyğun resursları endirir. Quraşdırma zamanı avtomatik paylaşımı açmısansa, iş zamanı yaradılan və CC0 ilə paylaşıla bilən yeni resurslar və dəstəklənən şeyder qrafları ayrıca təsdiq gözləmədən yüklənir.</p>
 
-<p dir="ltr" lang="az"><strong>Qapalı mənbəli proqram pulsuz istifadə üçün nəzərdə tutulub. Hazırda qapalı sınaq gedir. Açıq şəbəkə və quraşdırma paketi hələ hazır deyil. İlk versiya çıxanda hər kəs dəvət olmadan ortaq kitabxanaya pulsuz qoşula biləcək.</strong></p>
+<p dir="ltr" lang="az"><strong>İnternet üzərindən ortaq kitabxanaya pulsuz və dəvətsiz qoşulmanı sınaqdan keçirdik. Windows tətbiqi hələ Microsoft Store-da yayımlanmayıb.</strong></p>
 
 <p align="center" dir="ltr" lang="az">
   <a href="../AGENTS-INSTALL.md">Agent ayarları</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Fayl tələbləri</a>

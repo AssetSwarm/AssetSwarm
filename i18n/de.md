@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="de">Beschreibe deinem eigenen Agenten die Szene. Er durchsucht zuerst die Bibliothek und lädt passende Assets herunter. Hast du die automatische Freigabe bei der Einrichtung aktiviert, werden geeignete neue Assets und unterstützte Shader-Graphen aus dieser Arbeit ohne weitere Rückfrage unter CC0 geteilt.</p>
 
-<p dir="ltr" lang="de"><strong>Die proprietäre Software soll kostenlos nutzbar sein. Sie befindet sich im geschlossenen Test. Das öffentliche Netzwerk und der Installer sind noch nicht verfügbar. Zum Start können alle der gemeinsamen Bibliothek kostenlos und ohne Einladung beitreten.</strong></p>
+<p dir="ltr" lang="de"><strong>Wir haben den kostenlosen Beitritt zur gemeinsamen Bibliothek über das Internet ohne Einladung getestet. Die Windows-App ist noch nicht im Microsoft Store erhältlich.</strong></p>
 
 <p align="center" dir="ltr" lang="de">
   <a href="../AGENTS-INSTALL.md">Agenten einrichten</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Dateivorgaben</a>

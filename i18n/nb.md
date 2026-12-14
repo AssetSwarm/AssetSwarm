@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="nb">Beskriv scenen for din egen agent. Den søker først i biblioteket og laster ned passende ressurser. Hvis du valgte automatisk deling under oppsettet, publiseres nye ressurser og støttede shadergrafer agenten lager og kan dele under CC0 uten nye spørsmål.</p>
 
-<p dir="ltr" lang="nb"><strong>Programmet har lukket kildekode og er ment å være gratis. Testen er privat. Offentlig nettverk og installasjonspakke er ennå ikke tilgjengelige. Ved lansering kan alle bli med i det felles biblioteket gratis og uten invitasjon.</strong></p>
+<p dir="ltr" lang="nb"><strong>Vi har testet gratis tilgang til det felles biblioteket over internett uten invitasjon. Windows-appen er ennå ikke tilgjengelig i Microsoft Store.</strong></p>
 
 <p align="center" dir="ltr" lang="nb">
   <a href="../AGENTS-INSTALL.md">Agentoppsett</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Filkrav</a>

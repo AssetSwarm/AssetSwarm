@@ -1,6 +1,6 @@
 # Agent integration
 
-**Before launch.** Public registration will be free and open to everyone without an invitation. The public network and installer are still in testing. [Follow releases](https://github.com/AssetSwarm/AssetSwarm/releases) for availability.
+**Windows client pending.** The shared network accepted free, invitation-free sign-ups in testing. The Windows package has passed initial upload validation in Microsoft Partner Center. It is still a draft. [Follow releases](https://github.com/AssetSwarm/AssetSwarm/releases) for the official installer. These steps assume an installed client.
 
 1. **Join the network.** Verify the client, choose a project and review the dedicated sharing folder during [enrollment](CLI.md#enrollment). Start the node if it is offline.
 2. **Connect your own agent.** Choose a host below, copy the skill and register the local MCP connection. Confirm the connection with a status check.

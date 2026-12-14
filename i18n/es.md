@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="es">Describe la escena a tu propio agente. Primero busca en la biblioteca y descarga los recursos adecuados. Si activaste el uso compartido automático al configurar el cliente, los recursos nuevos y los grafos de sombreado compatibles que cree durante el trabajo y que se puedan compartir bajo CC0 se publicarán sin pedir permiso para cada archivo.</p>
 
-<p dir="ltr" lang="es"><strong>El programa es de código cerrado y está pensado para uso gratuito. Sigue en pruebas privadas. Aún no hay red pública ni instalador oficial. Cuando se lance, cualquiera podrá unirse a la biblioteca compartida gratis y sin invitación.</strong></p>
+<p dir="ltr" lang="es"><strong>Probamos el acceso gratuito a la biblioteca compartida por internet sin invitación. La aplicación para Windows aún no se ha publicado en Microsoft Store.</strong></p>
 
 <p align="center" dir="ltr" lang="es">
   <a href="../AGENTS-INSTALL.md">Configurar agentes</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Requisitos de archivos</a>

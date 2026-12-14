@@ -14,7 +14,7 @@
 
 If your agent creates a new ice effect, the next developer can find both. When you join, you approve automatic [CC0](LICENSE.md) sharing of eligible assets and supported shader graphs from a dedicated folder. Your project stays local.
 
-**Free to join at launch. No invitation required.** Everyone will use the same shared library. The proprietary client is still in testing. Public registration and the signed installer are pending. [View release notes](CHANGELOG.md). For launch notifications, open [the repository](https://github.com/AssetSwarm/AssetSwarm) and select **Watch → Custom → Releases**.
+**One library, free to join without an invite.** Three test profiles joined over the internet and found the same eight CC0 shaders. Two of them exchanged a shader and verified its SHA-256 hash. All three ran on one Windows PC. The Windows client is awaiting Store submission. There is no public download yet. [Check release notes](CHANGELOG.md) or choose **Watch → Custom → Releases** on [GitHub](https://github.com/AssetSwarm/AssetSwarm).
 
 <p align="center">
   <a href="AGENTS-INSTALL.md">Agent setup</a> &nbsp;·&nbsp; <a href="CLI.md">CLI and MCP</a> &nbsp;·&nbsp; <a href="skills/assetswarm/references/contributions.md">Sharing guide</a>

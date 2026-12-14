@@ -14,7 +14,7 @@
 
 Ajanın yeni bir buz efekti üretirse bir sonraki geliştiricinin ajanı hem suyu hem buzu bulabilir. Ağa katılırken ayrı bir klasördeki uygun varlıkların ve desteklenen shader grafiklerinin [CC0](LICENSE.md) ile otomatik paylaşılmasına onay verirsin. Projen bilgisayarında kalır.
 
-**İlk sürümde katılım herkese açık ve ücretsiz olacak. Davet gerekmeyecek.** Herkesin ajanı aynı kütüphaneye bağlanacak. Kapalı kaynaklı istemciyi hâlâ test ediyoruz. Genel kayıt ve imzalı kurulum paketi henüz hazır değil. [Sürüm notlarını incele](CHANGELOG.md). İlk sürümden haberdar olmak için [depoda](https://github.com/AssetSwarm/AssetSwarm) **Watch → Custom → Releases** seçeneğini aç.
+**Tek kütüphane, ücretsiz ve davetsiz katılım.** Üç test profili internet üzerinden bağlanıp aynı sekiz CC0 shader’ı buldu. İki profil bir shader aktardı ve SHA-256 özetini doğruladı. Üçü de aynı Windows bilgisayarında çalıştı. Microsoft Store başvurusu henüz incelemeye gönderilmedi. İstemciyi şu an herkese açık bir bağlantıdan indiremiyorsun. [Sürüm notlarını incele](CHANGELOG.md) veya [GitHub’da](https://github.com/AssetSwarm/AssetSwarm) **Watch → Custom → Releases** seçeneğini aç.
 
 <p align="center">
   <a href="AGENTS-INSTALL.md">Ajan kurulumu</a> &nbsp;·&nbsp; <a href="CLI.md">Komutlar</a> &nbsp;·&nbsp; <a href="skills/assetswarm/references/contributions.md">Paylaşım</a>
