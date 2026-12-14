@@ -4,7 +4,7 @@ Run `assetswarm --help` for the installed command set. Replace uppercase argumen
 
 ## Enrollment
 
-**The network accepts devices without invitations.** The Windows client is pending Store submission. After release, enrollment is free. The client includes the network address and the server's public key.
+**The network accepts devices without invitations.** The Windows client has been submitted for Store certification. After release, enrollment is free. The client includes the network address and the server's public key.
 
 On Windows, choose **Join network**. Review the participation terms and privacy notice. If you accept the terms, choose an existing project for imports, review the separate sharing folder and confirm automatic CC0 sharing if you agree. The node starts in the background. Keep private work and third-party packs out of the sharing folder.
 
