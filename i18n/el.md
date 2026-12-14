@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="el">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Γρήγορη ρύθμιση</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="el"><strong>Επικόλλησε το κείμενο στη συνομιλία με τον agent σου</strong> · <a href="../AGENTS-INSTALL.md#windows">Η έκδοση Windows δεν έχει κυκλοφορήσει ακόμη</a></p>
+<p align="center" dir="ltr" lang="el">
+  <strong>⚡ Γρήγορη ρύθμιση</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="el"><strong>Επικόλλησε το κείμενο στη συνομιλία με τον agent σου</strong> · <a href="../AGENTS-INSTALL.md#windows">Εγκατάσταση στα Windows</a></p>
 
 ```text
 Ρύθμισε το AssetSwarm σύμφωνα με αυτόν τον οδηγό.
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="ltr" lang="el">Περίγραψε τη σκηνή στον δικό σου βοηθό. Ψάχνει πρώτα στη βιβλιοθήκη και κατεβάζει τους κατάλληλους πόρους. Αν ενεργοποίησες την αυτόματη κοινοποίηση κατά τη ρύθμιση, οι νέοι πόροι και τα υποστηριζόμενα γραφήματα shader που δημιουργεί και μπορεί να διαθέσει με CC0 δημοσιεύονται χωρίς νέα επιβεβαίωση.</p>
 
-<p dir="ltr" lang="el"><strong>Δοκιμάσαμε τη δωρεάν σύνδεση στην κοινόχρηστη βιβλιοθήκη μέσω διαδικτύου χωρίς πρόσκληση. Η εφαρμογή για Windows δεν έχει κυκλοφορήσει ακόμη στο Microsoft Store.</strong></p>
+<p dir="ltr" lang="el"><strong>Συνδέσου δωρεάν χωρίς πρόσκληση. Για μια ρεαλιστική λίμνη, ο βοηθός σου αποκλείει τα στυλιζαρισμένα εφέ νερού.</strong></p>
 
 <p align="center" dir="ltr" lang="el">
   <a href="../AGENTS-INSTALL.md">Ρύθμιση πρακτόρων</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Προδιαγραφές</a>
 </p>
 
 <p align="center" dir="ltr" lang="el">
-  <a href="../TERMS.md">Όροι χρήσης</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Απόρρητο</a> &nbsp;·&nbsp; <a href="../REPORT.md">Αναφορές και ενστάσεις</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Όροι χρήσης</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Απόρρητο</a> &nbsp;·&nbsp; <a href="../REPORT.md">Αναφορές και ενστάσεις</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="el">Αναζήτηση με περιγραφή</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="ltr" lang="el"><strong>Αναζήτηση με περιγραφή · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="el"><a href="../CLI.md#discovery-and-import">Έλεγχος έκδοσης · Επαλήθευση λήψης</a></p>

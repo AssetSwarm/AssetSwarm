@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="ja">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ クイック設定</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="ja"><strong>エージェントのチャットに貼り付ける</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows 版は未公開です</a></p>
+<p align="center" dir="ltr" lang="ja">
+  <strong>⚡ クイック設定</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ja"><strong>エージェントのチャットに貼り付ける</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows へのインストール</a></p>
 
 ```text
 このガイドに従って AssetSwarm を設定してください。
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="ltr" lang="ja">自分のエージェントにシーンを伝えます。エージェントはまずライブラリを検索し、適した素材をダウンロードします。初期設定で自動共有を有効にすると、作業中に新しく作った素材や対応形式のシェーダーグラフのうち、CC0 で共有できるものは個別の確認なしで公開されます。</p>
 
-<p dir="ltr" lang="ja"><strong>インターネット経由で、招待なしで共有ライブラリに無料で参加できることを確認しました。Windows アプリは Microsoft Store での公開前です。</strong></p>
+<p dir="ltr" lang="ja"><strong>招待不要で無料で参加できます。リアルな湖を作りたいと伝えると、エージェントはアニメ調の水面シェーダーを候補から外します。</strong></p>
 
 <p align="center" dir="ltr" lang="ja">
   <a href="../AGENTS-INSTALL.md">エージェント設定</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">ファイル要件</a>
 </p>
 
 <p align="center" dir="ltr" lang="ja">
-  <a href="../TERMS.md">利用規約</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">プライバシー</a> &nbsp;·&nbsp; <a href="../REPORT.md">報告と異議申し立て</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">利用規約</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">プライバシー</a> &nbsp;·&nbsp; <a href="../REPORT.md">報告と異議申し立て</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="ja">説明から探す</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="ltr" lang="ja"><strong>説明から探す · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="ja"><a href="../CLI.md#discovery-and-import">バージョンを確認 · ダウンロードを検証</a></p>

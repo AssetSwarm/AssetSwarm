@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="ru">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Быстрая настройка</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="ru"><strong>Вставьте в чат с агентом</strong> · <a href="../AGENTS-INSTALL.md#windows">Версия для Windows ещё не вышла</a></p>
+<p align="center" dir="ltr" lang="ru">
+  <strong>⚡ Быстрая настройка</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ru"><strong>Вставьте в чат с агентом</strong> · <a href="../AGENTS-INSTALL.md#windows">Установка в Windows</a></p>
 
 ```text
 Настрой AssetSwarm по этой инструкции.
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="ltr" lang="ru">Опишите сцену своему агенту. Он сначала ищет подходящие материалы в библиотеке и загружает их в проект. Если при настройке вы включили автоматический обмен, новые ресурсы и поддерживаемые графы шейдеров, которые агент создаёт для сцены и вправе передать под CC0, публикуются без повторного запроса.</p>
 
-<p dir="ltr" lang="ru"><strong>Мы проверили бесплатное подключение к общей библиотеке через интернет без приглашения. Приложение для Windows пока не опубликовано в Microsoft Store.</strong></p>
+<p dir="ltr" lang="ru"><strong>Подключайтесь бесплатно и без приглашения. Если вы попросите создать реалистичное озеро, агент исключит стилизованные шейдеры воды.</strong></p>
 
 <p align="center" dir="ltr" lang="ru">
   <a href="../AGENTS-INSTALL.md">Настройка агентов</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Требования к файлам</a>
 </p>
 
 <p align="center" dir="ltr" lang="ru">
-  <a href="../TERMS.md">Условия использования</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Конфиденциальность</a> &nbsp;·&nbsp; <a href="../REPORT.md">Жалобы и апелляции</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Условия использования</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Конфиденциальность</a> &nbsp;·&nbsp; <a href="../REPORT.md">Жалобы и апелляции</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="ru">Поиск по описанию</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="ltr" lang="ru"><strong>Поиск по описанию · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="ru"><a href="../CLI.md#discovery-and-import">Проверка версии · Проверка загрузки</a></p>

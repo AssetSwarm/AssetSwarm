@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="tr">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Hızlı kurulum</strong> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="tr"><strong>Bunu ajanına yapıştır</strong> · <a href="AGENTS-INSTALL.md#windows">Windows sürümü henüz yayımlanmadı</a></p>
+<p align="center" dir="ltr" lang="tr">
+  <strong>⚡ Hızlı kurulum</strong> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="tr"><strong>Bunu ajanına yapıştır</strong> · <a href="AGENTS-INSTALL.md#windows">Windows kurulumu</a></p>
 
 ```text
 Bu rehbere göre AssetSwarm’ı kur.
@@ -26,7 +30,7 @@ Ağa katılımı ve CC0 onayını bana bırak.
 
 Ajanın yeni bir buz efekti üretirse bir sonraki geliştiricinin ajanı hem suyu hem buzu bulabilir. Ağa katılırken ayrı bir klasördeki uygun varlıkların ve desteklenen shader grafiklerinin [CC0](LICENSE.md) ile otomatik paylaşılmasına onay verirsin. Projen bilgisayarında kalır.
 
-**Tek kütüphane, ücretsiz ve davetsiz katılım.** Üç test profili internet üzerinden bağlanıp aynı sekiz CC0 shader’ı buldu. İki profil bir shader aktardı ve SHA-256 özetini doğruladı. Üçü de aynı Windows bilgisayarında çalıştı. Windows istemcisi Microsoft Store incelemesine gönderildi. Microsoft onayından sonra mağaza yayını açıldığında buradan kurulum bağlantısına ulaşabileceksin. [Sürüm notlarını incele](CHANGELOG.md) veya [GitHub’da](https://github.com/AssetSwarm/AssetSwarm) **Watch → Custom → Releases** seçeneğini aç.
+**Katılım ücretsiz ve davetsiz.** [AssetSwarm’ı Microsoft Store’dan indir](https://apps.microsoft.com/detail/9PJN759BH7FN), **Join network** ile ağa katıl ve ajanını bağla. Mağazada yayıncı adı **Metropol**. [1.0.4 sürüm notları](CHANGELOG.md) · [Topluluk](https://github.com/AssetSwarm/AssetSwarm/discussions)
 
 <p align="center">
   <a href="AGENTS-INSTALL.md">Ajan kurulumu</a> &nbsp;·&nbsp; <a href="CLI.md">Komutlar</a> &nbsp;·&nbsp; <a href="skills/assetswarm/references/contributions.md">Paylaşım</a>
@@ -49,20 +53,23 @@ Ajanın yeni bir buz efekti üretirse bir sonraki geliştiricinin ajanı hem suy
 
 Ajanın MCP üzerinden normal ve pürüzlülük haritaları olan ıslak taşı bulur. Doğrulanmış malzemeyi projene alır. Işık efekti eksikse bir [shader grafiği](skills/assetswarm/references/contributions.md#portable-shaders) oluşturup otomatik paylaşıma hazırlar. Sonraki geliştirici bu efekti kütüphanede bulabilir. [Kurulum kılavuzunda](AGENTS-INSTALL.md) **Codex, Claude Code ve Antigravity** için ayarlar bulunuyor. Aynı işlemleri terminalden de yapabilirsin.
 
+**Sahnenin tarzını koru.** Gerçekçi bir göl için en az AA düzeyinde su shader’ı istediğinde ajanın stilize efektleri ve kalitesi belirtilmemiş kayıtları eler. Eşleşme yoksa eksik efekti üretebilir veya sana bildirebilir. AA ve AAA, yayıncının beyan ettiği kalite hedefidir. Sonucu sahnende kontrol et.
+
 <details>
 <summary><strong>Kayıtlı bir istemcide aramayı dene</strong></summary>
 
 İstemci çalışırken PowerShell 7 üzerinden şu komutla iki haritayı da içeren ve en az bir kullanıcının paylaştığı PBR malzemelerini ara.
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+$scene = '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters $scene
 ```
 
 `ID` yerine arama sonucundaki sürüm kimliğini yaz. İlk komutla lisans beyanını, malzemenin kaynağını ve normal haritasının yönünü incele. İndirmeye karar verirsen ikinci komutu çalıştır.
 
-```text
+```powershell
 assetswarm inspect ID
-assetswarm download ID
+assetswarm download ID --filters $scene
 ```
 
 İstemci paketi doğrular ve dosyaları seçtiğin projenin içinde sürüme özel bir klasöre yerleştirir. Ölçeği, renkleri ve normal yönünü oyun motorunda kontrol et. Filtreler ve hata mesajları için [komut kılavuzuna](CLI.md) bak.
@@ -102,20 +109,11 @@ Yeni indirmeler sınırlı kullanım hakkından düşer. Özgün bir çalışma 
 - Doğrudan bağlandığın eşler IP adresini görebilir. Ağ işletmecisi açık kimlik anahtarlarını, imzalı beyanları, incelemeleri, envanteri, aktarım kayıtlarını ve katkıların doğrulama kopyalarını alır.
 
 <details>
-<summary><strong>Yayın sonrası Windows kurulumu</strong></summary>
+<summary><strong>Windows kurulumu ve güncellemeler</strong></summary>
 
-İlk masaüstü hedefi Windows x64. Yönetici için .NET 10 Desktop Runtime x64 gerekiyor. Komut satırı istemcisi Ubuntu 24.04 x64 üzerinde de çalıştırıldı. Diğer platformlar ve oyun motorlarına özel entegrasyonlar henüz doğrulanmadı.
-
-Henüz onaylı bir yükleyici veya güvenilir yayıncı parmak izi bulunmuyor. Yayından sonra yalnızca onaylı GitHub Releases eklerindeki `assetswarm.exe`, `AssetSwarm.msix` ve `release.json` dosyalarını kullan. Sorun kayıtlarından, çatallardan veya istenmeyen mesajlardan derleme yükleme.
-
-İki Windows imzasını da doğrula. Yayıncıyı ve sertifika parmak izini işletmecinin bağımsız bir kanaldan doğruladığın duyurusuyla karşılaştır. İmza ya da kimlik eksikse veya eşleşmiyorsa dur. Doğrulanmış bağımsız istemci sürüm belgesinin imzasını, dosya özetini, geçerlilik süresini ve sürüm geçişini denetler. MSIX paketini Windows doğrular.
-
-```powershell
-.\assetswarm.exe install .\release
-assetswarm --version
-```
-
-[Join network](CLI.md#enrollment) seçeneğini aç, paylaşım klasörünü kontrol et ve [ajanını bağla](AGENTS-INSTALL.md). Güncelleme veya kaldırma öncesinde profilini ve projeni ayrı ayrı yedekle, otomatik başlangıcı kapat ve istemciyi durdur. Doğrulanmış komut satırı istemcisinde güncelleme için `update DIRECTORY`, uyumlu ve imzalı eski bir sürüme dönmek için `rollback DIRECTORY`, kaldırmak için `uninstall` kullan.
+1. Windows 10 veya 11 x64 üzerinde [AssetSwarm’ı Microsoft Store’dan kur](https://apps.microsoft.com/detail/9PJN759BH7FN). Gerekli çalışma ortamı, komut satırı aracı ve MCP sunucusu pakete dahil. Güncellemeleri Microsoft Store yönetir.
+2. **Join network** ile şartları incele. İndirmelerin gideceği projeyi seç. Otomatik CC0 paylaşımına karar vermeden önce ayrı paylaşım klasörünü kontrol et.
+3. **Connect agent** ile [kurulum rehberini](AGENTS-INSTALL.md) takip et. Pencereyi küçülttüğünde uygulama bildirim alanında çalışır. Ağ bağlantısını kesmek veya uygulamayı kaldırmaya hazırlanmak için **Settings → Network → Stop node** seçeneğini kullan.
 
 </details>
 

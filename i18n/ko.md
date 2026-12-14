@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="ko">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ 빠른 설정</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="ko"><strong>에이전트 채팅에 붙여넣으세요</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows 버전 출시 전</a></p>
+<p align="center" dir="ltr" lang="ko">
+  <strong>⚡ 빠른 설정</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ko"><strong>에이전트 채팅에 붙여넣으세요</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows 설치 방법</a></p>
 
 ```text
 이 안내에 따라 AssetSwarm을 설정해 줘.
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="ltr" lang="ko">자신의 에이전트에게 장면을 설명하세요. 에이전트가 먼저 라이브러리를 검색해 알맞은 에셋을 내려받습니다. 초기 설정에서 자동 공유를 켜면 작업 중 새로 만든 에셋과 지원되는 셰이더 그래프 중 CC0로 공유할 수 있는 항목이 개별 확인 없이 자동으로 올라갑니다.</p>
 
-<p dir="ltr" lang="ko"><strong>인터넷을 통해 초대 없이 무료로 공유 라이브러리에 참여할 수 있는지 확인했습니다. Windows 앱은 아직 Microsoft Store에 출시되지 않았습니다.</strong></p>
+<p dir="ltr" lang="ko"><strong>초대 없이 무료로 참여하세요. 사실적인 호수를 요청하면 에이전트가 만화풍 물 셰이더를 후보에서 제외합니다.</strong></p>
 
 <p align="center" dir="ltr" lang="ko">
   <a href="../AGENTS-INSTALL.md">에이전트 설정</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">파일 요건</a>
 </p>
 
 <p align="center" dir="ltr" lang="ko">
-  <a href="../TERMS.md">이용약관</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">개인정보 처리방침</a> &nbsp;·&nbsp; <a href="../REPORT.md">신고 및 이의 제기</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">이용약관</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">개인정보 처리방침</a> &nbsp;·&nbsp; <a href="../REPORT.md">신고 및 이의 제기</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="ko">설명으로 검색</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="ltr" lang="ko"><strong>설명으로 검색 · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="ko"><a href="../CLI.md#discovery-and-import">버전 확인 · 다운로드 검증</a></p>

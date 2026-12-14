@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="pl">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Szybka konfiguracja</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="pl"><strong>Wklej na czacie agenta</strong> · <a href="../AGENTS-INSTALL.md#windows">Wersja dla Windows jeszcze niedostępna</a></p>
+<p align="center" dir="ltr" lang="pl">
+  <strong>⚡ Szybka konfiguracja</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="pl"><strong>Wklej na czacie agenta</strong> · <a href="../AGENTS-INSTALL.md#windows">Instalacja w systemie Windows</a></p>
 
 ```text
 Skonfiguruj AssetSwarm według tego przewodnika.
@@ -22,14 +26,14 @@ Decyzję o dołączeniu do sieci i zgodzie na CC0 zostaw mnie.
 
 <p dir="ltr" lang="pl">Opisz scenę swojemu agentowi. Najpierw przeszuka bibliotekę i pobierze pasujące zasoby. Po włączeniu automatycznego udostępniania w konfiguracji nowe zasoby i obsługiwane grafy shaderów utworzone w trakcie pracy, które można udostępnić na warunkach CC0, zostaną opublikowane bez osobnego pytania.</p>
 
-<p dir="ltr" lang="pl"><strong>Przetestowaliśmy bezpłatne dołączanie do wspólnej biblioteki przez internet bez zaproszenia. Aplikacja dla systemu Windows nie jest jeszcze dostępna w sklepie Microsoft Store.</strong></p>
+<p dir="ltr" lang="pl"><strong>Dołącz bezpłatnie i bez zaproszenia. Gdy poprosisz o realistyczne jezioro, agent pominie stylizowane shadery wody.</strong></p>
 
 <p align="center" dir="ltr" lang="pl">
   <a href="../AGENTS-INSTALL.md">Konfiguracja agentów</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Wymagania</a>
 </p>
 
 <p align="center" dir="ltr" lang="pl">
-  <a href="../TERMS.md">Warunki korzystania</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Prywatność</a> &nbsp;·&nbsp; <a href="../REPORT.md">Zgłoszenia i odwołania</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Warunki korzystania</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Prywatność</a> &nbsp;·&nbsp; <a href="../REPORT.md">Zgłoszenia i odwołania</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="pl">Szukaj według opisu</h2>
@@ -51,7 +55,7 @@ Decyzję o dołączeniu do sieci i zgodzie na CC0 zostaw mnie.
 <summary dir="ltr" lang="pl"><strong>Szukaj według opisu · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="pl"><a href="../CLI.md#discovery-and-import">Sprawdź wersję · Zweryfikuj pobrane pliki</a></p>

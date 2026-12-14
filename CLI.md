@@ -4,7 +4,7 @@ Run `assetswarm --help` for the installed command set. Replace uppercase argumen
 
 ## Enrollment
 
-**The network accepts devices without invitations.** The Windows client has been submitted for Store certification. After release, enrollment is free. The client includes the network address and the server's public key.
+**[Get AssetSwarm from Microsoft Store](https://apps.microsoft.com/detail/9PJN759BH7FN)** for Windows 10/11 x64. The publisher is Metropol. The CLI and local MCP server are included. Enrollment is free and requires no invitation. The client includes the network address and the server's public key.
 
 On Windows, choose **Join network**. Review the participation terms and privacy notice. If you accept the terms, choose an existing project for imports, review the separate sharing folder and confirm automatic CC0 sharing if you agree. The node starts in the background. Keep private work and third-party packs out of the sharing folder.
 
@@ -26,9 +26,10 @@ The final command runs until stopped. Use another shell for operations. Keep you
 ```powershell
 assetswarm status
 assetswarm contribution
-assetswarm search "damp medieval dungeon flooring" --filters '{"category":"pbr","channels":["normal"],"min_seeders":1}'
+$scene = '{"category":"shader","style":"realistic","shader_type":"water","min_quality_tier":"AA","min_seeders":1}'
+assetswarm search "water" --filters $scene
 assetswarm inspect ID
-assetswarm download ID
+assetswarm download ID --filters $scene
 assetswarm inspect ID --cached
 ```
 
@@ -39,11 +40,18 @@ Use PowerShell 7 or a shell preserving JSON quotes. Success emits JSON. Operatio
 | category | texture, pbr, static_mesh, sound or shader |
 | channels, resolution | Array of required roles, minimum shorter edge in pixels |
 | style, origin, license | Declared style, manual or ai, CC0-1.0 |
+| art_style, theme | Exact art direction and setting, for example photorealistic and fantasy |
+| shader_type | Shader only, for example water, ice, lava, energy or portal |
+| quality_tier, min_quality_tier | Choose one. Exact or minimum publisher target in ascending order of prototype, standard, AA, AAA |
 | max_bytes, max_polygons | Maximum distribution bytes and triangle count |
 | min_seeders, min_quality | Minimum live replicas and quality score |
 | status, version | provisional or reviewed, exact version ID |
 | engine | png, glb, wav, glsl or hlsl. The shader filters return portable graphs. Generic unreal, unity, godot and blender filters exclude shaders. Verify compatibility locally. |
 | rig, animation | Currently yield no matches |
+
+The extended labels and filtered download require a compatible client and catalog. Check `assetswarm download --help` for `--filters`. The scene example includes AA and AAA water shaders and excludes unlabeled quality, stylized and neutral work. Reuse the filters for download so that an incompatible ID fails with `SCENE_MISMATCH` before transfer. An empty result means the agent should create the missing part or report the gap. An unfiltered ID download has no scene context.
+
+Online inspection exposes `classification` and `tier_source`. A publisher's tier is separate from the numeric community score in `stats.quality`. Older entries can derive a shader type from existing tags and remain unrated. See [classification guidance](skills/assetswarm/references/contributions.md#classifying-new-work).
 
 A download returns an `imported` directory inside the enrolled project, `sha256`, `id` and transfer details. Check color, normal direction, scale and import behavior in trusted local tools. Conflicting files cause `IMPORT_CONFLICT`. Each version gets its own folder. Imports persist after revocation. Never execute metadata or untrusted content.
 
@@ -68,6 +76,9 @@ Settings accept `upload_bps` and `download_bps` in bytes per second, `daily` and
 | Code | Suggested response |
 | --- | --- |
 | NODE_OFFLINE, NOT_INITIALIZED | Check profile, enrollment and independent process |
+| SCENE_MISMATCH | The version does not meet the requested filters. Keep the scene constraints and check a different version |
+| FILTER_CONFLICT, TIER_CONFLICT | Resolve contradictory query and filter values. Choose either an exact or a minimum tier |
+| NODE_UPDATE_REQUIRED | Stop the older background node, then open the updated Store app before retrying the filtered download |
 | PAUSED, BANDWIDTH_LIMIT, DISK_LIMIT | Respect device settings. Wait for available capacity |
 | CONTRIBUTION_REQUIRED | Check balance and contribute eligible work |
 | RELAY_UNAVAILABLE, NO_PEER, OFFLINE | Retry later. Keep the trusted endpoint |
@@ -79,7 +90,7 @@ Settings accept `upload_bps` and `download_bps` in bytes per second, `daily` and
 Configure `assetswarm mcp` as described in [agent installation](AGENTS-INSTALL.md). The adapter speaks line-delimited JSON-RPC 2.0. After `initialize` and `notifications/initialized` use `tools/list` for schemas. Responses include `structuredContent`, a text rendering and `isError`. Send `notifications/cancelled` with `requestId` to cancel a pending call. Completed actions cannot be undone by cancellation.
 
 ```json
-{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"assetswarm_search","arguments":{"query":"wet stone floor","filters":{"category":"pbr"}}}}
+{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"assetswarm_search","arguments":{"query":"wet stone floor","filters":{"category":"pbr","style":"realistic"}}}}
 ```
 
 The tools use the `assetswarm_` prefix with search, inspect, download, prepare, validate, publish, variant, report, appeal, contribution, status, settings and pause. Settings are read-only. The device owner controls trust, paths, resumption, resource limits and installation. No arbitrary file, shell, URL, administration or credential tool is exposed.

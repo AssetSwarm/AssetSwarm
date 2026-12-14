@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="ms">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Persediaan pantas</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="ms"><strong>Tampal dalam sembang ejen anda</strong> · <a href="../AGENTS-INSTALL.md#windows">Versi Windows belum tersedia</a></p>
+<p align="center" dir="ltr" lang="ms">
+  <strong>⚡ Persediaan pantas</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ms"><strong>Tampal dalam sembang ejen anda</strong> · <a href="../AGENTS-INSTALL.md#windows">Pemasangan pada Windows</a></p>
 
 ```text
 Sediakan AssetSwarm mengikut panduan ini.
@@ -22,14 +26,14 @@ Biar saya sendiri mengesahkan penyertaan rangkaian dan perkongsian di bawah CC0.
 
 <p dir="ltr" lang="ms">Terangkan babak kepada ejen anda. Ejen mencari dalam pustaka dahulu dan memuat turun aset yang sesuai. Jika perkongsian automatik diaktifkan semasa persediaan, aset baharu dan graf shader yang disokong yang dihasilkan dan layak dikongsi di bawah CC0 akan dimuat naik tanpa pengesahan lagi.</p>
 
-<p dir="ltr" lang="ms"><strong>Kami telah menguji akses percuma ke pustaka bersama melalui internet tanpa jemputan. Aplikasi Windows belum diterbitkan di Microsoft Store.</strong></p>
+<p dir="ltr" lang="ms"><strong>Sertai secara percuma tanpa jemputan. Jika anda meminta tasik yang realistik, ejen anda akan mengetepikan shader air bergaya kartun.</strong></p>
 
 <p align="center" dir="ltr" lang="ms">
   <a href="../AGENTS-INSTALL.md">Tetapan ejen</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Syarat fail</a>
 </p>
 
 <p align="center" dir="ltr" lang="ms">
-  <a href="../TERMS.md">Syarat penggunaan</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privasi</a> &nbsp;·&nbsp; <a href="../REPORT.md">Laporan dan rayuan</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Syarat penggunaan</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privasi</a> &nbsp;·&nbsp; <a href="../REPORT.md">Laporan dan rayuan</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="ms">Cari melalui penerangan</h2>
@@ -51,7 +55,7 @@ Biar saya sendiri mengesahkan penyertaan rangkaian dan perkongsian di bawah CC0.
 <summary dir="ltr" lang="ms"><strong>Cari melalui penerangan · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="ms"><a href="../CLI.md#discovery-and-import">Semak versi · Sahkan muat turun</a></p>

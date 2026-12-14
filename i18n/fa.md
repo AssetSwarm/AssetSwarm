@@ -1,8 +1,12 @@
 <p align="center" dir="rtl" lang="fa">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ راه‌اندازی سریع</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="rtl" lang="fa"><strong>این متن را در گفت‌وگو با عامل خود جای‌گذاری کنید</strong> · <a href="../AGENTS-INSTALL.md#windows">نسخهٔ ویندوز هنوز منتشر نشده است</a></p>
+<p align="center" dir="rtl" lang="fa">
+  <strong>⚡ راه‌اندازی سریع</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="rtl" lang="fa"><strong>این متن را در گفت‌وگو با عامل خود جای‌گذاری کنید</strong> · <a href="../AGENTS-INSTALL.md#windows">نصب در ویندوز</a></p>
 
 ```text
 طبق این راهنما AssetSwarm را راه‌اندازی کن.
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="rtl" lang="fa">صحنه را برای عامل هوش مصنوعی خودتان توصیف کنید. عامل ابتدا کتابخانه را جست‌وجو می‌کند و موارد مناسب را دانلود می‌کند. اگر هنگام راه‌اندازی اشتراک‌گذاری خودکار را فعال کنید، دارایی‌های جدید و گراف‌های شیدر پشتیبانی‌شده‌ای که عامل می‌سازد و امکان انتشار آن‌ها تحت CC0 وجود دارد، بدون تأیید دوباره بارگذاری می‌شوند.</p>
 
-<p dir="rtl" lang="fa"><strong>پیوستن رایگان به کتابخانهٔ مشترک از طریق اینترنت و بدون دعوت‌نامه را آزمایش کردیم. برنامهٔ ویندوز هنوز در Microsoft Store منتشر نشده است.</strong></p>
+<p dir="rtl" lang="fa"><strong>رایگان و بدون دعوت‌نامه عضو شوید. اگر یک دریاچهٔ واقع‌گرایانه بخواهید، عامل شما شیدرهای آب با سبک کارتونی را کنار می‌گذارد.</strong></p>
 
 <p align="center" dir="rtl" lang="fa">
   <a href="../AGENTS-INSTALL.md">تنظیم عامل‌ها</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">شرایط فایل</a>
 </p>
 
 <p align="center" dir="rtl" lang="fa">
-  <a href="../TERMS.md">شرایط استفاده</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">حریم خصوصی</a> &nbsp;·&nbsp; <a href="../REPORT.md">گزارش و اعتراض</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">شرایط استفاده</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">حریم خصوصی</a> &nbsp;·&nbsp; <a href="../REPORT.md">گزارش و اعتراض</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="rtl" lang="fa">جست‌وجو با توضیح</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="rtl" lang="fa"><strong>جست‌وجو با توضیح · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="rtl" lang="fa"><a href="../CLI.md#discovery-and-import">بررسی نسخه · تأیید دانلود</a></p>

@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="hu">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Gyors beállítás</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="hu"><strong>Illeszd be az ügynököd csevegésébe</strong> · <a href="../AGENTS-INSTALL.md#windows">A Windows-verzió még nem jelent meg</a></p>
+<p align="center" dir="ltr" lang="hu">
+  <strong>⚡ Gyors beállítás</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="hu"><strong>Illeszd be az ügynököd csevegésébe</strong> · <a href="../AGENTS-INSTALL.md#windows">Telepítés Windowsra</a></p>
 
 ```text
 Állítsd be az AssetSwarmot az útmutató alapján.
@@ -22,14 +26,14 @@ A hálózati csatlakozást és a CC0 szerinti megosztás jóváhagyását bízd 
 
 <p dir="ltr" lang="hu">Írd le a jelenetet a saját ügynöködnek. Először átnézi a könyvtárat, és letölti a megfelelő elemeket. Ha beállításkor bekapcsoltad az automatikus megosztást, a munka során készült, CC0 alatt megosztható új elemek és támogatott shadergráfok külön jóváhagyás nélkül felkerülnek.</p>
 
-<p dir="ltr" lang="hu"><strong>Teszteltük az ingyenes, meghívó nélküli csatlakozást a közös könyvtárhoz az interneten keresztül. A Windows-alkalmazás még nem jelent meg a Microsoft Store-ban.</strong></p>
+<p dir="ltr" lang="hu"><strong>Csatlakozz ingyen, meghívó nélkül. Ha élethű tavat kérsz, az ügynököd kihagyja a stilizált vízárnyalókat.</strong></p>
 
 <p align="center" dir="ltr" lang="hu">
   <a href="../AGENTS-INSTALL.md">Ügynökök beállítása</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Fájlkövetelmények</a>
 </p>
 
 <p align="center" dir="ltr" lang="hu">
-  <a href="../TERMS.md">Felhasználási feltételek</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Adatvédelem</a> &nbsp;·&nbsp; <a href="../REPORT.md">Bejelentések és fellebbezések</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Felhasználási feltételek</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Adatvédelem</a> &nbsp;·&nbsp; <a href="../REPORT.md">Bejelentések és fellebbezések</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="hu">Keresés leírás alapján</h2>
@@ -51,7 +55,7 @@ A hálózati csatlakozást és a CC0 szerinti megosztás jóváhagyását bízd 
 <summary dir="ltr" lang="hu"><strong>Keresés leírás alapján · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="hu"><a href="../CLI.md#discovery-and-import">Verzió áttekintése · Letöltés ellenőrzése</a></p>

@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="sv">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Snabbstart</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="sv"><strong>Klistra in i agentens chatt</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows-versionen är ännu inte släppt</a></p>
+<p align="center" dir="ltr" lang="sv">
+  <strong>⚡ Snabbstart</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="sv"><strong>Klistra in i agentens chatt</strong> · <a href="../AGENTS-INSTALL.md#windows">Installation i Windows</a></p>
 
 ```text
 Konfigurera AssetSwarm enligt den här guiden.
@@ -22,14 +26,14 @@ Jag godkänner själv nätverksanslutning och delning under CC0.
 
 <p dir="ltr" lang="sv">Beskriv scenen för din egen agent. Den söker först i biblioteket och hämtar passande resurser. Om du slog på automatisk delning vid installationen publiceras nya resurser och shadergrafer i format som stöds utan fler frågor när de får delas under CC0.</p>
 
-<p dir="ltr" lang="sv"><strong>Vi har testat att ansluta till det gemensamma biblioteket via internet utan kostnad eller inbjudan. Windows-appen har ännu inte publicerats i Microsoft Store.</strong></p>
+<p dir="ltr" lang="sv"><strong>Gå med gratis utan inbjudan. När du ber om en realistisk sjö väljer din agent bort stiliserade vattenshaders.</strong></p>
 
 <p align="center" dir="ltr" lang="sv">
   <a href="../AGENTS-INSTALL.md">Agentinställningar</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Filkrav</a>
 </p>
 
 <p align="center" dir="ltr" lang="sv">
-  <a href="../TERMS.md">Användarvillkor</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Integritet</a> &nbsp;·&nbsp; <a href="../REPORT.md">Anmälningar och överklaganden</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Användarvillkor</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Integritet</a> &nbsp;·&nbsp; <a href="../REPORT.md">Anmälningar och överklaganden</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="sv">Sök med en beskrivning</h2>
@@ -51,7 +55,7 @@ Jag godkänner själv nätverksanslutning och delning under CC0.
 <summary dir="ltr" lang="sv"><strong>Sök med en beskrivning · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="sv"><a href="../CLI.md#discovery-and-import">Granska versionen · Verifiera hämtningen</a></p>

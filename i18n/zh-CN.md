@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="zh-CN">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ 快速设置</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="zh-CN"><strong>复制并粘贴到你的智能体中</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows 版尚未发布</a></p>
+<p align="center" dir="ltr" lang="zh-CN">
+  <strong>⚡ 快速设置</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="zh-CN"><strong>复制并粘贴到你的智能体中</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows 安装指南</a></p>
 
 ```text
 请按此指南配置 AssetSwarm。
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="ltr" lang="zh-CN">把场景描述给你自己的智能体。它先检索资源库，下载合适的素材。你在设置时启用自动共享后，智能体在制作场景时新建的、符合 CC0 条件的资源和受支持的着色器图会自动上传，无需逐个确认。</p>
 
-<p dir="ltr" lang="zh-CN"><strong>我们已通过互联网测试了免费、免邀请加入共享资源库的流程。Windows 客户端尚未在 Microsoft Store 发布。</strong></p>
+<p dir="ltr" lang="zh-CN"><strong>免费加入，无需邀请。想制作逼真的湖泊时，智能体会自动排除风格化的水面着色器。</strong></p>
 
 <p align="center" dir="ltr" lang="zh-CN">
   <a href="../AGENTS-INSTALL.md">智能体设置</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">文件要求</a>
 </p>
 
 <p align="center" dir="ltr" lang="zh-CN">
-  <a href="../TERMS.md">使用条款</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">隐私说明</a> &nbsp;·&nbsp; <a href="../REPORT.md">举报与申诉</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">使用条款</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">隐私说明</a> &nbsp;·&nbsp; <a href="../REPORT.md">举报与申诉</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="zh-CN">按描述搜索</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="ltr" lang="zh-CN"><strong>按描述搜索 · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="zh-CN"><a href="../CLI.md#discovery-and-import">查看版本信息 · 验证下载文件</a></p>

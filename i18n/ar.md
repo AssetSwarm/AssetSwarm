@@ -1,8 +1,12 @@
 <p align="center" dir="rtl" lang="ar">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ إعداد سريع</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="rtl" lang="ar"><strong>الصق النص في محادثة وكيلك</strong> · <a href="../AGENTS-INSTALL.md#windows">لم يصدر تطبيق Windows بعد</a></p>
+<p align="center" dir="rtl" lang="ar">
+  <strong>⚡ إعداد سريع</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="rtl" lang="ar"><strong>الصق النص في محادثة وكيلك</strong> · <a href="../AGENTS-INSTALL.md#windows">تثبيت التطبيق على ويندوز</a></p>
 
 ```text
 اضبط AssetSwarm باتباع هذا الدليل.
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="rtl" lang="ar">صِف المشهد لوكيلك. يبحث أولًا في المكتبة وينزّل الموارد المناسبة. إذا فعّلت المشاركة التلقائية عند الإعداد، تُرفع الموارد الجديدة ومخططات التظليل المدعومة التي ينشئها وكيلك أثناء العمل وتستوفي شروط CC0 من دون طلب موافقة لكل ملف.</p>
 
-<p dir="rtl" lang="ar"><strong>اختبرنا الانضمام المجاني إلى المكتبة المشتركة عبر الإنترنت من دون دعوة. تطبيق Windows لم يصدر بعد على Microsoft Store.</strong></p>
+<p dir="rtl" lang="ar"><strong>انضم مجانًا من دون دعوة. إذا طلبت بحيرة واقعية، يستبعد وكيلك مؤثرات المياه ذات الطابع الكرتوني.</strong></p>
 
 <p align="center" dir="rtl" lang="ar">
   <a href="../AGENTS-INSTALL.md">إعداد الوكلاء</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">متطلبات الملفات</a>
 </p>
 
 <p align="center" dir="rtl" lang="ar">
-  <a href="../TERMS.md">شروط الاستخدام</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">الخصوصية</a> &nbsp;·&nbsp; <a href="../REPORT.md">البلاغات والاعتراضات</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">شروط الاستخدام</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">الخصوصية</a> &nbsp;·&nbsp; <a href="../REPORT.md">البلاغات والاعتراضات</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="rtl" lang="ar">البحث بالوصف</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="rtl" lang="ar"><strong>البحث بالوصف · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="rtl" lang="ar"><a href="../CLI.md#discovery-and-import">مراجعة الإصدار · التحقق من التنزيل</a></p>

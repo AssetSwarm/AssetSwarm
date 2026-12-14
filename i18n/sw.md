@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="sw">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Usanidi wa haraka</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="sw"><strong>Bandika kwenye gumzo la wakala wako</strong> · <a href="../AGENTS-INSTALL.md#windows">Toleo la Windows bado halijatolewa</a></p>
+<p align="center" dir="ltr" lang="sw">
+  <strong>⚡ Usanidi wa haraka</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="sw"><strong>Bandika kwenye gumzo la wakala wako</strong> · <a href="../AGENTS-INSTALL.md#windows">Usakinishaji kwenye Windows</a></p>
 
 ```text
 Sanidi AssetSwarm kwa kufuata mwongozo huu.
@@ -22,14 +26,14 @@ Niachie uamuzi wa kujiunga na mtandao na kukubali kushiriki chini ya CC0.
 
 <p dir="ltr" lang="sw">Mweleze wakala wako mandhari unayotaka. Kwanza anatafuta kwenye maktaba na kupakua vipengele vinavyofaa. Ukiwasha uchangiaji wa moja kwa moja wakati wa usanidi, vipengele vipya na grafu za shada zinazokubalika ambazo wakala anatengeneza na anaruhusiwa kushiriki chini ya CC0 hupakiwa bila kuuliza tena.</p>
 
-<p dir="ltr" lang="sw"><strong>Tumejaribu kujiunga na maktaba ya pamoja kupitia intaneti bila malipo wala mwaliko. Programu ya Windows bado haijachapishwa kwenye Microsoft Store.</strong></p>
+<p dir="ltr" lang="sw"><strong>Jiunge bila malipo wala mwaliko. Ukiomba ziwa linaloonekana halisi, wakala wako ataacha kando athari za maji za mtindo wa katuni.</strong></p>
 
 <p align="center" dir="ltr" lang="sw">
   <a href="../AGENTS-INSTALL.md">Sanidi mawakala</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Masharti ya faili</a>
 </p>
 
 <p align="center" dir="ltr" lang="sw">
-  <a href="../TERMS.md">Masharti ya matumizi</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Faragha</a> &nbsp;·&nbsp; <a href="../REPORT.md">Ripoti na rufaa</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Masharti ya matumizi</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Faragha</a> &nbsp;·&nbsp; <a href="../REPORT.md">Ripoti na rufaa</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="sw">Tafuta kwa maelezo</h2>
@@ -51,7 +55,7 @@ Niachie uamuzi wa kujiunga na mtandao na kukubali kushiriki chini ya CC0.
 <summary dir="ltr" lang="sw"><strong>Tafuta kwa maelezo · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="sw"><a href="../CLI.md#discovery-and-import">Kagua toleo · Hakiki upakuaji</a></p>

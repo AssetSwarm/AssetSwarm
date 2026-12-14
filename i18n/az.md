@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="az">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Sürətli quraşdırma</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="az"><strong>Bunu agentinlə söhbətə yapışdır</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows versiyası hələ yayımlanmayıb</a></p>
+<p align="center" dir="ltr" lang="az">
+  <strong>⚡ Sürətli quraşdırma</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="az"><strong>Bunu agentinlə söhbətə yapışdır</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows üçün quraşdırma</a></p>
 
 ```text
 Bu təlimata uyğun olaraq AssetSwarm-ı quraşdır.
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="ltr" lang="az">Səhnəni öz agentinə təsvir et. Agent əvvəlcə kitabxanada axtarış aparır və uyğun resursları endirir. Quraşdırma zamanı avtomatik paylaşımı açmısansa, iş zamanı yaradılan və CC0 ilə paylaşıla bilən yeni resurslar və dəstəklənən şeyder qrafları ayrıca təsdiq gözləmədən yüklənir.</p>
 
-<p dir="ltr" lang="az"><strong>İnternet üzərindən ortaq kitabxanaya pulsuz və dəvətsiz qoşulmanı sınaqdan keçirdik. Windows tətbiqi hələ Microsoft Store-da yayımlanmayıb.</strong></p>
+<p dir="ltr" lang="az"><strong>Pulsuz və dəvətsiz qoşul. Realistik göl istədikdə agentin cizgi filmi üslubundakı su effektlərini kənarda saxlayır.</strong></p>
 
 <p align="center" dir="ltr" lang="az">
   <a href="../AGENTS-INSTALL.md">Agent ayarları</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Fayl tələbləri</a>
 </p>
 
 <p align="center" dir="ltr" lang="az">
-  <a href="../TERMS.md">İstifadə şərtləri</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Məxfilik</a> &nbsp;·&nbsp; <a href="../REPORT.md">Şikayətlər və etirazlar</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">İstifadə şərtləri</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Məxfilik</a> &nbsp;·&nbsp; <a href="../REPORT.md">Şikayətlər və etirazlar</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="az">Təsvirlə axtar</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="ltr" lang="az"><strong>Təsvirlə axtar · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="az"><a href="../CLI.md#discovery-and-import">Versiyanı yoxla · Endirməni təsdiqlə</a></p>

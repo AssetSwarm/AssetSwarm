@@ -4,17 +4,25 @@
 
 ## Windows
 
-**The Windows app is in Microsoft Store review.** A public installer is not available yet. [Check release notes](CHANGELOG.md) or [follow releases](https://github.com/AssetSwarm/AssetSwarm/releases).
+**[Get AssetSwarm from Microsoft Store](https://apps.microsoft.com/detail/9PJN759BH7FN)** · Windows 10/11 x64 · Publisher **Metropol** · Free
+
+The Store package includes the desktop app, the `assetswarm` command and the local MCP server. Microsoft Store handles updates. [Release notes](CHANGELOG.md)
+
+If you prefer PowerShell, you can install the same listing with WinGet. Review any prompts from Microsoft yourself.
+
+```powershell
+winget install --id 9PJN759BH7FN --exact --source msstore
+```
 
 Joining is free. You don't need an invitation, a subscription or an AssetSwarm password. The desktop app registers a device identity. Your AI agent and its service are separate.
 
-1. Open the verified Windows app and choose **Join network**. Review the [participation terms](TERMS.md) and [privacy notice](PRIVACY.md).
+1. After installation, open **AssetSwarm** from Start and choose **Join network**. Review the [participation terms](TERMS.md) and [privacy notice](PRIVACY.md).
 2. Choose the project that receives imports. Review the separate sharing folder. Joining requires your approval for automatic [CC0 sharing](LICENSE.md) of eligible work in that folder. Others may keep public copies permanently. Keep private work and third-party packs outside that folder.
-3. Once connected, choose **Connect agent** for the MCP configuration or follow the instructions below. The node can continue running after you close the window. You can pause transfers, stop the node or adjust [limits](CLI.md).
+3. Once connected, choose **Connect agent** for the MCP configuration or follow the instructions below. On later launches the node starts automatically and keeps your pause setting. Minimizing hides the window in the notification area. To disconnect, choose **Settings → Network → Stop node**.
 
 ## Setup instructions for the agent
 
-1. Check for an existing trusted AssetSwarm installation and an enrolled, running node. If the app is missing, report the Windows release status above and stop before making changes. Never install an unofficial binary. If enrollment is incomplete, wait for the user to complete it in the app. Never accept terms or sharing on their behalf. Respect a paused or stopped node.
+1. Check for a trusted installation with `assetswarm doctor` and confirm that the node is enrolled and running. If the app is missing on Windows, give the user the [official Store link](https://apps.microsoft.com/detail/9PJN759BH7FN). If the app is installed but the command is missing, reopen the terminal and check the Windows app execution alias. Never install an unofficial binary. Wait for the user to complete enrollment in the app. Never accept terms or sharing on their behalf. Respect a paused or stopped node.
 2. Identify the current host and project. If unclear, ask which one to configure. Use only the matching section below. Resolve relative paths in this guide from [the official repository](https://github.com/AssetSwarm/AssetSwarm). Copy the entire [skill folder](skills/assetswarm), including [its instructions](skills/assetswarm/SKILL.md) and [contribution reference](skills/assetswarm/references/contributions.md). Preserve existing changes and skip identical entries.
 3. Merge only the AssetSwarm entry into the host configuration. Keep other servers, settings and credentials intact. Use the verified executable's absolute path in place of `assetswarm` in the examples. Use the same OS account and profile as the node. For a custom profile use `["--home", "ABSOLUTE_DIRECTORY", "mcp"]` as the arguments.
 4. [Test the connection](#test-the-connection). Report what changed, any restart or trust prompt still needed, and the result. Do not download, generate or publish assets during setup.
@@ -40,14 +48,15 @@ For a client with local MCP support, merge the `mcpServers.assetswarm` entry fro
 Restart or reload the host if necessary. The user reviews any trust prompts. Ask the agent to run this read-only check.
 
 ```text
-Call assetswarm_status, then use assetswarm_search to find water shaders.
-Show the matching versions, licenses and availability. Do not import or share anything.
+Call assetswarm_status, then call assetswarm_search with query "water" and
+filters {"category":"shader","style":"stylized","shader_type":"water"}.
+Show matching IDs, licenses and availability. Do not import or share anything.
 ```
 
 A successful search can return zero matches. If the tools are missing, use **Check agent setup** in the Windows app to inspect the selected configuration files. This checks the entry format. Confirm tool discovery in the agent itself. Hosted chats without local stdio access cannot connect directly.
 
 ## When you start building
 
-Describe a scene to your agent. The skill directs it to search for reusable parts first. During the same task it prepares eligible new outputs, including shaders created alongside downloaded assets, for automatic sharing under the policy you accepted. There is no separate upload request for each file.
+Describe the scene and its art direction. The [skill](skills/assetswarm/SKILL.md) instructs the agent to apply the same [style and quality filters](CLI.md#discovery-and-import) at search and download. If no version fits, the agent can create the missing part or report the gap. It prepares eligible new work for automatic sharing under the policy you accepted.
 
 Grant file creation access to the dedicated share folder only for approved outputs. Keep credentials, the profile root and private project material out of that directory. The agent can ask `assetswarm_prepare` for a fresh target and required filenames. MCP accepts no arbitrary output paths. The host must support local file creation for this step. The node watches completed slots and does not scan your project. The node enforces rights declarations, import paths, validation, publication eligibility and device settings independently.

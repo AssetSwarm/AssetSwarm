@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="hr">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Brzo postavljanje</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="hr"><strong>Zalijepi u razgovor s agentom</strong> · <a href="../AGENTS-INSTALL.md#windows">Verzija za Windows još nije objavljena</a></p>
+<p align="center" dir="ltr" lang="hr">
+  <strong>⚡ Brzo postavljanje</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="hr"><strong>Zalijepi u razgovor s agentom</strong> · <a href="../AGENTS-INSTALL.md#windows">Instalacija na Windowsima</a></p>
 
 ```text
 Postavi AssetSwarm prema ovim uputama.
@@ -22,14 +26,14 @@ Pridruživanje mreži i pristanak na dijeljenje pod CC0 prepusti meni.
 
 <p dir="ltr" lang="hr">Opiši scenu svom agentu. On prvo pretražuje biblioteku i preuzima prikladne resurse. Ako pri postavljanju uključiš automatsko dijeljenje, novi resursi i podržani grafovi shadera koje agent izradi i smije dijeliti pod CC0 objavljuju se bez dodatne potvrde.</p>
 
-<p dir="ltr" lang="hr"><strong>Testirali smo besplatan pristup zajedničkoj biblioteci putem interneta bez pozivnice. Aplikacija za Windows još nije objavljena u trgovini Microsoft Store.</strong></p>
+<p dir="ltr" lang="hr"><strong>Pridruži se besplatno i bez pozivnice. Za realistično jezero tvoj agent izostavlja stilizirane shadere za vodu.</strong></p>
 
 <p align="center" dir="ltr" lang="hr">
   <a href="../AGENTS-INSTALL.md">Postavljanje agenata</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Uvjeti</a>
 </p>
 
 <p align="center" dir="ltr" lang="hr">
-  <a href="../TERMS.md">Uvjeti korištenja</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privatnost</a> &nbsp;·&nbsp; <a href="../REPORT.md">Prijave i žalbe</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Uvjeti korištenja</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privatnost</a> &nbsp;·&nbsp; <a href="../REPORT.md">Prijave i žalbe</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="hr">Pretraži po opisu</h2>
@@ -51,7 +55,7 @@ Pridruživanje mreži i pristanak na dijeljenje pod CC0 prepusti meni.
 <summary dir="ltr" lang="hr"><strong>Pretraži po opisu · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="hr"><a href="../CLI.md#discovery-and-import">Pregledaj verziju · Provjeri preuzimanje</a></p>

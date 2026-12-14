@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="id">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Penyiapan cepat</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="id"><strong>Tempel di obrolan agen Anda</strong> · <a href="../AGENTS-INSTALL.md#windows">Versi Windows belum tersedia</a></p>
+<p align="center" dir="ltr" lang="id">
+  <strong>⚡ Penyiapan cepat</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="id"><strong>Tempel di obrolan agen Anda</strong> · <a href="../AGENTS-INSTALL.md#windows">Pemasangan di Windows</a></p>
 
 ```text
 Siapkan AssetSwarm sesuai panduan ini.
@@ -22,14 +26,14 @@ Saya sendiri yang akan menyetujui pendaftaran dan berbagi dengan CC0.
 
 <p dir="ltr" lang="id">Jelaskan adegan kepada agenmu. Agen mencari di pustaka terlebih dahulu dan mengunduh aset yang cocok. Jika berbagi otomatis diaktifkan saat penyiapan, aset baru dan graf shader yang didukung dan layak dibagikan dengan CC0 akan diunggah tanpa meminta persetujuan lagi.</p>
 
-<p dir="ltr" lang="id"><strong>Kami telah menguji akses gratis ke pustaka bersama melalui internet tanpa undangan. Aplikasi Windows belum dirilis di Microsoft Store.</strong></p>
+<p dir="ltr" lang="id"><strong>Bergabung gratis tanpa undangan. Saat kamu meminta danau yang realistis, agenmu akan melewatkan shader air bergaya kartun.</strong></p>
 
 <p align="center" dir="ltr" lang="id">
   <a href="../AGENTS-INSTALL.md">Atur agen</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Syarat berkas</a>
 </p>
 
 <p align="center" dir="ltr" lang="id">
-  <a href="../TERMS.md">Ketentuan penggunaan</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privasi</a> &nbsp;·&nbsp; <a href="../REPORT.md">Laporan dan banding</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Ketentuan penggunaan</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privasi</a> &nbsp;·&nbsp; <a href="../REPORT.md">Laporan dan banding</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="id">Cari lewat deskripsi</h2>
@@ -51,7 +55,7 @@ Saya sendiri yang akan menyetujui pendaftaran dan berbagi dengan CC0.
 <summary dir="ltr" lang="id"><strong>Cari lewat deskripsi · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="id"><a href="../CLI.md#discovery-and-import">Periksa versi · Verifikasi unduhan</a></p>

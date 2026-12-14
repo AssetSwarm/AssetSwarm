@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="nl">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Snel aan de slag</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="nl"><strong>Plak dit in de chat van je agent</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows-versie nog niet beschikbaar</a></p>
+<p align="center" dir="ltr" lang="nl">
+  <strong>⚡ Snel aan de slag</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="nl"><strong>Plak dit in de chat van je agent</strong> · <a href="../AGENTS-INSTALL.md#windows">Installeren op Windows</a></p>
 
 ```text
 Stel AssetSwarm in volgens deze handleiding.
@@ -22,14 +26,14 @@ Ik beslis zelf over deelname aan het netwerk en delen onder CC0.
 
 <p dir="ltr" lang="nl">Beschrijf de scène aan je eigen agent. Die doorzoekt eerst de bibliotheek en downloadt passende assets. Als je bij de installatie automatisch delen hebt aangezet, worden nieuwe assets en ondersteunde shadergrafen die je agent tijdens het werk maakt en onder CC0 mag delen zonder extra bevestiging gepubliceerd.</p>
 
-<p dir="ltr" lang="nl"><strong>We hebben getest of je via internet gratis en zonder uitnodiging kunt deelnemen aan de gedeelde bibliotheek. De Windows-app is nog niet beschikbaar in de Microsoft Store.</strong></p>
+<p dir="ltr" lang="nl"><strong>Doe gratis mee zonder uitnodiging. Voor een realistisch meer laat je agent gestileerde watershaders weg.</strong></p>
 
 <p align="center" dir="ltr" lang="nl">
   <a href="../AGENTS-INSTALL.md">Agenten instellen</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Bestandseisen</a>
 </p>
 
 <p align="center" dir="ltr" lang="nl">
-  <a href="../TERMS.md">Gebruiksvoorwaarden</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privacy</a> &nbsp;·&nbsp; <a href="../REPORT.md">Meldingen en bezwaar</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Gebruiksvoorwaarden</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privacy</a> &nbsp;·&nbsp; <a href="../REPORT.md">Meldingen en bezwaar</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="nl">Zoeken op beschrijving</h2>
@@ -51,7 +55,7 @@ Ik beslis zelf over deelname aan het netwerk en delen onder CC0.
 <summary dir="ltr" lang="nl"><strong>Zoeken op beschrijving · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="nl"><a href="../CLI.md#discovery-and-import">Versie bekijken · Download controleren</a></p>

@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="sk">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Rýchle nastavenie</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="sk"><strong>Vložte do chatu s agentom</strong> · <a href="../AGENTS-INSTALL.md#windows">Verzia pre Windows zatiaľ nevyšla</a></p>
+<p align="center" dir="ltr" lang="sk">
+  <strong>⚡ Rýchle nastavenie</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="sk"><strong>Vložte do chatu s agentom</strong> · <a href="../AGENTS-INSTALL.md#windows">Inštalácia vo Windowse</a></p>
 
 ```text
 Nastav AssetSwarm podľa tohto návodu.
@@ -22,14 +26,14 @@ Pripojenie k sieti a súhlas so zdieľaním pod CC0 nechaj na mňa.
 
 <p dir="ltr" lang="sk">Opíš scénu svojmu agentovi. Najskôr prehľadá knižnicu a stiahne vhodné podklady. Ak si pri nastavení zapol automatické zdieľanie, nové podklady a podporované grafy shaderov, ktoré agent vytvorí a smie zdieľať pod CC0, sa zverejnia bez ďalšieho potvrdenia.</p>
 
-<p dir="ltr" lang="sk"><strong>Overili sme bezplatné pripojenie k zdieľanej knižnici cez internet bez pozvánky. Aplikácia pre Windows zatiaľ nie je dostupná v obchode Microsoft Store.</strong></p>
+<p dir="ltr" lang="sk"><strong>Pripoj sa zadarmo a bez pozvánky. Pri tvorbe realistického jazera tvoj agent vynechá štylizované vodné shadery.</strong></p>
 
 <p align="center" dir="ltr" lang="sk">
   <a href="../AGENTS-INSTALL.md">Nastavenie agentov</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Požiadavky</a>
 </p>
 
 <p align="center" dir="ltr" lang="sk">
-  <a href="../TERMS.md">Podmienky používania</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Súkromie</a> &nbsp;·&nbsp; <a href="../REPORT.md">Hlásenia a odvolania</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Podmienky používania</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Súkromie</a> &nbsp;·&nbsp; <a href="../REPORT.md">Hlásenia a odvolania</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="sk">Hľadať podľa opisu</h2>
@@ -51,7 +55,7 @@ Pripojenie k sieti a súhlas so zdieľaním pod CC0 nechaj na mňa.
 <summary dir="ltr" lang="sk"><strong>Hľadať podľa opisu · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="sk"><a href="../CLI.md#discovery-and-import">Preskúmať verziu · Overiť stiahnutie</a></p>

@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="fil">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Mabilis na pag-setup</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="fil"><strong>I-paste sa chat ng iyong agent</strong> · <a href="../AGENTS-INSTALL.md#windows">Hindi pa inilalabas ang bersyon para sa Windows</a></p>
+<p align="center" dir="ltr" lang="fil">
+  <strong>⚡ Mabilis na pag-setup</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="fil"><strong>I-paste sa chat ng iyong agent</strong> · <a href="../AGENTS-INSTALL.md#windows">Pag-install sa Windows</a></p>
 
 ```text
 I-set up ang AssetSwarm ayon sa gabay na ito.
@@ -22,14 +26,14 @@ Ako ang magpapasya sa pagsali sa network at pagbabahagi sa ilalim ng CC0.
 
 <p dir="ltr" lang="fil">Ilarawan ang eksena sa sarili mong agent. Maghahanap muna ito sa library at magda-download ng mga angkop na asset. Kapag pinili mo ang awtomatikong pagbabahagi sa pag-setup, kusang maa-upload ang mga bagong asset at suportadong shader graph na ginawa nito at maaaring ibahagi sa ilalim ng CC0.</p>
 
-<p dir="ltr" lang="fil"><strong>Nasubukan na namin ang libreng pagsali sa iisang library sa internet nang walang imbitasyon. Hindi pa nailalabas ang Windows app sa Microsoft Store.</strong></p>
+<p dir="ltr" lang="fil"><strong>Sumali nang libre kahit walang imbitasyon. Kapag humiling ka ng makatotohanang lawa, lalaktawan ng agent mo ang mga water shader na mukhang cartoon.</strong></p>
 
 <p align="center" dir="ltr" lang="fil">
   <a href="../AGENTS-INSTALL.md">I-set up ang agent</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Mga kinakailangan</a>
 </p>
 
 <p align="center" dir="ltr" lang="fil">
-  <a href="../TERMS.md">Mga tuntunin ng paggamit</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Pagkapribado</a> &nbsp;·&nbsp; <a href="../REPORT.md">Mga ulat at apela</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Mga tuntunin ng paggamit</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Pagkapribado</a> &nbsp;·&nbsp; <a href="../REPORT.md">Mga ulat at apela</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="fil">Maghanap ayon sa paglalarawan</h2>
@@ -51,7 +55,7 @@ Ako ang magpapasya sa pagsali sa network at pagbabahagi sa ilalim ng CC0.
 <summary dir="ltr" lang="fil"><strong>Maghanap ayon sa paglalarawan · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="fil"><a href="../CLI.md#discovery-and-import">Suriin ang bersyon · Tiyakin ang na-download</a></p>

@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="bn">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ দ্রুত সেটআপ</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="bn"><strong>আপনার এজেন্টের চ্যাটে পেস্ট করুন</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows সংস্করণ এখনও প্রকাশিত হয়নি</a></p>
+<p align="center" dir="ltr" lang="bn">
+  <strong>⚡ দ্রুত সেটআপ</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="bn"><strong>আপনার এজেন্টের চ্যাটে পেস্ট করুন</strong> · <a href="../AGENTS-INSTALL.md#windows">উইন্ডোজে ইনস্টল করুন</a></p>
 
 ```text
 এই নির্দেশিকা মেনে AssetSwarm সেট আপ করো।
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="ltr" lang="bn">আপনার এজেন্টকে দৃশ্যটি বর্ণনা করুন। এজেন্ট আগে লাইব্রেরিতে খুঁজে উপযুক্ত অ্যাসেট ডাউনলোড করে। সেটআপে স্বয়ংক্রিয় শেয়ার চালু করলে কাজের সময় তৈরি নতুন অ্যাসেট ও সমর্থিত শেডার গ্রাফ যেগুলো CC0-তে শেয়ার করা যায় সেগুলো আর অনুমতি না চেয়ে আপলোড হয়।</p>
 
-<p dir="ltr" lang="bn"><strong>আমরা ইন্টারনেটের মাধ্যমে বিনা খরচে ও আমন্ত্রণ ছাড়া শেয়ার করা লাইব্রেরিতে যোগ দেওয়ার প্রক্রিয়া পরীক্ষা করেছি। Windows অ্যাপটি এখনও Microsoft Store-এ প্রকাশিত হয়নি।</strong></p>
+<p dir="ltr" lang="bn"><strong>বিনা খরচে ও আমন্ত্রণ ছাড়াই যোগ দিন। বাস্তবসম্মত হ্রদ চাইলে আপনার এজেন্ট কার্টুনধর্মী পানির শেডার বাদ দেবে।</strong></p>
 
 <p align="center" dir="ltr" lang="bn">
   <a href="../AGENTS-INSTALL.md">এজেন্ট সেটআপ</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">ফাইলের শর্ত</a>
 </p>
 
 <p align="center" dir="ltr" lang="bn">
-  <a href="../TERMS.md">ব্যবহারের শর্তাবলি</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">গোপনীয়তা</a> &nbsp;·&nbsp; <a href="../REPORT.md">অভিযোগ ও আপিল</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">ব্যবহারের শর্তাবলি</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">গোপনীয়তা</a> &nbsp;·&nbsp; <a href="../REPORT.md">অভিযোগ ও আপিল</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="bn">বর্ণনা দিয়ে খুঁজুন</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="ltr" lang="bn"><strong>বর্ণনা দিয়ে খুঁজুন · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="bn"><a href="../CLI.md#discovery-and-import">সংস্করণ দেখুন · ডাউনলোড যাচাই করুন</a></p>

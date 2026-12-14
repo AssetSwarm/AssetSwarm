@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="ro">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Configurare rapidă</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="ro"><strong>Lipește în conversația cu agentul tău</strong> · <a href="../AGENTS-INSTALL.md#windows">Versiunea Windows nu a fost lansată încă</a></p>
+<p align="center" dir="ltr" lang="ro">
+  <strong>⚡ Configurare rapidă</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ro"><strong>Lipește în conversația cu agentul tău</strong> · <a href="../AGENTS-INSTALL.md#windows">Instalare pe Windows</a></p>
 
 ```text
 Configurează AssetSwarm conform acestui ghid.
@@ -22,14 +26,14 @@ Lasă-mi mie înscrierea în rețea și acordul pentru partajare sub CC0.
 
 <p dir="ltr" lang="ro">Descrie scena propriului agent. Acesta caută întâi în bibliotecă și descarcă resursele potrivite. Dacă ai activat partajarea automată la configurare, resursele noi și grafurile de shader compatibile create pe parcurs, care pot fi distribuite sub CC0, se publică fără o nouă confirmare.</p>
 
-<p dir="ltr" lang="ro"><strong>Am testat accesul gratuit la biblioteca comună prin internet, fără invitație. Aplicația Windows nu a fost încă publicată în Microsoft Store.</strong></p>
+<p dir="ltr" lang="ro"><strong>Intră gratuit, fără invitație. Dacă vrei un lac realist, agentul tău exclude efectele de apă stilizate.</strong></p>
 
 <p align="center" dir="ltr" lang="ro">
   <a href="../AGENTS-INSTALL.md">Configurare agenți</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Cerințe</a>
 </p>
 
 <p align="center" dir="ltr" lang="ro">
-  <a href="../TERMS.md">Condiții de utilizare</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Confidențialitate</a> &nbsp;·&nbsp; <a href="../REPORT.md">Sesizări și contestații</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Condiții de utilizare</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Confidențialitate</a> &nbsp;·&nbsp; <a href="../REPORT.md">Sesizări și contestații</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="ro">Caută după descriere</h2>
@@ -51,7 +55,7 @@ Lasă-mi mie înscrierea în rețea și acordul pentru partajare sub CC0.
 <summary dir="ltr" lang="ro"><strong>Caută după descriere · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="ro"><a href="../CLI.md#discovery-and-import">Examinează versiunea · Verifică descărcarea</a></p>

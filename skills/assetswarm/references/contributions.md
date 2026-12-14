@@ -23,6 +23,28 @@ The following manual example is valid only when the owner has authorized CC0 ded
 
 Use 1–10 distinct controlled tags. Styles are realistic, stylized, pixel, handpainted and neutral. Normal directions are up and down. Include parent with the 64-hex original id for a derivative. Do not add free text, paths, usernames or generator prompts. Saving the final declaration authorizes publication immediately. Use a temporary file followed by rename after all content is final. Never put a draft declaration in an active slot.
 
+## Classifying new work
+
+Describe the finished asset from its preview and technical checks. Keep the mandatory top-level `style`. On clients whose prepare schema includes `classification`, add supported details inside that object. Omit unknown fields. Do not copy the requested quality or style onto an uninspected output. The following excerpt shows the shape of a water shader declaration.
+
+```json
+{
+  "style": "realistic",
+  "maps": ["shader"],
+  "tags": ["water", "waves", "coastal"],
+  "classification": {
+    "shader_type": "water",
+    "art_style": "naturalistic",
+    "theme": "nature",
+    "quality_tier": "AA"
+  }
+}
+```
+
+Choose the closest supported value from the tool schema. Photorealistic and naturalistic work requires realistic style. Use stylized for cartoon, anime, voxel and cel shading. Pixel art uses pixel. Hand-painted work uses handpainted. A theme like fantasy can appear in any visual style. Use shader_type only for shader graphs and omit art_style for sound.
+
+The tier states the publisher's production target. Use prototype for blockouts and standard for general use. Reserve AA for polished work checked in context at its intended scale. Use AAA only with evidence of close-up fidelity, consistent detail across intended conditions and a measured performance budget. Size, resolution, AI origin and import success alone never establish a tier. Leave the tier absent when evidence is insufficient.
+
 ## Mesh and sound slots
 
 Use exactly one data file and its declaration. Replace maps with ["mesh"] for mesh.glb or ["sound"] for sound.wav. Omit normal_y. Choose accurate tags. The rights and publication rules above still apply.

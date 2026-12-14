@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="ca">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Configuració ràpida</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="ca"><strong>Enganxa-ho al xat de l’agent</strong> · <a href="../AGENTS-INSTALL.md#windows">La versió per a Windows encara no està disponible</a></p>
+<p align="center" dir="ltr" lang="ca">
+  <strong>⚡ Configuració ràpida</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ca"><strong>Enganxa-ho al xat de l’agent</strong> · <a href="../AGENTS-INSTALL.md#windows">Instal·lació al Windows</a></p>
 
 ```text
 Configura AssetSwarm seguint aquesta guia.
@@ -22,14 +26,14 @@ Deixa’m a mi la incorporació a la xarxa i el consentiment per compartir amb C
 
 <p dir="ltr" lang="ca">Descriu l’escena al teu agent. Primer cerca a la biblioteca i descarrega els recursos adequats. Si has activat la compartició automàtica en configurar el client, els recursos nous i els grafs d’ombreig compatibles que creï i que es puguin compartir amb CC0 es publiquen sense demanar confirmació per a cada fitxer.</p>
 
-<p dir="ltr" lang="ca"><strong>Hem provat l’accés gratuït a la biblioteca compartida per internet sense invitació. L’aplicació per a Windows encara no s’ha publicat a Microsoft Store.</strong></p>
+<p dir="ltr" lang="ca"><strong>Uneix-t’hi de franc i sense invitació. Si demanes un llac realista, el teu agent descarta els shaders d’aigua estilitzada.</strong></p>
 
 <p align="center" dir="ltr" lang="ca">
   <a href="../AGENTS-INSTALL.md">Configura els agents</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Requisits</a>
 </p>
 
 <p align="center" dir="ltr" lang="ca">
-  <a href="../TERMS.md">Condicions d’ús</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privadesa</a> &nbsp;·&nbsp; <a href="../REPORT.md">Denúncies i recursos</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Condicions d’ús</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Privadesa</a> &nbsp;·&nbsp; <a href="../REPORT.md">Denúncies i recursos</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="ca">Cerca per descripció</h2>
@@ -51,7 +55,7 @@ Deixa’m a mi la incorporació a la xarxa i el consentiment per compartir amb C
 <summary dir="ltr" lang="ca"><strong>Cerca per descripció · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="ca"><a href="../CLI.md#discovery-and-import">Revisa la versió · Verifica la baixada</a></p>

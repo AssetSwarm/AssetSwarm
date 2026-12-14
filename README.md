@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="en">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Quick setup</strong> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="en"><strong>Paste this into your agent</strong> · <a href="AGENTS-INSTALL.md#windows">Windows app awaiting Store approval</a></p>
+<p align="center" dir="ltr" lang="en">
+  <strong>⚡ Quick setup</strong> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="en"><strong>Paste this into your agent</strong> · <a href="AGENTS-INSTALL.md#windows">Windows setup</a></p>
 
 ```text
 Set up AssetSwarm using this guide.
@@ -26,7 +30,7 @@ Leave enrollment and CC0 consent to me.
 
 If your agent creates a new ice effect, the next developer can find both. When you join, you approve automatic [CC0](LICENSE.md) sharing of eligible assets and supported shader graphs from a dedicated folder. Your project stays local.
 
-**One library, free to join without an invite.** Three test profiles joined over the internet and found the same eight CC0 shaders. Two of them exchanged a shader and verified its SHA-256 hash. All three ran on one Windows PC. The Windows client has been submitted to Microsoft for certification. A public download will follow Store approval and release. [Check release notes](CHANGELOG.md) or choose **Watch → Custom → Releases** on [GitHub](https://github.com/AssetSwarm/AssetSwarm).
+**Join for free without an invitation.** [Install AssetSwarm](https://apps.microsoft.com/detail/9PJN759BH7FN) from Microsoft Store, choose **Join network** and connect your agent. Look for **Metropol** as the publisher. [What’s new in 1.0.4](CHANGELOG.md) · [Discussions](https://github.com/AssetSwarm/AssetSwarm/discussions)
 
 <p align="center">
   <a href="AGENTS-INSTALL.md">Agent setup</a> &nbsp;·&nbsp; <a href="CLI.md">CLI and MCP</a> &nbsp;·&nbsp; <a href="skills/assetswarm/references/contributions.md">Sharing guide</a>
@@ -49,20 +53,23 @@ If your agent creates a new ice effect, the next developer can find both. When y
 
 Your agent finds wet stone with normal and roughness maps through MCP. It imports the verified material. If the light effect is missing, the agent can create a [portable shader graph](skills/assetswarm/references/contributions.md#portable-shaders) and prepare it for automatic sharing. The next developer can search for that effect. The [setup guide](AGENTS-INSTALL.md) covers **Codex, Claude Code and Antigravity**. You can also use the same workflow from a terminal.
 
+**Keep the scene consistent.** Ask for a realistic lake with a minimum quality target of AA. Your agent skips stylized shaders and entries with no stated tier. If nothing fits, it can create the missing effect or report the gap. AA and AAA describe the publisher’s quality target. Check the result in your scene.
+
 <details>
 <summary><strong>Try the search on an enrolled node</strong></summary>
 
 With the node running, request a PBR material with both maps and at least one available source. This example uses PowerShell 7.
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+$scene = '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters $scene
 ```
 
 Replace `ID` with the exact version returned by the search. Review the license declaration, origin and normal direction before deciding to download.
 
-```text
+```powershell
 assetswarm inspect ID
-assetswarm download ID
+assetswarm download ID --filters $scene
 ```
 
 The client verifies the package and places the files in a versioned folder inside your chosen project. Check scale, color and normal orientation in your engine. See the [CLI reference](CLI.md) for filters and error handling.
@@ -102,20 +109,11 @@ Each new download uses part of your allowance. Share original work, publish a us
 - Direct peers may see your IP address. The operator receives public identity keys, signed declarations, reviews, inventory, transfer evidence and verification copies of contributions.
 
 <details>
-<summary><strong>Windows installation after release</strong></summary>
+<summary><strong>Windows installation and updates</strong></summary>
 
-Windows x64 is the first desktop target. The manager requires the .NET 10 Desktop Runtime x64. The headless client has also run on Ubuntu 24.04 x64. Other platforms and engine-specific integrations remain unverified.
-
-No approved installer or trusted publisher fingerprint is available yet. After release, use only the approved GitHub Release attachments `assetswarm.exe`, `AssetSwarm.msix` and `release.json`. Never install builds from an issue, fork or unsolicited message.
-
-Verify both Windows signatures. Match the publisher and certificate fingerprint against the operator's independently verified announcement. Stop if either signature or identity is missing or unexpected. The verified standalone CLI checks the release descriptor signature, digest, expiry and version direction. Windows verifies the MSIX.
-
-```powershell
-.\assetswarm.exe install .\release
-assetswarm --version
-```
-
-Choose [Join network](CLI.md#enrollment), review the sharing folder and [connect your agent](AGENTS-INSTALL.md). Before updating or removing the client, back up your profile and project separately, disable optional startup and stop the node. Use the verified standalone CLI for `update DIRECTORY`, `rollback DIRECTORY` to a compatible signed version or `uninstall`.
+1. [Install AssetSwarm from Microsoft Store](https://apps.microsoft.com/detail/9PJN759BH7FN) on Windows 10 or 11 x64. The desktop runtime, CLI and MCP server are included. Microsoft Store handles updates.
+2. Open **Join network**. Review the terms, select a project for imports and check the separate sharing folder before deciding whether to enable automatic CC0 sharing.
+3. Select **Connect agent** and follow the [setup guide](AGENTS-INSTALL.md). Minimize to keep the manager in the notification area. To disconnect, open **Settings → Network → Stop node**. Stop the node before uninstalling.
 
 </details>
 

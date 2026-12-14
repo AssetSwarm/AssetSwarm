@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="fi">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Pika-asennus</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="fi"><strong>Liitä tämä agenttisi keskusteluun</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows-versiota ei ole vielä julkaistu</a></p>
+<p align="center" dir="ltr" lang="fi">
+  <strong>⚡ Pika-asennus</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="fi"><strong>Liitä tämä agenttisi keskusteluun</strong> · <a href="../AGENTS-INSTALL.md#windows">Asennus Windowsiin</a></p>
 
 ```text
 Määritä AssetSwarm tämän ohjeen mukaan.
@@ -22,14 +26,14 @@ Hyväksyn itse verkkoon liittymisen ja CC0-jakamisen.
 
 <p dir="ltr" lang="fi">Kuvaile kohtaus omalle agentillesi. Se etsii ensin kirjastosta sopivat resurssit ja lataa ne. Jos otit automaattisen jakamisen käyttöön asennuksessa, agentin luomat uudet resurssit ja tuetut varjostingraafit julkaistaan ilman erillistä vahvistusta, kun ne voi jakaa CC0-ehdoin.</p>
 
-<p dir="ltr" lang="fi"><strong>Testasimme maksutonta liittymistä yhteiseen kirjastoon verkon kautta ilman kutsua. Windows-sovellusta ei ole vielä julkaistu Microsoft Storessa.</strong></p>
+<p dir="ltr" lang="fi"><strong>Liity maksutta ilman kutsua. Kun pyydät realistista järveä, agenttisi jättää tyylitellyt vesivarjostimet pois.</strong></p>
 
 <p align="center" dir="ltr" lang="fi">
   <a href="../AGENTS-INSTALL.md">Agenttien asetukset</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Tiedostovaatimukset</a>
 </p>
 
 <p align="center" dir="ltr" lang="fi">
-  <a href="../TERMS.md">Käyttöehdot</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Tietosuoja</a> &nbsp;·&nbsp; <a href="../REPORT.md">Ilmoitukset ja valitukset</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">Käyttöehdot</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">Tietosuoja</a> &nbsp;·&nbsp; <a href="../REPORT.md">Ilmoitukset ja valitukset</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="fi">Hae kuvauksella</h2>
@@ -51,7 +55,7 @@ Hyväksyn itse verkkoon liittymisen ja CC0-jakamisen.
 <summary dir="ltr" lang="fi"><strong>Hae kuvauksella · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="fi"><a href="../CLI.md#discovery-and-import">Tarkista versio · Vahvista lataus</a></p>

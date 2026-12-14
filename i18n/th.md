@@ -1,8 +1,12 @@
 <p align="center" dir="ltr" lang="th">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ ตั้งค่าด่วน</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
 </p>
 
-<p dir="ltr" lang="th"><strong>วางข้อความนี้ในแชตของเอเจนต์</strong> · <a href="../AGENTS-INSTALL.md#windows">เวอร์ชัน Windows ยังไม่เปิดให้ดาวน์โหลด</a></p>
+<p align="center" dir="ltr" lang="th">
+  <strong>⚡ ตั้งค่าด่วน</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="th"><strong>วางข้อความนี้ในแชตของเอเจนต์</strong> · <a href="../AGENTS-INSTALL.md#windows">ติดตั้งบน Windows</a></p>
 
 ```text
 ตั้งค่า AssetSwarm ตามคู่มือนี้
@@ -22,14 +26,14 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 
 <p dir="ltr" lang="th">บอกฉากที่ต้องการกับเอเจนต์ของคุณ เอเจนต์จะค้นคลังก่อนแล้วดาวน์โหลดแอสเซ็ตที่เหมาะสม เมื่อเปิดการแชร์อัตโนมัติตอนตั้งค่า แอสเซ็ตใหม่และกราฟเชดเดอร์ที่รองรับซึ่งสร้างระหว่างงานและแชร์ภายใต้ CC0 ได้จะถูกอัปโหลดโดยไม่ต้องยืนยันทีละไฟล์</p>
 
-<p dir="ltr" lang="th"><strong>เราทดสอบการเข้าร่วมคลังส่วนกลางผ่านอินเทอร์เน็ตฟรีโดยไม่ต้องมีคำเชิญแล้ว แอปสำหรับ Windows ยังไม่เปิดให้ดาวน์โหลดใน Microsoft Store</strong></p>
+<p dir="ltr" lang="th"><strong>เข้าร่วมฟรีโดยไม่ต้องมีคำเชิญ เมื่อคุณขอทะเลสาบที่ดูสมจริง เอเจนต์จะกรองเชดเดอร์น้ำสไตล์การ์ตูนออก</strong></p>
 
 <p align="center" dir="ltr" lang="th">
   <a href="../AGENTS-INSTALL.md">ตั้งค่าเอเจนต์</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">ข้อกำหนดไฟล์</a>
 </p>
 
 <p align="center" dir="ltr" lang="th">
-  <a href="../TERMS.md">ข้อกำหนดการใช้งาน</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">ความเป็นส่วนตัว</a> &nbsp;·&nbsp; <a href="../REPORT.md">การแจ้งปัญหาและการอุทธรณ์</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases">GitHub Releases</a>
+  <a href="../TERMS.md">ข้อกำหนดการใช้งาน</a> &nbsp;·&nbsp; <a href="../PRIVACY.md">ความเป็นส่วนตัว</a> &nbsp;·&nbsp; <a href="../REPORT.md">การแจ้งปัญหาและการอุทธรณ์</a> <span dir="ltr">(EN)</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/discussions">GitHub Discussions</a>
 </p>
 
 <h2 dir="ltr" lang="th">ค้นหาจากคำอธิบาย</h2>
@@ -51,7 +55,7 @@ https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
 <summary dir="ltr" lang="th"><strong>ค้นหาจากคำอธิบาย · CLI</strong></summary>
 
 ```powershell
-assetswarm search "wet stone" --filters '{"category":"pbr","channels":["normal","roughness"],"min_seeders":1}'
+assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","channels":["normal","roughness"],"min_seeders":1}'
 ```
 
 <p dir="ltr" lang="th"><a href="../CLI.md#discovery-and-import">ตรวจสอบเวอร์ชัน · ตรวจไฟล์ที่ดาวน์โหลด</a></p>
