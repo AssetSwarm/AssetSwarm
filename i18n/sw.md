@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="sw">Mweleze wakala wako mandhari unayotaka. Kwanza anatafuta kwenye maktaba na kupakua vipengele vinavyofaa. Ukiwasha uchangiaji wa moja kwa moja wakati wa usanidi, vipengele vipya na grafu za shada zinazokubalika ambazo wakala anatengeneza na anaruhusiwa kushiriki chini ya CC0 hupakiwa bila kuuliza tena.</p>
 
-<p dir="ltr" lang="sw"><strong>Programu hii ina msimbo funge na imekusudiwa kutumiwa bila malipo. Majaribio ni ya faragha. Mtandao wa umma na kisakinishi bado havipatikani.</strong></p>
+<p dir="ltr" lang="sw"><strong>Programu hii ina msimbo funge na imekusudiwa kutumiwa bila malipo. Majaribio ni ya faragha. Mtandao wa umma na kisakinishi bado havipatikani. Wakati wa uzinduzi, kila mtu ataweza kujiunga na maktaba ya pamoja bila malipo wala mwaliko.</strong></p>
 
 <p align="center" dir="ltr" lang="sw">
   <a href="../AGENTS-INSTALL.md">Sanidi mawakala</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Masharti ya faili</a>

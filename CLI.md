@@ -4,18 +4,22 @@ Run `assetswarm --help` for the installed command set. Replace uppercase argumen
 
 ## Enrollment
 
-The current `--accept-auto-share-cc0` flag records the automatic sharing preference only. Read the draft [terms](TERMS.md), [privacy notice](PRIVACY.md) and [reporting guide](REPORT.md). A third-party trial needs separate acceptance of the final terms by the participant. An agent cannot give that acceptance for them.
+**Public registration is planned and has not opened yet.** Once the signed public client is available, anyone can join the shared library for free. No invitation, payment or approval from a moderator is required. The client includes the network address and the server's public key.
 
-Read the [sharing policy](README.md) and obtain a one-time invite. Independently verify the server key and endpoint URLs. Choose an existing project directory outside the new empty home.
+On Windows, choose **Join network**. Choose an existing project for imports, review the separate sharing folder and confirm automatic CC0 sharing if you agree. The node will start in the background. Keep private work and third-party packs out of the sharing folder.
+
+For the terminal workflow, preview the destination and sharing folder first. Replace `PROJECT` with your existing project directory outside the profile. The preview makes no changes and sends no request.
 
 ```text
-assetswarm init --project PROJECT --accept-auto-share-cc0
-assetswarm login --invite FILE --trust-server SERVER_KEY --api HTTPS_RPC --relay HTTPS_RELAY
+assetswarm join --preview
+assetswarm join --project PROJECT --accept-auto-share-cc0
 assetswarm doctor
 assetswarm seed
 ```
 
-Omit flags for absent endpoints. A local invitation works in its own network namespace. Remove the consumed invite securely. The final command runs until stopped. Use another shell for operations. The manager can also start or stop the node. Each enrollment represents a single node identity. Protect the profile and its keys. For an address change, use `stop`, `endpoint SIGNED_FILE` and `seed` with the same profile. The document must have a higher revision and a valid signature from the existing operator.
+The flag records consent to automatic sharing only. Read the draft [terms](TERMS.md), [privacy notice](PRIVACY.md) and [reporting guide](REPORT.md). Participants must review and accept the final terms themselves. Agents cannot consent on their behalf.
+
+The final command runs until stopped. Use another shell for operations. Keep your profile and its device keys private. If registration is busy, retry with the same profile in a minute. If several devices on your network joined recently and you see `REGISTRATION_SOURCE_LIMIT`, retry in an hour. If `doctor` shows an enrolled device, start the node directly. For an address change, use `stop`, `endpoint SIGNED_FILE` and `seed` with the same profile. The document must have a higher revision and a valid signature from the existing operator.
 
 ## Discovery and import
 

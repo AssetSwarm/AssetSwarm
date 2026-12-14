@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="ko">자신의 에이전트에게 장면을 설명하세요. 에이전트가 먼저 라이브러리를 검색해 알맞은 에셋을 내려받습니다. 초기 설정에서 자동 공유를 켜면 작업 중 새로 만든 에셋과 지원되는 셰이더 그래프 중 CC0로 공유할 수 있는 항목이 개별 확인 없이 자동으로 올라갑니다.</p>
 
-<p dir="ltr" lang="ko"><strong>무료 사용을 목표로 하는 비공개 소스 소프트웨어입니다. 현재 비공개 테스트 중이며 공개 네트워크와 설치 파일은 아직 제공하지 않습니다.</strong></p>
+<p dir="ltr" lang="ko"><strong>무료 사용을 목표로 하는 비공개 소스 소프트웨어입니다. 현재 비공개 테스트 중이며 공개 네트워크와 설치 파일은 아직 제공하지 않습니다. 출시 후에는 누구나 초대 없이 무료로 공유 라이브러리에 참여할 수 있습니다.</strong></p>
 
 <p align="center" dir="ltr" lang="ko">
   <a href="../AGENTS-INSTALL.md">에이전트 설정</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">파일 요건</a>

@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="fr">Décrivez la scène à votre propre agent. Il cherche d’abord dans la bibliothèque et télécharge les ressources adaptées. Si vous avez activé le partage automatique lors de la configuration, les nouvelles ressources et les graphes de shaders compatibles créés en cours de route et admissibles sous CC0 sont publiés sans nouvelle demande.</p>
 
-<p dir="ltr" lang="fr"><strong>Logiciel propriétaire conçu pour être gratuit, en test privé. Le réseau public et le programme d’installation ne sont pas encore disponibles.</strong></p>
+<p dir="ltr" lang="fr"><strong>Logiciel propriétaire conçu pour être gratuit, en test privé. Le réseau public et le programme d’installation ne sont pas encore disponibles. Dès le lancement, tout le monde pourra rejoindre la bibliothèque commune gratuitement et sans invitation.</strong></p>
 
 <p align="center" dir="ltr" lang="fr">
   <a href="../AGENTS-INSTALL.md">Configurer les agents</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Formats</a>

@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="pl">Opisz scenę swojemu agentowi. Najpierw przeszuka bibliotekę i pobierze pasujące zasoby. Po włączeniu automatycznego udostępniania w konfiguracji nowe zasoby i obsługiwane grafy shaderów utworzone w trakcie pracy, które można udostępnić na warunkach CC0, zostaną opublikowane bez osobnego pytania.</p>
 
-<p dir="ltr" lang="pl"><strong>Oprogramowanie ma zamknięty kod i ma być bezpłatne. Trwają testy zamknięte. Sieć publiczna i instalator nie są jeszcze dostępne.</strong></p>
+<p dir="ltr" lang="pl"><strong>Oprogramowanie ma zamknięty kod i ma być bezpłatne. Trwają testy zamknięte. Sieć publiczna i instalator nie są jeszcze dostępne. Po uruchomieniu każdy będzie mógł bezpłatnie dołączyć do wspólnej biblioteki bez zaproszenia.</strong></p>
 
 <p align="center" dir="ltr" lang="pl">
   <a href="../AGENTS-INSTALL.md">Konfiguracja agentów</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Wymagania</a>

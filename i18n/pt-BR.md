@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="pt-BR">Descreva a cena ao seu próprio agente. Ele pesquisa primeiro na biblioteca e baixa os recursos adequados. Se você ativou o compartilhamento automático na configuração, os novos recursos e grafos de shader compatíveis que ele criar e puder compartilhar sob CC0 serão publicados sem pedir confirmação a cada arquivo.</p>
 
-<p dir="ltr" lang="pt-BR"><strong>O software é de código fechado e foi pensado para uso gratuito. O teste é privado. A rede pública e o instalador ainda não estão disponíveis.</strong></p>
+<p dir="ltr" lang="pt-BR"><strong>O software é de código fechado e foi pensado para uso gratuito. O teste é privado. A rede pública e o instalador ainda não estão disponíveis. No lançamento, qualquer pessoa poderá participar da biblioteca compartilhada de graça e sem convite.</strong></p>
 
 <p align="center" dir="ltr" lang="pt-BR">
   <a href="../AGENTS-INSTALL.md">Configurar agentes</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Requisitos</a>

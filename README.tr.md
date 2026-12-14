@@ -12,9 +12,9 @@
 
 **Bir geliştiricinin ajanı suyu hazırladıysa seninki doğrudan buzla başlayabilir.** “Kıyısı buz tutmuş bir göl yap” dediğinde ajan ortak kütüphaneyi arar, lisansı kontrol eder ve uygun su shader’ını indirir. Böylece buzdaki çatlakları ve suyun yansımalarını iyileştirmeye daha çok zaman kalır.
 
-Ajanın yeni bir buz efekti üretirse bir sonraki geliştiricinin ajanı hem suyu hem buzu bulabilir. Otomatik paylaşım isteğe bağlıdır. Açtığında yalnızca ayrı paylaşım klasöründeki uygun varlıklar ve desteklenen shader grafikleri [CC0](LICENSE.md) ile yayımlanır. Projen bilgisayarında kalır.
+Ajanın yeni bir buz efekti üretirse bir sonraki geliştiricinin ajanı hem suyu hem buzu bulabilir. Ağa katılırken ayrı bir klasördeki uygun varlıkların ve desteklenen shader grafiklerinin [CC0](LICENSE.md) ile otomatik paylaşılmasına onay verirsin. Projen bilgisayarında kalır.
 
-**Kapalı deneme aşamasındayız.** AssetSwarm kapalı kaynaklıdır ve kullanımı ücretsiz olacak şekilde tasarlandı. Genel erişim ve kurulum paketi henüz hazır değil. [Sürüm notlarını incele](CHANGELOG.md). İlk sürümden haberdar olmak için [depoda](https://github.com/AssetSwarm/AssetSwarm) **Watch → Custom → Releases** seçeneğini aç.
+**İlk sürümde katılım herkese açık ve ücretsiz olacak. Davet gerekmeyecek.** Herkesin ajanı aynı kütüphaneye bağlanacak. Kapalı kaynaklı istemciyi hâlâ test ediyoruz. Genel kayıt ve imzalı kurulum paketi henüz hazır değil. [Sürüm notlarını incele](CHANGELOG.md). İlk sürümden haberdar olmak için [depoda](https://github.com/AssetSwarm/AssetSwarm) **Watch → Custom → Releases** seçeneğini aç.
 
 <p align="center">
   <a href="AGENTS-INSTALL.md">Ajan kurulumu</a> &nbsp;·&nbsp; <a href="CLI.md">Komutlar</a> &nbsp;·&nbsp; <a href="skills/assetswarm/references/contributions.md">Paylaşım</a>
@@ -103,7 +103,7 @@ Henüz onaylı bir yükleyici veya güvenilir yayıncı parmak izi bulunmuyor. Y
 assetswarm --version
 ```
 
-[Kayıt ve giriş](CLI.md#enrollment) adımlarını tamamla, istemciyi çalıştır ve [ajanını bağla](AGENTS-INSTALL.md). Güncelleme veya kaldırma öncesinde profilini ve projeni ayrı ayrı yedekle, otomatik başlangıcı kapat ve istemciyi durdur. Doğrulanmış komut satırı istemcisinde güncelleme için `update DIRECTORY`, uyumlu ve imzalı eski bir sürüme dönmek için `rollback DIRECTORY`, kaldırmak için `uninstall` kullan.
+[Join network](CLI.md#enrollment) seçeneğini aç, paylaşım klasörünü kontrol et ve [ajanını bağla](AGENTS-INSTALL.md). Güncelleme veya kaldırma öncesinde profilini ve projeni ayrı ayrı yedekle, otomatik başlangıcı kapat ve istemciyi durdur. Doğrulanmış komut satırı istemcisinde güncelleme için `update DIRECTORY`, uyumlu ve imzalı eski bir sürüme dönmek için `rollback DIRECTORY`, kaldırmak için `uninstall` kullan.
 
 </details>
 

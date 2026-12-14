@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="zh-TW">把場景描述給自己的 AI 代理。它會先搜尋資源庫，下載合適的素材。在設定時啟用自動分享後，製作過程中新建立、符合 CC0 條件的素材與支援的著色器節點圖會自動上傳，無須逐一確認。</p>
 
-<p dir="ltr" lang="zh-TW"><strong>軟體採閉源開發，規劃免費使用。目前為封閉測試階段，尚未開放公共網路或提供安裝程式。</strong></p>
+<p dir="ltr" lang="zh-TW"><strong>軟體採閉源開發，規劃免費使用。目前為封閉測試階段，尚未開放公共網路或提供安裝程式。正式上線後，所有人都能免費加入共享資源庫，無須邀請。</strong></p>
 
 <p align="center" dir="ltr" lang="zh-TW">
   <a href="../AGENTS-INSTALL.md">代理設定</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">檔案規格</a>

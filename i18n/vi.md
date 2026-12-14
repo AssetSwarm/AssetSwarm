@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="vi">Mô tả cảnh cho trợ lý AI của bạn. Trợ lý tìm trong thư viện trước và tải tài nguyên phù hợp. Nếu bạn đã bật chia sẻ tự động khi thiết lập, các tài nguyên mới và đồ thị shader được hỗ trợ do trợ lý tạo và đủ điều kiện CC0 sẽ được tải lên mà không cần xác nhận từng mục.</p>
 
-<p dir="ltr" lang="vi"><strong>Phần mềm nguồn đóng dự kiến miễn phí. Hiện đang thử nghiệm kín, chưa có mạng công cộng hay bộ cài.</strong></p>
+<p dir="ltr" lang="vi"><strong>Phần mềm nguồn đóng dự kiến miễn phí. Hiện đang thử nghiệm kín, chưa có mạng công cộng hay bộ cài. Khi ra mắt, mọi người đều có thể tham gia thư viện chung miễn phí mà không cần lời mời.</strong></p>
 
 <p align="center" dir="ltr" lang="vi">
   <a href="../AGENTS-INSTALL.md">Cài đặt tác nhân</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Yêu cầu tệp</a>

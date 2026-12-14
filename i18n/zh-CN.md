@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="zh-CN">把场景描述给你自己的智能体。它先检索资源库，下载合适的素材。你在设置时启用自动共享后，智能体在制作场景时新建的、符合 CC0 条件的资源和受支持的着色器图会自动上传，无需逐个确认。</p>
 
-<p dir="ltr" lang="zh-CN"><strong>软件闭源，计划免费使用。目前仅限内部测试，公共网络和安装包尚未开放。</strong></p>
+<p dir="ltr" lang="zh-CN"><strong>软件闭源，计划免费使用。目前仅限内部测试，公共网络和安装包尚未开放。正式上线后，所有人都可以免费加入共享资源库，无需邀请。</strong></p>
 
 <p align="center" dir="ltr" lang="zh-CN">
   <a href="../AGENTS-INSTALL.md">智能体设置</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">文件要求</a>

@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="ro">Descrie scena propriului agent. Acesta caută întâi în bibliotecă și descarcă resursele potrivite. Dacă ai activat partajarea automată la configurare, resursele noi și grafurile de shader compatibile create pe parcurs, care pot fi distribuite sub CC0, se publică fără o nouă confirmare.</p>
 
-<p dir="ltr" lang="ro"><strong>Programul cu sursă închisă este conceput pentru utilizare gratuită. Testarea este privată. Rețeaua publică și programul de instalare nu sunt încă disponibile.</strong></p>
+<p dir="ltr" lang="ro"><strong>Programul cu sursă închisă este conceput pentru utilizare gratuită. Testarea este privată. Rețeaua publică și programul de instalare nu sunt încă disponibile. La lansare, oricine se va putea alătura bibliotecii comune gratuit și fără invitație.</strong></p>
 
 <p align="center" dir="ltr" lang="ro">
   <a href="../AGENTS-INSTALL.md">Configurare agenți</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Cerințe</a>

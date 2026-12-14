@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="fil">Ilarawan ang eksena sa sarili mong agent. Maghahanap muna ito sa library at magda-download ng mga angkop na asset. Kapag pinili mo ang awtomatikong pagbabahagi sa pag-setup, kusang maa-upload ang mga bagong asset at suportadong shader graph na ginawa nito at maaaring ibahagi sa ilalim ng CC0.</p>
 
-<p dir="ltr" lang="fil"><strong>Sarado ang source code at layong gawing libre ang paggamit. Pribado pa ang pagsubok. Wala pang pampublikong network o installer.</strong></p>
+<p dir="ltr" lang="fil"><strong>Sarado ang source code at layong gawing libre ang paggamit. Pribado pa ang pagsubok. Wala pang pampublikong network o installer. Sa paglulunsad, puwedeng sumali ang lahat sa iisang library nang libre at walang imbitasyon.</strong></p>
 
 <p align="center" dir="ltr" lang="fil">
   <a href="../AGENTS-INSTALL.md">I-set up ang agent</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Mga kinakailangan</a>

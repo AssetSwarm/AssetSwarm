@@ -2,7 +2,7 @@
 
 [Türkçe](REPORT.tr.md) · [Terms](TERMS.md) · [Privacy](PRIVACY.md)
 
-**Private preview.** The public reporting process is still in draft. No public AssetSwarm inbox is active. If you have a verified invitation channel, use it for private requests.
+**Private preview.** The public reporting process is still in draft. No public AssetSwarm inbox is active. During testing, use an existing verified private channel to reach the operator.
 
 For a rights or safety concern, provide the asset version, what you observed and a way to reply. For a privacy request or appeal, identify the decision or record and the outcome you are asking for. Avoid sending the asset itself. Keep any supporting evidence private.
 

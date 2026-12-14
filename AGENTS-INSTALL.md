@@ -1,8 +1,8 @@
 # Agent integration
 
-**Private preview.** Public enrollment and installers are not available yet. [Follow releases](https://github.com/AssetSwarm/AssetSwarm/releases) for availability. These steps are for an authorized test environment.
+**Before launch.** Public registration will be free and open to everyone without an invitation. The public network and installer are still in testing. [Follow releases](https://github.com/AssetSwarm/AssetSwarm/releases) for availability.
 
-1. **Start the node.** Verify the client and invitation, choose a project and review what may be shared during [enrollment](CLI.md#enrollment).
+1. **Join the network.** Verify the client, choose a project and review the dedicated sharing folder during [enrollment](CLI.md#enrollment). Start the node if it is offline.
 2. **Connect your own agent.** Choose a host below, copy the skill and register the local MCP connection. Confirm the connection with a status check.
 3. **Describe a scene.** Try “Find an animated water shader for a moonlit lagoon. Inspect the license and show me the matching versions.” Choose a version to test before enabling any broader workflow.
 

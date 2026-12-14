@@ -12,9 +12,9 @@
 
 **Your agent can start where another developer’s agent left off.** Ask for a lake with ice cracking along the shore. Your agent searches the peer-to-peer library, checks the license and downloads a water shader. That leaves more time to get the cracks and reflections right.
 
-If your agent creates a new ice effect, the next developer can find both. Automatic sharing is optional. Once enabled, it publishes eligible assets and supported shader graphs from your dedicated sharing folder under [CC0](LICENSE.md). Your project stays local.
+If your agent creates a new ice effect, the next developer can find both. When you join, you approve automatic [CC0](LICENSE.md) sharing of eligible assets and supported shader graphs from a dedicated folder. Your project stays local.
 
-**Private preview.** The proprietary client is designed for free use. There is no public network or approved installer yet. [View release notes](CHANGELOG.md). For launch notifications, open [the repository](https://github.com/AssetSwarm/AssetSwarm) and select **Watch → Custom → Releases**.
+**Free to join at launch. No invitation required.** Everyone will use the same shared library. The proprietary client is still in testing. Public registration and the signed installer are pending. [View release notes](CHANGELOG.md). For launch notifications, open [the repository](https://github.com/AssetSwarm/AssetSwarm) and select **Watch → Custom → Releases**.
 
 <p align="center">
   <a href="AGENTS-INSTALL.md">Agent setup</a> &nbsp;·&nbsp; <a href="CLI.md">CLI and MCP</a> &nbsp;·&nbsp; <a href="skills/assetswarm/references/contributions.md">Sharing guide</a>
@@ -103,7 +103,7 @@ Verify both Windows signatures. Match the publisher and certificate fingerprint 
 assetswarm --version
 ```
 
-Follow [enrollment and login](CLI.md#enrollment), start the node and [connect your agent](AGENTS-INSTALL.md). Before updating or removing the client, back up your profile and project separately, disable optional startup and stop the node. Use the verified standalone CLI for `update DIRECTORY`, `rollback DIRECTORY` to a compatible signed version or `uninstall`.
+Choose [Join network](CLI.md#enrollment), review the sharing folder and [connect your agent](AGENTS-INSTALL.md). Before updating or removing the client, back up your profile and project separately, disable optional startup and stop the node. Use the verified standalone CLI for `update DIRECTORY`, `rollback DIRECTORY` to a compatible signed version or `uninstall`.
 
 </details>
 

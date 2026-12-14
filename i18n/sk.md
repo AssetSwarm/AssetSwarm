@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="sk">Opíš scénu svojmu agentovi. Najskôr prehľadá knižnicu a stiahne vhodné podklady. Ak si pri nastavení zapol automatické zdieľanie, nové podklady a podporované grafy shaderov, ktoré agent vytvorí a smie zdieľať pod CC0, sa zverejnia bez ďalšieho potvrdenia.</p>
 
-<p dir="ltr" lang="sk"><strong>Softvér s uzavretým kódom je určený na bezplatné používanie. Prebieha uzavretý test. Verejná sieť a inštalačný balík zatiaľ nie sú dostupné.</strong></p>
+<p dir="ltr" lang="sk"><strong>Softvér s uzavretým kódom je určený na bezplatné používanie. Prebieha uzavretý test. Verejná sieť a inštalačný balík zatiaľ nie sú dostupné. Po spustení sa bude môcť k spoločnej knižnici pripojiť každý zadarmo a bez pozvánky.</strong></p>
 
 <p align="center" dir="ltr" lang="sk">
   <a href="../AGENTS-INSTALL.md">Nastavenie agentov</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Požiadavky</a>

@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="sv">Beskriv scenen för din egen agent. Den söker först i biblioteket och hämtar passande resurser. Om du slog på automatisk delning vid installationen publiceras nya resurser och shadergrafer i format som stöds utan fler frågor när de får delas under CC0.</p>
 
-<p dir="ltr" lang="sv"><strong>Programmet har sluten källkod och är tänkt att vara gratis. Privata tester pågår. Publikt nätverk och installationspaket saknas än så länge.</strong></p>
+<p dir="ltr" lang="sv"><strong>Programmet har sluten källkod och är tänkt att vara gratis. Privata tester pågår. Publikt nätverk och installationspaket saknas än så länge. Vid lanseringen kan alla gå med i det gemensamma biblioteket gratis och utan inbjudan.</strong></p>
 
 <p align="center" dir="ltr" lang="sv">
   <a href="../AGENTS-INSTALL.md">Agentinställningar</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Filkrav</a>

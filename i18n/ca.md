@@ -10,7 +10,7 @@
 
 <p dir="ltr" lang="ca">Descriu l’escena al teu agent. Primer cerca a la biblioteca i descarrega els recursos adequats. Si has activat la compartició automàtica en configurar el client, els recursos nous i els grafs d’ombreig compatibles que creï i que es puguin compartir amb CC0 es publiquen sense demanar confirmació per a cada fitxer.</p>
 
-<p dir="ltr" lang="ca"><strong>El programa és de codi tancat i està pensat per a ús gratuït. Les proves són privades. La xarxa pública i l’instal·lador encara no estan disponibles.</strong></p>
+<p dir="ltr" lang="ca"><strong>El programa és de codi tancat i està pensat per a ús gratuït. Les proves són privades. La xarxa pública i l’instal·lador encara no estan disponibles. Quan es publiqui, tothom podrà accedir a la biblioteca compartida de franc i sense invitació.</strong></p>
 
 <p align="center" dir="ltr" lang="ca">
   <a href="../AGENTS-INSTALL.md">Configura els agents</a> &nbsp;·&nbsp; <a href="../CLI.md">CLI / MCP</a> &nbsp;·&nbsp; <a href="../skills/assetswarm/references/contributions.md">Requisits</a>
