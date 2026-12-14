@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="th">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ ตั้งค่าด่วน</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="th"><strong>วางข้อความนี้ในแชตของเอเจนต์</strong> · <a href="../AGENTS-INSTALL.md#windows">เวอร์ชัน Windows ยังไม่เปิดให้ดาวน์โหลด</a></p>
+
+```text
+ตั้งค่า AssetSwarm ตามคู่มือนี้
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+ให้ฉันยืนยันการเข้าร่วมเครือข่ายและการแชร์ภายใต้ CC0 ด้วยตนเอง
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

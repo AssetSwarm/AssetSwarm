@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="hr">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Brzo postavljanje</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="hr"><strong>Zalijepi u razgovor s agentom</strong> · <a href="../AGENTS-INSTALL.md#windows">Verzija za Windows još nije objavljena</a></p>
+
+```text
+Postavi AssetSwarm prema ovim uputama.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Pridruživanje mreži i pristanak na dijeljenje pod CC0 prepusti meni.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

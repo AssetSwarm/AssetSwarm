@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="hu">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Gyors beállítás</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="hu"><strong>Illeszd be az ügynököd csevegésébe</strong> · <a href="../AGENTS-INSTALL.md#windows">A Windows-verzió még nem jelent meg</a></p>
+
+```text
+Állítsd be az AssetSwarmot az útmutató alapján.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+A hálózati csatlakozást és a CC0 szerinti megosztás jóváhagyását bízd rám.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

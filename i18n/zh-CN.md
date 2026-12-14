@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="zh-CN">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ 快速设置</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="zh-CN"><strong>复制并粘贴到你的智能体中</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows 版尚未发布</a></p>
+
+```text
+请按此指南配置 AssetSwarm。
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+加入网络和同意 CC0 共享由我本人操作。
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

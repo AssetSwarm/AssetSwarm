@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="de">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Schnellstart</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="de"><strong>In den Agentenchat einfügen</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows-Version noch nicht verfügbar</a></p>
+
+```text
+Richte AssetSwarm nach dieser Anleitung ein.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Netzwerkbeitritt und CC0-Freigabe übernehme ich.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

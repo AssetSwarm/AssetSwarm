@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="ms">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Persediaan pantas</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ms"><strong>Tampal dalam sembang ejen anda</strong> · <a href="../AGENTS-INSTALL.md#windows">Versi Windows belum tersedia</a></p>
+
+```text
+Sediakan AssetSwarm mengikut panduan ini.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Biar saya sendiri mengesahkan penyertaan rangkaian dan perkongsian di bawah CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

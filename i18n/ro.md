@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="ro">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Configurare rapidă</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ro"><strong>Lipește în conversația cu agentul tău</strong> · <a href="../AGENTS-INSTALL.md#windows">Versiunea Windows nu a fost lansată încă</a></p>
+
+```text
+Configurează AssetSwarm conform acestui ghid.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Lasă-mi mie înscrierea în rețea și acordul pentru partajare sub CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

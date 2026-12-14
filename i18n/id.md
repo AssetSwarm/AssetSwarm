@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="id">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Penyiapan cepat</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="id"><strong>Tempel di obrolan agen Anda</strong> · <a href="../AGENTS-INSTALL.md#windows">Versi Windows belum tersedia</a></p>
+
+```text
+Siapkan AssetSwarm sesuai panduan ini.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Saya sendiri yang akan menyetujui pendaftaran dan berbagi dengan CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="uk">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Швидке налаштування</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="uk"><strong>Вставте в чат з агентом</strong> · <a href="../AGENTS-INSTALL.md#windows">Версія для Windows ще не вийшла</a></p>
+
+```text
+Налаштуй AssetSwarm за цим посібником.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Залиш мені приєднання до мережі та згоду на поширення за CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

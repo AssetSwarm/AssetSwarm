@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="el">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Γρήγορη ρύθμιση</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="el"><strong>Επικόλλησε το κείμενο στη συνομιλία με τον agent σου</strong> · <a href="../AGENTS-INSTALL.md#windows">Η έκδοση Windows δεν έχει κυκλοφορήσει ακόμη</a></p>
+
+```text
+Ρύθμισε το AssetSwarm σύμφωνα με αυτόν τον οδηγό.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Άφησε σε εμένα την εγγραφή στο δίκτυο και τη συναίνεση για κοινή χρήση με CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

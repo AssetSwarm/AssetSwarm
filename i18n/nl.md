@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="nl">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Snel aan de slag</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="nl"><strong>Plak dit in de chat van je agent</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows-versie nog niet beschikbaar</a></p>
+
+```text
+Stel AssetSwarm in volgens deze handleiding.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Ik beslis zelf over deelname aan het netwerk en delen onder CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

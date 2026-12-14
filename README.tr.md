@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="tr">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Hızlı kurulum</strong> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="tr"><strong>Bunu ajanına yapıştır</strong> · <a href="AGENTS-INSTALL.md#windows">Windows sürümü henüz yayımlanmadı</a></p>
+
+```text
+Bu rehbere göre AssetSwarm’ı kur.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Ağa katılımı ve CC0 onayını bana bırak.
+```
+
 <h1 align="center">
   <img src="media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

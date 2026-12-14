@@ -1,3 +1,15 @@
+<p align="center" dir="rtl" lang="ar">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ إعداد سريع</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="rtl" lang="ar"><strong>الصق النص في محادثة وكيلك</strong> · <a href="../AGENTS-INSTALL.md#windows">لم يصدر تطبيق Windows بعد</a></p>
+
+```text
+اضبط AssetSwarm باتباع هذا الدليل.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+اترك لي الانضمام إلى الشبكة والموافقة على المشاركة بموجب CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

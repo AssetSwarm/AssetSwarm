@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="sk">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Rýchle nastavenie</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="sk"><strong>Vložte do chatu s agentom</strong> · <a href="../AGENTS-INSTALL.md#windows">Verzia pre Windows zatiaľ nevyšla</a></p>
+
+```text
+Nastav AssetSwarm podľa tohto návodu.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Pripojenie k sieti a súhlas so zdieľaním pod CC0 nechaj na mňa.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

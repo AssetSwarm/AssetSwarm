@@ -1,3 +1,15 @@
+<p align="center" dir="rtl" lang="fa">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ راه‌اندازی سریع</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="rtl" lang="fa"><strong>این متن را در گفت‌وگو با عامل خود جای‌گذاری کنید</strong> · <a href="../AGENTS-INSTALL.md#windows">نسخهٔ ویندوز هنوز منتشر نشده است</a></p>
+
+```text
+طبق این راهنما AssetSwarm را راه‌اندازی کن.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+پیوستن به شبکه و تأیید اشتراک‌گذاری با CC0 را به خودم بسپار.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

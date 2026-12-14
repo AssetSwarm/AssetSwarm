@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="az">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Sürətli quraşdırma</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="az"><strong>Bunu agentinlə söhbətə yapışdır</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows versiyası hələ yayımlanmayıb</a></p>
+
+```text
+Bu təlimata uyğun olaraq AssetSwarm-ı quraşdır.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Şəbəkəyə qoşulmağı və CC0 razılığını mənə burax.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

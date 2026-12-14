@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="fi">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Pika-asennus</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="fi"><strong>Liitä tämä agenttisi keskusteluun</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows-versiota ei ole vielä julkaistu</a></p>
+
+```text
+Määritä AssetSwarm tämän ohjeen mukaan.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Hyväksyn itse verkkoon liittymisen ja CC0-jakamisen.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

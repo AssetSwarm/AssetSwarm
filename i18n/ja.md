@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="ja">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ クイック設定</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ja"><strong>エージェントのチャットに貼り付ける</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows 版は未公開です</a></p>
+
+```text
+このガイドに従って AssetSwarm を設定してください。
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+ネットワークへの参加と CC0 共有への同意は私が行います。
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

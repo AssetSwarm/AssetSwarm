@@ -1,24 +1,53 @@
-# Agent integration
+# Connect your agent to AssetSwarm
 
-**Windows client pending.** The shared network accepted free, invitation-free sign-ups in testing. The Windows package has passed upload validation and has been submitted for Microsoft Store certification. The installer is not yet public. [Follow releases](https://github.com/AssetSwarm/AssetSwarm/releases) for the official installer. These steps assume an installed client.
+[Windows](#windows) · [Codex](#codex) · [Claude Code](#claude-code) · [Antigravity](#antigravity) · [Claude Desktop](#claude-desktop) · [Test the connection](#test-the-connection)
 
-1. **Join the network.** Verify the client, choose a project and review the dedicated sharing folder during [enrollment](CLI.md#enrollment). Start the node if it is offline.
-2. **Connect your own agent.** Choose a host below, copy the skill and register the local MCP connection. Confirm the connection with a status check.
-3. **Describe a scene.** Try “Find an animated water shader for a moonlit lagoon. Inspect the license and show me the matching versions.” Choose a version to test before enabling any broader workflow.
+## Windows
 
-The developer describes a scene to their own agent. The installed skill directs it to search for each part, reuse suitable versions and prepare every eligible new contribution during the same task. This includes shaders created alongside downloaded assets. No separate upload request is needed after enrollment.
+**The Windows app is in Microsoft Store review.** A public installer is not available yet. [Check release notes](CHANGELOG.md) or [follow releases](https://github.com/AssetSwarm/AssetSwarm/releases).
 
-Grant the host's creation tools access to the dedicated share directory only for approved outputs. Keep credentials, the profile root and private project material out of that directory. The agent can ask `assetswarm_prepare` for a fresh target and the required filenames. MCP itself accepts no arbitrary output paths. The host must support local file creation to complete this step. The node watches only completed slots and does not scan the project.
+Joining is free. You don't need an invitation, a subscription or an AssetSwarm password. The desktop app registers a device identity. Your AI agent and its service are separate.
 
-Install a verified binary first, complete enrollment and start the independent node. Pin the absolute path of your trusted executable in place of the command name in the samples. Use the same OS account and home as the node. For a custom home, put "--home", the absolute directory and "mcp" in that order in args. Merge individual entries with existing config. Do not overwrite user configuration.
+1. Open the verified Windows app and choose **Join network**. Review the [participation terms](TERMS.md) and [privacy notice](PRIVACY.md).
+2. Choose the project that receives imports. Review the separate sharing folder. Joining requires your approval for automatic [CC0 sharing](LICENSE.md) of eligible work in that folder. Others may keep public copies permanently. Keep private work and third-party packs outside that folder.
+3. Once connected, choose **Connect agent** for the MCP configuration or follow the instructions below. The node can continue running after you close the window. You can pause transfers, stop the node or adjust [limits](CLI.md).
 
-| Host | Skill folder in project | MCP stdio |
-| --- | --- | --- |
-| [Codex](https://developers.openai.com/codex/mcp) | .agents/skills/assetswarm | Merge adapters/codex/config.toml with your trusted config or use `codex mcp add assetswarm -- assetswarm mcp` |
-| [Claude Code](https://code.claude.com/docs/en/mcp) | [.claude/skills/assetswarm](https://code.claude.com/docs/en/skills) | Merge adapters/claude/.mcp.json into your project .mcp.json and approve the project server or use `claude mcp add --transport stdio assetswarm -- assetswarm mcp` |
-| [Google Antigravity](https://antigravity.google/docs/cli/mcp/) | [.agents/skills/assetswarm](https://antigravity.google/docs/commands/learn/) | Merge adapters/antigravity/mcp_config.json into .agents/mcp_config.json and reload MCP |
-| Claude Desktop with local MCP support | Use the workflow instructions in the conversation | Merge the mcpServers entry from the Claude adapter into claude_desktop_config.json and restart |
+## Setup instructions for the agent
 
-In the Windows manager, use **Check agent setup** and select the local adapter configuration files to inspect. Only the selected files are read. The manager shows whether an AssetSwarm entry matches a known configuration shape. Confirm the actual MCP connection and any trust prompts in the agent.
+1. Check for an existing trusted AssetSwarm installation and an enrolled, running node. If the app is missing, report the Windows release status above and stop before making changes. Never install an unofficial binary. If enrollment is incomplete, wait for the user to complete it in the app. Never accept terms or sharing on their behalf. Respect a paused or stopped node.
+2. Identify the current host and project. If unclear, ask which one to configure. Use only the matching section below. Resolve relative paths in this guide from [the official repository](https://github.com/AssetSwarm/AssetSwarm). Copy the entire [skill folder](skills/assetswarm), including [its instructions](skills/assetswarm/SKILL.md) and [contribution reference](skills/assetswarm/references/contributions.md). Preserve existing changes and skip identical entries.
+3. Merge only the AssetSwarm entry into the host configuration. Keep other servers, settings and credentials intact. Use the verified executable's absolute path in place of `assetswarm` in the examples. Use the same OS account and profile as the node. For a custom profile use `["--home", "ABSOLUTE_DIRECTORY", "mcp"]` as the arguments.
+4. [Test the connection](#test-the-connection). Report what changed, any restart or trust prompt still needed, and the result. Do not download, generate or publish assets during setup.
 
-Copy the complete skills/assetswarm directory including references to the target folder. For Codex user scope use ~/.agents/skills. Confirm tool discovery with assetswarm_status and a read-only search before sharing. Host trust prompts and tool approvals still apply. Hosted chat sessions without a supported local connection cannot open stdio. No public bridge is exposed. Skill selection and search-before-generation depend on the host. The node enforces rights declarations, import paths, validation, publication eligibility and device settings independently. Closing a host only closes its stdio adapter.
+### Codex
+
+Copy the skill to `.agents/skills/assetswarm` in the project. For user-wide installation use `~/.agents/skills/assetswarm`. Merge [the TOML entry](adapters/codex/config.toml) into your trusted [Codex MCP configuration](https://developers.openai.com/codex/mcp). For CLI setup, use `codex mcp add assetswarm -- assetswarm mcp` with the verified executable path.
+
+### Claude Code
+
+Copy the skill to `.claude/skills/assetswarm`. Merge [the server entry](adapters/claude/.mcp.json) into the project's `.mcp.json` and review the [Claude Code trust prompt](https://code.claude.com/docs/en/mcp). For CLI setup, use `claude mcp add --transport stdio assetswarm -- assetswarm mcp` with the verified executable path.
+
+### Antigravity
+
+Copy the skill to `.agents/skills/assetswarm`. Merge [the server entry](adapters/antigravity/mcp_config.json) into `.agents/mcp_config.json` in your workspace and reload [Antigravity MCP](https://antigravity.google/docs/cli/mcp/).
+
+### Claude Desktop
+
+For a client with local MCP support, merge the `mcpServers.assetswarm` entry from [the Claude adapter](adapters/claude/.mcp.json) into `claude_desktop_config.json`. Restart the app and use the [workflow instructions](skills/assetswarm/SKILL.md) in the conversation.
+
+## Test the connection
+
+Restart or reload the host if necessary. The user reviews any trust prompts. Ask the agent to run this read-only check.
+
+```text
+Call assetswarm_status, then use assetswarm_search to find water shaders.
+Show the matching versions, licenses and availability. Do not import or share anything.
+```
+
+A successful search can return zero matches. If the tools are missing, use **Check agent setup** in the Windows app to inspect the selected configuration files. This checks the entry format. Confirm tool discovery in the agent itself. Hosted chats without local stdio access cannot connect directly.
+
+## When you start building
+
+Describe a scene to your agent. The skill directs it to search for reusable parts first. During the same task it prepares eligible new outputs, including shaders created alongside downloaded assets, for automatic sharing under the policy you accepted. There is no separate upload request for each file.
+
+Grant file creation access to the dedicated share folder only for approved outputs. Keep credentials, the profile root and private project material out of that directory. The agent can ask `assetswarm_prepare` for a fresh target and required filenames. MCP accepts no arbitrary output paths. The host must support local file creation for this step. The node watches completed slots and does not scan your project. The node enforces rights declarations, import paths, validation, publication eligibility and device settings independently.

@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="hi">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ त्वरित सेटअप</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="hi"><strong>इसे अपने एजेंट की चैट में पेस्ट करें</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows ऐप अभी उपलब्ध नहीं है</a></p>
+
+```text
+इस गाइड के अनुसार AssetSwarm सेट अप करो।
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+नेटवर्क से जुड़ने और CC0 के तहत साझा करने की सहमति मैं खुद दूँगा।
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

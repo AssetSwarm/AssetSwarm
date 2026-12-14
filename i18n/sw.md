@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="sw">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Usanidi wa haraka</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="sw"><strong>Bandika kwenye gumzo la wakala wako</strong> · <a href="../AGENTS-INSTALL.md#windows">Toleo la Windows bado halijatolewa</a></p>
+
+```text
+Sanidi AssetSwarm kwa kufuata mwongozo huu.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Niachie uamuzi wa kujiunga na mtandao na kukubali kushiriki chini ya CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

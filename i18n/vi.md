@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="vi">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Thiết lập nhanh</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="vi"><strong>Dán vào cuộc trò chuyện với trợ lý AI</strong> · <a href="../AGENTS-INSTALL.md#windows">Bản Windows chưa phát hành</a></p>
+
+```text
+Thiết lập AssetSwarm theo hướng dẫn này.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Để tôi tự xác nhận việc tham gia mạng và chia sẻ theo CC0.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

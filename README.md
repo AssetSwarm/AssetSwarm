@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="en">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ Quick setup</strong> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="en"><strong>Paste this into your agent</strong> · <a href="AGENTS-INSTALL.md#windows">Windows app awaiting Store approval</a></p>
+
+```text
+Set up AssetSwarm using this guide.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+Leave enrollment and CC0 consent to me.
+```
+
 <h1 align="center">
   <img src="media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>

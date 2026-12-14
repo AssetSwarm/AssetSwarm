@@ -1,3 +1,15 @@
+<p align="center" dir="ltr" lang="ko">
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <strong>⚡ 빠른 설정</strong> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="../AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="../CLI.md#enrollment">CLI</a>
+</p>
+
+<p dir="ltr" lang="ko"><strong>에이전트 채팅에 붙여넣으세요</strong> · <a href="../AGENTS-INSTALL.md#windows">Windows 버전 출시 전</a></p>
+
+```text
+이 안내에 따라 AssetSwarm을 설정해 줘.
+https://raw.githubusercontent.com/AssetSwarm/AssetSwarm/main/AGENTS-INSTALL.md
+네트워크 가입과 CC0 공유 동의는 내가 직접 할게.
+```
+
 <h1 align="center">
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>
