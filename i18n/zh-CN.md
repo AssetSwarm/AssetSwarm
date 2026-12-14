@@ -2,7 +2,7 @@
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>
 
-<p align="center" dir="ltr" lang="zh-CN"><strong>为游戏开发者和 AI 智能体打造的点对点资源库</strong></p>
+<p align="center" dir="ltr" lang="zh-CN"><strong>让你的 AI 智能体接入共享素材库，用更少的时间做出更好的游戏。</strong></p>
 
 <p align="center" dir="ltr">
   <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <strong lang="zh-CN" dir="ltr">简体中文</strong> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 种语言</a>

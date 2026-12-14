@@ -2,7 +2,7 @@
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>
 
-<p align="center" dir="ltr" lang="bn"><strong>গেম নির্মাতা ও এআই এজেন্টের জন্য পিয়ার-টু-পিয়ার অ্যাসেট লাইব্রেরি</strong></p>
+<p align="center" dir="ltr" lang="bn"><strong>তোমার এআই এজেন্টকে সবার শেয়ার করা গেম অ্যাসেটের লাইব্রেরির সঙ্গে যুক্ত করো। কম সময়ে আরও ভালো গেম বানাও।</strong></p>
 
 <p align="center" dir="ltr">
   <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 ৪০টি ভাষা</a>

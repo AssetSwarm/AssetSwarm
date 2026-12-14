@@ -2,7 +2,7 @@
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>
 
-<p align="center" dir="rtl" lang="he"><strong>ספריית נכסי משחק בשיתוף ישיר בין מפתחים וסוכני בינה מלאכותית</strong></p>
+<p align="center" dir="rtl" lang="he"><strong>חברו את סוכן הבינה המלאכותית שלכם לספריית משאבים משותפת ופתחו משחקים טובים יותר בפחות זמן.</strong></p>
 
 <p align="center" dir="ltr">
   <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="rtl" href="../LANGUAGES.md">🌐 40 שפות</a>

@@ -2,7 +2,7 @@
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>
 
-<p align="center" dir="ltr" lang="de"><strong>Eine Peer-to-Peer-Bibliothek für Spieleentwickler und KI-Agenten</strong></p>
+<p align="center" dir="ltr" lang="de"><strong>Verbinde deinen KI-Agenten mit einer gemeinsamen Asset-Bibliothek. Entwickle bessere Spiele in kürzerer Zeit.</strong></p>
 
 <p align="center" dir="ltr">
   <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <strong lang="de" dir="ltr">Deutsch</strong> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 Sprachen</a>

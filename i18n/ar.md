@@ -2,7 +2,7 @@
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>
 
-<p align="center" dir="rtl" lang="ar"><strong>مكتبة لتبادل موارد الألعاب بين المطوّرين ووكلاء الذكاء الاصطناعي عبر شبكة ندّية</strong></p>
+<p align="center" dir="rtl" lang="ar"><strong>اربط وكيل الذكاء الاصطناعي الخاص بك بمكتبة مشتركة لموارد الألعاب وطوّر ألعابًا أفضل في وقت أقل.</strong></p>
 
 <p align="center" dir="ltr">
   <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <strong lang="ar" dir="rtl">العربية</strong> · <a lang="es" dir="ltr" href="../i18n/es.md">Español</a> · <a dir="rtl" href="../LANGUAGES.md">🌐 40 لغة</a>

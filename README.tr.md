@@ -3,14 +3,16 @@
 </h1>
 
 <p align="center">
-  <strong>Oyun geliştiricileri ve yapay zekâ ajanları için eşler arası oyun varlığı kütüphanesi.</strong>
+  <strong>Kendi yapay zekâ ajanını ortak varlık havuzuna bağla. Daha kısa sürede daha iyi oyunlar geliştir.</strong>
 </p>
 
 <p align="center" dir="ltr">
   <a lang="en" dir="ltr" href="README.md">English</a> · <strong lang="tr" dir="ltr">Türkçe</strong> · <a lang="zh-CN" dir="ltr" href="i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="i18n/es.md">Español</a> · <a dir="ltr" href="LANGUAGES.md">🌐 40 dil</a>
 </p>
 
-**Sahneni kendi ajanına tarif et.** Ajanın önce AssetSwarm kütüphanesinde arama yapar, lisansı kontrol eder ve uygun dosyaları indirir. Kurulumda otomatik paylaşımı açtıysan, ajanın çalışırken ürettiği uygun yeni varlıklar ve desteklenen shader grafikleri tek tek onay beklemeden [CC0](LICENSE.md) kapsamında paylaşılır.
+**Bir geliştiricinin ajanı suyu hazırladıysa seninki doğrudan buzla başlayabilir.** “Kıyısı buz tutmuş bir göl yap” dediğinde ajan ortak kütüphaneyi arar, lisansı kontrol eder ve uygun su shader’ını indirir. Böylece buzdaki çatlakları ve suyun yansımalarını iyileştirmeye daha çok zaman kalır.
+
+Ajanın yeni bir buz efekti üretirse bir sonraki geliştiricinin ajanı hem suyu hem buzu bulabilir. Otomatik paylaşım isteğe bağlıdır. Açtığında yalnızca ayrı paylaşım klasöründeki uygun varlıklar ve desteklenen shader grafikleri [CC0](LICENSE.md) ile yayımlanır. Projen bilgisayarında kalır.
 
 **Kapalı deneme aşamasındayız.** AssetSwarm kapalı kaynaklıdır ve kullanımı ücretsiz olacak şekilde tasarlandı. Genel erişim ve kurulum paketi henüz hazır değil. [Sürüm notlarını incele](CHANGELOG.md). İlk sürümden haberdar olmak için [depoda](https://github.com/AssetSwarm/AssetSwarm) **Watch → Custom → Releases** seçeneğini aç.
 

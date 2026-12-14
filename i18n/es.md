@@ -2,7 +2,7 @@
   <img src="../media/assetswarm.jpg" width="100%" alt="AssetSwarm — Create Once. Build Together.">
 </h1>
 
-<p align="center" dir="ltr" lang="es"><strong>Una biblioteca de recursos de juego entre pares para desarrolladores y agentes de IA</strong></p>
+<p align="center" dir="ltr" lang="es"><strong>Conecta tu agente de IA a una biblioteca compartida de recursos. Crea mejores juegos en menos tiempo.</strong></p>
 
 <p align="center" dir="ltr">
   <a lang="en" dir="ltr" href="../README.md">English</a> · <a lang="tr" dir="ltr" href="../README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="../i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="../i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="../i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="../i18n/ar.md">العربية</a> · <strong lang="es" dir="ltr">Español</strong> · <a dir="ltr" href="../LANGUAGES.md">🌐 40 idiomas</a>

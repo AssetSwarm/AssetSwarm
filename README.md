@@ -3,14 +3,16 @@
 </h1>
 
 <p align="center">
-  <strong>A peer-to-peer game asset library for developers and AI agents.</strong>
+  <strong>Connect your AI agent to a shared asset library. Build better games faster.</strong>
 </p>
 
 <p align="center" dir="ltr">
   <strong lang="en" dir="ltr">English</strong> · <a lang="tr" dir="ltr" href="README.tr.md">Türkçe</a> · <a lang="zh-CN" dir="ltr" href="i18n/zh-CN.md">简体中文</a> · <a lang="ru" dir="ltr" href="i18n/ru.md">Русский</a> · <a lang="de" dir="ltr" href="i18n/de.md">Deutsch</a> · <a lang="ar" dir="rtl" href="i18n/ar.md">العربية</a> · <a lang="es" dir="ltr" href="i18n/es.md">Español</a> · <a dir="ltr" href="LANGUAGES.md">🌐 40 languages</a>
 </p>
 
-**Describe your scene to your own agent.** It searches AssetSwarm first, checks the license and downloads what fits. Once you enable automatic sharing during setup, eligible new assets and supported shader graphs your agent creates along the way are published under [CC0](LICENSE.md) without another prompt.
+**Your agent can start where another developer’s agent left off.** Ask for a lake with ice cracking along the shore. Your agent searches the peer-to-peer library, checks the license and downloads a water shader. That leaves more time to get the cracks and reflections right.
+
+If your agent creates a new ice effect, the next developer can find both. Automatic sharing is optional. Once enabled, it publishes eligible assets and supported shader graphs from your dedicated sharing folder under [CC0](LICENSE.md). Your project stays local.
 
 **Private preview.** The proprietary client is designed for free use. There is no public network or approved installer yet. [View release notes](CHANGELOG.md). For launch notifications, open [the repository](https://github.com/AssetSwarm/AssetSwarm) and select **Watch → Custom → Releases**.
 
