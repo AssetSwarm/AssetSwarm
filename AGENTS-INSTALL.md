@@ -1,6 +1,6 @@
 # Connect your agent to AssetSwarm
 
-[Windows](#windows) · [Codex](#codex) · [Claude Code](#claude-code) · [Antigravity](#antigravity) · [Claude Desktop](#claude-desktop) · [Test the connection](#test-the-connection)
+[Windows](#windows) · [Linux beta](#linux-beta) · [Codex](#codex) · [Claude Code](#claude-code) · [Antigravity](#antigravity) · [Claude Desktop](#claude-desktop) · [Test the connection](#test-the-connection)
 
 ## Windows
 
@@ -20,9 +20,45 @@ Joining is free. You don't need an invitation, a subscription or an AssetSwarm p
 2. Choose the project that receives imports. Review the separate sharing folder. Joining requires your approval for automatic [CC0 sharing](LICENSE.md) of eligible work in that folder. Others may keep public copies permanently. Keep private work and third-party packs outside that folder.
 3. Once connected, choose **Connect agent** for the MCP configuration or follow the instructions below. On later launches the node starts automatically and keeps your pause setting. Minimizing hides the window in the notification area. To disconnect, choose **Settings → Network → Stop node**.
 
+## Linux beta
+
+**[Download the Ubuntu 24.04 x86-64 package](https://github.com/AssetSwarm/AssetSwarm/releases/download/v1.0.4-linux-beta.1/assetswarm_1.0.4_amd64.deb)** · [Release files and notes](https://github.com/AssetSwarm/AssetSwarm/releases/tag/v1.0.4-linux-beta.1)
+
+The package includes the GTK desktop app, the CLI and the local MCP server. It connects to the same library as the Windows client. This build targets Ubuntu 24.04 on amd64. Other distributions, ARM devices and native GNOME, KDE and Wayland sessions have not been verified.
+
+### Verify the package
+
+From the download folder, check the package against the expected SHA-256 digest. Stop if the command does not report `OK`.
+
+```bash
+echo '7d2c3f324a3ecc89367e7c7e33b70586ecb385820cf2f544352c72e2a1067729  assetswarm_1.0.4_amd64.deb' | sha256sum -c -
+```
+
+For OpenPGP verification, download `assetswarm-linux.asc` and `assetswarm_1.0.4_amd64.deb.asc` from the same release into a clean folder with the package. The Linux release key fingerprint is `CE78B1365120A98814C63227C878E8484CDD06EA`. Compare the displayed fingerprint before trusting the signature. Stop on a mismatch or a failed signature check.
+
+```bash
+gpg --dearmor -o assetswarm-linux.gpg assetswarm-linux.asc
+gpg --show-keys --fingerprint assetswarm-linux.asc
+gpgv --keyring ./assetswarm-linux.gpg assetswarm_1.0.4_amd64.deb.asc assetswarm_1.0.4_amd64.deb
+```
+
+### Install and connect
+
+```bash
+sudo apt install ./assetswarm_1.0.4_amd64.deb
+```
+
+1. Open **AssetSwarm** from the app menu or run `assetswarm-manager` as your usual desktop user. You can preview enrollment with `assetswarm join --preview` before joining.
+2. Choose **Join network** and review the [terms](TERMS.md) and [privacy notice](PRIVACY.md). Select a project for imports. Joining requires your approval for automatic CC0 sharing of eligible content from a separate folder. Keep private work and third-party files out of that folder. Others can retain copies permanently.
+3. Choose **Connect agent**. For manual configuration, use `/usr/bin/assetswarm` as the executable and `mcp` as the argument. Check the connection with `assetswarm doctor`.
+
+If a tray host is unavailable, the window minimizes normally. Closing the window can leave the node running. Use **Settings → Stop node** to disconnect. If the system cannot determine battery or network status, transfers may pause. Check your preferences in Settings.
+
+Install updates manually from [GitHub Releases](https://github.com/AssetSwarm/AssetSwarm/releases). To uninstall, stop the node and run `sudo apt remove assetswarm`. Your project and local profile remain on disk.
+
 ## Setup instructions for the agent
 
-1. Check for a trusted installation with `assetswarm doctor` and confirm that the node is enrolled and running. If the app is missing on Windows, give the user the [official Store link](https://apps.microsoft.com/detail/9PJN759BH7FN). If the app is installed but the command is missing, reopen the terminal and check the Windows app execution alias. Never install an unofficial binary. Wait for the user to complete enrollment in the app. Never accept terms or sharing on their behalf. Respect a paused or stopped node.
+1. Check for a trusted installation with `assetswarm doctor` and confirm that the node is enrolled and running. If the app is missing, show the applicable [Windows Store listing](https://apps.microsoft.com/detail/9PJN759BH7FN) or [Ubuntu 24.04 x86-64 beta instructions](#linux-beta). For a missing command, check the Windows app execution alias or the Linux path `/usr/bin/assetswarm`. Never install an unofficial binary. Wait for the user to complete enrollment in the app. Never accept terms or sharing on their behalf. Respect a paused or stopped node.
 2. Identify the current host and project. If unclear, ask which one to configure. Use only the matching section below. Resolve relative paths in this guide from [the official repository](https://github.com/AssetSwarm/AssetSwarm). Copy the entire [skill folder](skills/assetswarm), including [its instructions](skills/assetswarm/SKILL.md) and [contribution reference](skills/assetswarm/references/contributions.md). Preserve existing changes and skip identical entries.
 3. Merge only the AssetSwarm entry into the host configuration. Keep other servers, settings and credentials intact. Use the verified executable's absolute path in place of `assetswarm` in the examples. Use the same OS account and profile as the node. For a custom profile use `["--home", "ABSOLUTE_DIRECTORY", "mcp"]` as the arguments.
 4. [Test the connection](#test-the-connection). Report what changed, any restart or trust prompt still needed, and the result. Do not download, generate or publish assets during setup.

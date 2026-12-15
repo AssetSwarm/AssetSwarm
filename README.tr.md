@@ -1,12 +1,12 @@
 <p align="center" dir="ltr" lang="tr">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="media/patreon.svg" width="88" height="22" align="center" alt="Patreon’da destek ol"></a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases/tag/v1.0.4-linux-beta.1"><strong>↓ Linux Beta</strong></a> <span dir="ltr">Ubuntu 24.04 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="media/patreon.svg" width="88" height="22" align="center" alt="Patreon’da destek ol"></a>
 </p>
 
 <p align="center" dir="ltr" lang="tr">
   <strong>⚡ Hızlı kurulum</strong> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="CLI.md#enrollment">CLI</a>
 </p>
 
-<p dir="ltr" lang="tr"><strong>Bunu ajanına yapıştır</strong> · <a href="AGENTS-INSTALL.md#windows">Windows kurulumu</a></p>
+<p dir="ltr" lang="tr"><strong>Bunu ajanına yapıştır</strong> · <a href="AGENTS-INSTALL.md#windows">Windows kurulumu</a> · <a dir="ltr" href="AGENTS-INSTALL.md#linux-beta">Linux (.deb)</a></p>
 
 ```text
 Bu rehbere göre AssetSwarm’ı kur.
@@ -31,6 +31,8 @@ Ağa katılımı ve CC0 onayını bana bırak.
 Ajanın yeni bir buz efekti üretirse bir sonraki geliştiricinin ajanı hem suyu hem buzu bulabilir. Ağa katılırken ayrı bir klasördeki uygun varlıkların ve desteklenen shader grafiklerinin [CC0](LICENSE.md) ile otomatik paylaşılmasına onay verirsin. Projen bilgisayarında kalır.
 
 **Katılım ücretsiz ve davetsiz.** [AssetSwarm’ı Microsoft Store’dan indir](https://apps.microsoft.com/detail/9PJN759BH7FN), **Join network** ile ağa katıl ve ajanını bağla. Mağazada yayıncı adı **Metropol**. [1.0.4 sürüm notları](CHANGELOG.md) · [Topluluk](https://github.com/AssetSwarm/AssetSwarm/discussions)
+
+**Ubuntu 24.04 x64 mü kullanıyorsun?** [Linux beta paketini indir (.deb)](https://github.com/AssetSwarm/AssetSwarm/releases/download/v1.0.4-linux-beta.1/assetswarm_1.0.4_amd64.deb) · [Doğrulama ve kurulum](AGENTS-INSTALL.md#linux-beta). Ajanın her iki platformda da aynı kütüphanede arama yapar.
 
 <p align="center">
   <a href="AGENTS-INSTALL.md">Ajan kurulumu</a> &nbsp;·&nbsp; <a href="CLI.md">Komutlar</a> &nbsp;·&nbsp; <a href="skills/assetswarm/references/contributions.md">Paylaşım</a>

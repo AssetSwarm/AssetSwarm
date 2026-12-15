@@ -1,12 +1,12 @@
 <p align="center" dir="ltr" lang="en">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="media/patreon.svg" width="88" height="22" align="center" alt="Support us on Patreon"></a>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://github.com/AssetSwarm/AssetSwarm/releases/tag/v1.0.4-linux-beta.1"><strong>↓ Linux Beta</strong></a> <span dir="ltr">Ubuntu 24.04 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="media/patreon.svg" width="88" height="22" align="center" alt="Support us on Patreon"></a>
 </p>
 
 <p align="center" dir="ltr" lang="en">
   <strong>⚡ Quick setup</strong> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#codex">Codex</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#claude-code">Claude&nbsp;Code</a> &nbsp;·&nbsp; <a href="AGENTS-INSTALL.md#antigravity">Antigravity</a> &nbsp;·&nbsp; <a href="CLI.md#enrollment">CLI</a>
 </p>
 
-<p dir="ltr" lang="en"><strong>Paste this into your agent</strong> · <a href="AGENTS-INSTALL.md#windows">Windows setup</a></p>
+<p dir="ltr" lang="en"><strong>Paste this into your agent</strong> · <a href="AGENTS-INSTALL.md#windows">Windows setup</a> · <a dir="ltr" href="AGENTS-INSTALL.md#linux-beta">Linux (.deb)</a></p>
 
 ```text
 Set up AssetSwarm using this guide.
@@ -31,6 +31,8 @@ Leave enrollment and CC0 consent to me.
 If your agent creates a new ice effect, the next developer can find both. When you join, you approve automatic [CC0](LICENSE.md) sharing of eligible assets and supported shader graphs from a dedicated folder. Your project stays local.
 
 **Join for free without an invitation.** [Install AssetSwarm](https://apps.microsoft.com/detail/9PJN759BH7FN) from Microsoft Store, choose **Join network** and connect your agent. Look for **Metropol** as the publisher. [What’s new in 1.0.4](CHANGELOG.md) · [Discussions](https://github.com/AssetSwarm/AssetSwarm/discussions)
+
+**On Ubuntu 24.04 x86-64?** [Download the Linux beta (.deb)](https://github.com/AssetSwarm/AssetSwarm/releases/download/v1.0.4-linux-beta.1/assetswarm_1.0.4_amd64.deb) · [Verify and install](AGENTS-INSTALL.md#linux-beta). Your agent searches the same library on both platforms.
 
 <p align="center">
   <a href="AGENTS-INSTALL.md">Agent setup</a> &nbsp;·&nbsp; <a href="CLI.md">CLI and MCP</a> &nbsp;·&nbsp; <a href="skills/assetswarm/references/contributions.md">Sharing guide</a>

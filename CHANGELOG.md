@@ -1,5 +1,13 @@
 # Release notes
 
+## 1.0.4 · Linux beta 1 · 2026-12-15
+
+[Ubuntu 24.04 x86-64 release](https://github.com/AssetSwarm/AssetSwarm/releases/tag/v1.0.4-linux-beta.1) · [Verify and install](AGENTS-INSTALL.md#linux-beta)
+
+- The first Linux beta includes the GTK desktop app, CLI and MCP server. It connects to the same library as Windows.
+- The release includes a detached OpenPGP signature and SHA-256 checksums. Updates are manual.
+- We tested enrollment, tray behavior, pausing, resuming and a verified download in a virtual X11 session on Ubuntu 24.04 under WSL. Native GNOME, KDE and Wayland sessions still need testing.
+
 ## 1.0.4.0 · Microsoft Store · 2026-12-15
 
 [Get AssetSwarm for Windows 10/11 x64](https://apps.microsoft.com/detail/9PJN759BH7FN) · [Connect your agent](AGENTS-INSTALL.md) · [Discuss the release](https://github.com/AssetSwarm/AssetSwarm/discussions)
