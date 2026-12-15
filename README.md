@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="en">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="media/patreon.svg" width="88" height="22" align="center" alt="Support us on Patreon"></a>
 </p>
 
 <p align="center" dir="ltr" lang="en">
@@ -118,6 +118,12 @@ Each new download uses part of your allowance. Share original work, publish a us
 </details>
 
 ---
+
+<p align="center" dir="ltr" lang="en">
+  <strong>Forever free. Community supported.</strong><br>
+  AssetSwarm will always be free. Your support helps us build new features and keep the servers running.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Support us on Patreon</strong></a>
+</p>
 
 <p align="center">
   <a href="LICENSE.md">Software and asset rights</a> &nbsp;·&nbsp;

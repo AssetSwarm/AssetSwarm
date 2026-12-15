@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="hu">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="../media/patreon.svg" width="88" height="22" align="center" alt="Támogass minket a Patreonon"></a>
 </p>
 
 <p align="center" dir="ltr" lang="hu">
@@ -89,6 +89,12 @@ assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","
 <p dir="ltr" lang="hu">Beleegyezésed után a végleges <code dir="ltr">publish.json</code> mentése a megosztási mappába automatikusan közzéteszi a megfelelő fájlokat CC0 alatt. Ellenőrizd a jogokat, és tárold külön a privát projekteket.</p>
 
 ---
+
+<p align="center" dir="ltr" lang="hu">
+  <strong>Örökre ingyenes, a közösség támogatásával.</strong><br>
+  Az AssetSwarm mindig ingyenes marad. A támogatásoddal új funkciókat fejleszthetünk és működtethetjük a szervereket.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Támogass minket a Patreonon</strong></a>
+</p>
 
 <p align="center" dir="ltr" lang="hu">
   <a href="../LICENSE.md">Jogok</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Biztonság</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Kiadások</a> &nbsp;·&nbsp; <a href="../README.md">English</a>

@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="pt-BR">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="../media/patreon.svg" width="88" height="22" align="center" alt="Apoie o projeto no Patreon"></a>
 </p>
 
 <p align="center" dir="ltr" lang="pt-BR">
@@ -89,6 +89,12 @@ assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","
 <p dir="ltr" lang="pt-BR">Após seu consentimento, salvar o <code dir="ltr">publish.json</code> final na pasta de compartilhamento inicia a publicação automática de itens elegíveis sob CC0. Confira seus direitos e mantenha projetos privados separados.</p>
 
 ---
+
+<p align="center" dir="ltr" lang="pt-BR">
+  <strong>Sempre grátis, com o apoio da comunidade.</strong><br>
+  O AssetSwarm sempre será gratuito. Seu apoio nos ajuda a desenvolver novos recursos e manter os servidores funcionando.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Apoie o projeto no Patreon</strong></a>
+</p>
 
 <p align="center" dir="ltr" lang="pt-BR">
   <a href="../LICENSE.md">Direitos</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Segurança</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Versões</a> &nbsp;·&nbsp; <a href="../README.md">English</a>

@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="id">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="../media/patreon.svg" width="88" height="22" align="center" alt="Dukung kami di Patreon"></a>
 </p>
 
 <p align="center" dir="ltr" lang="id">
@@ -89,6 +89,12 @@ assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","
 <p dir="ltr" lang="id">Setelah kamu menyetujui publikasi otomatis, menyimpan <code dir="ltr">publish.json</code> final di folder berbagi akan menerbitkan aset yang memenuhi syarat dengan CC0. Periksa hak dan pisahkan proyek pribadi.</p>
 
 ---
+
+<p align="center" dir="ltr" lang="id">
+  <strong>Selalu gratis berkat dukungan komunitas.</strong><br>
+  AssetSwarm akan selalu gratis. Dukunganmu membantu kami mengembangkan fitur baru dan menjaga server tetap berjalan.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Dukung kami di Patreon</strong></a>
+</p>
 
 <p align="center" dir="ltr" lang="id">
   <a href="../LICENSE.md">Hak</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Keamanan</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Rilis</a> &nbsp;·&nbsp; <a href="../README.md">English</a>

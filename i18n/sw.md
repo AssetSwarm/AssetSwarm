@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="sw">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="../media/patreon.svg" width="88" height="22" align="center" alt="Tuunge mkono kupitia Patreon"></a>
 </p>
 
 <p align="center" dir="ltr" lang="sw">
@@ -89,6 +89,12 @@ assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","
 <p dir="ltr" lang="sw">Ukikubali uchapishaji wa kiotomatiki, kuhifadhi <code dir="ltr">publish.json</code> ya mwisho katika folda maalumu huchapisha rasilimali zinazostahiki chini ya CC0. Hakikisha una haki na utenganishe miradi binafsi.</p>
 
 ---
+
+<p align="center" dir="ltr" lang="sw">
+  <strong>Bure daima kwa msaada wa jumuiya.</strong><br>
+  AssetSwarm itaendelea kuwa bure. Msaada wako unatuwezesha kuunda vipengele vipya na kuendeleza huduma za seva.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Tuunge mkono kupitia Patreon</strong></a>
+</p>
 
 <p align="center" dir="ltr" lang="sw">
   <a href="../LICENSE.md">Haki</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Usalama</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Matoleo</a> &nbsp;·&nbsp; <a href="../README.md">English</a>

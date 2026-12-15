@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="ro">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="../media/patreon.svg" width="88" height="22" align="center" alt="Susține-ne pe Patreon"></a>
 </p>
 
 <p align="center" dir="ltr" lang="ro">
@@ -89,6 +89,12 @@ assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","
 <p dir="ltr" lang="ro">După acordul tău, salvarea fișierului final <code dir="ltr">publish.json</code> în dosarul de partajare declanșează publicarea automată sub CC0 a resurselor eligibile. Verifică drepturile și păstrează proiectele private separat.</p>
 
 ---
+
+<p align="center" dir="ltr" lang="ro">
+  <strong>Mereu gratuit, cu sprijinul comunității.</strong><br>
+  AssetSwarm va rămâne gratuit. Sprijinul tău ne ajută să dezvoltăm funcții noi și să menținem serverele în funcțiune.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Susține-ne pe Patreon</strong></a>
+</p>
 
 <p align="center" dir="ltr" lang="ro">
   <a href="../LICENSE.md">Drepturi</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Securitate</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Versiuni</a> &nbsp;·&nbsp; <a href="../README.md">English</a>

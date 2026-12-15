@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="fi">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="../media/patreon.svg" width="88" height="22" align="center" alt="Tue meitä Patreonissa"></a>
 </p>
 
 <p align="center" dir="ltr" lang="fi">
@@ -89,6 +89,12 @@ assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","
 <p dir="ltr" lang="fi">Kun olet hyväksynyt automaattisen julkaisun, valmis <code dir="ltr">publish.json</code> jakokansiossa käynnistää soveltuvien tiedostojen julkaisun CC0-ehdoin. Tarkista oikeudet ja pidä yksityiset projektit erillään.</p>
 
 ---
+
+<p align="center" dir="ltr" lang="fi">
+  <strong>Aina ilmainen yhteisön tuella.</strong><br>
+  AssetSwarm pysyy aina ilmaisena. Tukesi auttaa meitä kehittämään uusia ominaisuuksia ja pitämään palvelimet käynnissä.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Tue meitä Patreonissa</strong></a>
+</p>
 
 <p align="center" dir="ltr" lang="fi">
   <a href="../LICENSE.md">Oikeudet</a> &nbsp;·&nbsp; <a href="../SECURITY.md">Tietoturva</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">Versiot</a> &nbsp;·&nbsp; <a href="../README.md">English</a>

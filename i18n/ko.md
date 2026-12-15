@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="ko">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="../media/patreon.svg" width="88" height="22" align="center" alt="Patreon에서 후원하기"></a>
 </p>
 
 <p align="center" dir="ltr" lang="ko">
@@ -89,6 +89,12 @@ assetswarm search "wet stone" --filters '{"category":"pbr","style":"realistic","
 <p dir="ltr" lang="ko">자동 공개에 동의한 뒤 공유 전용 폴더에 최종 <code dir="ltr">publish.json</code>을 저장하면 조건에 맞는 에셋이 CC0로 공개됩니다. 권리를 확인하고 비공개 프로젝트는 별도로 보관하세요.</p>
 
 ---
+
+<p align="center" dir="ltr" lang="ko">
+  <strong>커뮤니티의 후원으로 언제나 무료입니다.</strong><br>
+  AssetSwarm은 앞으로도 무료로 이용할 수 있습니다. 여러분의 후원은 새로운 기능을 개발하고 서버를 운영하는 데 큰 힘이 됩니다.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Patreon에서 후원하기</strong></a>
+</p>
 
 <p align="center" dir="ltr" lang="ko">
   <a href="../LICENSE.md">권리</a> &nbsp;·&nbsp; <a href="../SECURITY.md">보안</a> &nbsp;·&nbsp; <a href="../CHANGELOG.md">릴리스 노트</a> &nbsp;·&nbsp; <a href="../README.md">English</a>

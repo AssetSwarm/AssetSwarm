@@ -1,5 +1,5 @@
 <p align="center" dir="ltr" lang="tr">
-  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span>
+  <strong lang="en" dir="ltr">Forever free</strong> &nbsp;·&nbsp; <a dir="ltr" href="https://apps.microsoft.com/detail/9PJN759BH7FN"><strong>↓ Microsoft Store</strong></a> &nbsp;·&nbsp; <span dir="ltr">Windows 10/11 x64</span> &nbsp;·&nbsp; <a dir="ltr" href="https://www.patreon.com/cw/AssetSwarm"><img src="media/patreon.svg" width="88" height="22" align="center" alt="Patreon’da destek ol"></a>
 </p>
 
 <p align="center" dir="ltr" lang="tr">
@@ -118,6 +118,12 @@ Yeni indirmeler sınırlı kullanım hakkından düşer. Özgün bir çalışma 
 </details>
 
 ---
+
+<p align="center" dir="ltr" lang="tr">
+  <strong>Daima ücretsiz. Topluluğun desteğiyle.</strong><br>
+  AssetSwarm her zaman ücretsiz kalacak. Desteğinle yeni özellikler geliştirebilir ve sunucularımızı çalışır durumda tutabiliriz.<br>
+  <a href="https://www.patreon.com/cw/AssetSwarm"><strong>❤️ Patreon’da destek ol</strong></a>
+</p>
 
 <p align="center">
   <a href="LICENSE.md">Lisans</a> &nbsp;·&nbsp;
